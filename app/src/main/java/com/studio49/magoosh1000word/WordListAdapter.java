@@ -243,19 +243,18 @@ public class WordListAdapter extends BaseAdapter {
 					} // prints "4", "13", "22"
 
 
-					SuggestionListAfterFilter.add(new CompareObject(wp, sub_pos, sub_occurance, sub_distance));
+					wordModel.add(wp);
 
 				}
 
 			}
 
-			//Apply sorting on the SuggestionList
-			Collections.sort(SuggestionListAfterFilter, CompareObject.myComparator2);
-			for (CompareObject str : SuggestionListAfterFilter) {
-				wordModel.add(str.getWordModel());
-
-			}
-
+			Collections.sort(wordModel, new Comparator<WordModel>() {
+				@Override
+				public int compare(WordModel o, WordModel t1) {
+					return (int) (o.getTitle().compareTo(t1.getTitle()));
+				}
+			});
 
 		}
 

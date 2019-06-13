@@ -19,7 +19,6 @@ import android.widget.AdapterView;
 import android.widget.ListView;
 import android.widget.Toast;
 
-import com.github.clans.fab.FloatingActionButton;
 import com.google.gson.Gson;
 
 import java.io.BufferedReader;
@@ -28,6 +27,8 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Collections;
+import java.util.Comparator;
 import java.util.HashMap;
 import java.util.zip.GZIPInputStream;
 
@@ -55,9 +56,6 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
 
     SwipeRefreshLayout mSwipeRefreshLayout;
 
-    FloatingActionButton moreAppFloatingBtn;
-    FloatingActionButton bigPlayerFloatingBtn;
-    FloatingActionButton sleepTimerFloatingBtn;
 
     public WordListFragment() {
 
@@ -87,10 +85,6 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
                              Bundle savedInstanceState) {
 
         View rootView = inflater.inflate(R.layout.fragment_year_month_list, container, false);
-
-        moreAppFloatingBtn = (FloatingActionButton) rootView.findViewById(R.id.menu_more_apps);
-        bigPlayerFloatingBtn = (FloatingActionButton) rootView.findViewById(R.id.menu_music_player);
-        sleepTimerFloatingBtn = (FloatingActionButton) rootView.findViewById(R.id.menu_sleep_timer);
 
         mSwipeRefreshLayout = (SwipeRefreshLayout) rootView.findViewById(R.id.activity_main_swipe_refresh_layout);
         mSwipeRefreshLayout.setColorSchemeResources(R.color.orange, R.color.green, R.color.blue);
@@ -128,29 +122,6 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
             }
         });
 
-        moreAppFloatingBtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-
-            }
-        });
-
-        bigPlayerFloatingBtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-
-            }
-        });
-
-        sleepTimerFloatingBtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-
-
-            }
-        });
-
-
         return rootView;
     }
 
@@ -165,6 +136,13 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
             String[] wordName =  wordArrayList.get(i).getTitle().split(" ");
             wordModelHashMap.put(wordName[0].trim(), wordArrayList.get(i));
         }
+
+        Collections.sort(wordArrayList, new Comparator<WordModel>() {
+            @Override
+            public int compare(WordModel o, WordModel t1) {
+                return (int) (o.getTitle().compareTo(t1.getTitle()));
+            }
+        });
     }
 
     public void filterByCategory(String title) {
