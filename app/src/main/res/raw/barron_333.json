@@ -1,0 +1,2666 @@
+[
+ {
+   "wordID": 1,
+   "title": "abate",
+   "meaning": "Subside or moderate",
+   "banglaMeaning": "হ্রাস পাত্তয়া",
+   "mnemonic": ["sounds like rebate which means discount i.e reducing the price"],
+   "sentence": ["Rather than leaving immediately, they waited for the storm to abate."]
+ },
+ {
+   "wordID": 2,
+   "title": "aberrant",
+   "meaning": "Abnormal or deviant",
+   "banglaMeaning": "নীতিভ্রষ্ট",
+   "mnemonic": ["ant and bear together sounds strange/abnormal, hence the meaning"],
+   "sentence": ["Given the aberrant nature of the data, we came to doubt the validity of the entire experiment."]
+ },
+ {
+   "wordID": 3,
+   "title": "abeyance",
+   "meaning": "Suspended action",
+   "banglaMeaning": "সাময়িক অক্রিয়তা",
+   "mnemonic": ["a+beyance, concentrate on beyance, it sounds like buoyancy which suspends objects on the water."],
+   "sentence": ["The deal was held in abeyance until her arrival."]
+ },
+ {
+   "wordID": 4,
+   "title": "abscond",
+   "meaning": "Depart secretly and hide",
+   "banglaMeaning": "আত্মগোপন করে থাকা",
+   "mnemonic": ["gone in a second"],
+   "sentence": ["The teller absconded with the bonds and was not found."]
+ },
+ {
+   "wordID": 5,
+   "title": "abstemious",
+   "meaning": "Sparing in eating and drinking; temperate",
+   "banglaMeaning": "স্বল্পাহারী",
+   "mnemonic": ["focus on 'abs' part of this word. to build a six-pack abs, eat n drink carefully"],
+   "sentence": ["Both were abstemious by nature, but knew how to enjoy themselves and were interesting company."]
+ },
+ {
+   "wordID": 6,
+   "title": "admonish",
+   "meaning": "warn; reprove",
+   "banglaMeaning": "সাবধান করে দেওয়া",
+   "mnemonic": ["remember monisha from sarabhai vs sarabhai, she was always warned by her mother-in-law"],
+   "sentence": ["He admonished his listeners to change their wicked ways."]
+ },
+ {
+   "wordID": 7,
+   "title": "adulterate",
+   "meaning": "Make impure by adding inferior or tainted substances",
+   "banglaMeaning": "বিশুদ্ধতা নষ্ট করা",
+   "mnemonic": ["dull+the+rate = impure, means to decrease the rate"],
+   "sentence": ["The remaining defendants are charged with fraud, interstate sale of adulterated drugs and other charges."]
+ },
+ {
+   "wordID": 8,
+   "title": "aesthetic",
+   "meaning": "artistic; dealing with or capable of appreciating the beautiful",
+   "banglaMeaning": "শিল্পরুচিসম্মত",
+   "mnemonic": ["opposite of pathetic"],
+   "sentence": ["All of these things are modern because they tell us something about the aesthetics that currently animate us."]
+ },
+ {
+   "wordID": 9,
+   "title": "aggregate",
+   "meaning": "gather; accumulate",
+   "banglaMeaning": "সমষ্টিগত",
+   "mnemonic": ["we often ask for aggregate score, means total score"],
+   "sentence": ["The aggregate wealth of this country is staggering to the imagination."]
+ },
+ {
+   "wordID": 10,
+   "title": "alacrity",
+   "meaning": "Cheerful promptness; eagerness",
+   "banglaMeaning": "স্ফূর্তি",
+   "mnemonic": ["take the suffix crity we can link it with creativity.creative people are so eager to learn n create things differently."],
+   "sentence": ["He demonstrated his eagerness to serve by his alacrity in executing the orders of his master."]
+ },
+ {
+   "wordID": 11,
+   "title": "alleviate",
+   "meaning": "Relieve",
+   "banglaMeaning": "উপশম করা",
+   "mnemonic": ["all (all)+ evi (evil)+ ate (has been eaten up) so you are relieved"],
+   "sentence": ["This should alleviate the pain; if it does not, we shall have to use stronger drugs."]
+ },
+ {
+   "wordID": 12,
+   "title": "amalgamate",
+   "meaning": "combine; unite in one body",
+   "banglaMeaning": "একত্র করা",
+   "mnemonic": ["amalgam is an alloy of mercury and alloy means mixing things together."],
+   "sentence": ["The unions will attempt to amalgamate their groups into one national body."]
+ },
+ {
+   "wordID": 13,
+   "title": "ambiguous",
+   "meaning": "Unclear or doubtful in meaning",
+   "banglaMeaning": "অস্পষ্ট",
+   "mnemonic": ["ambi(root word) means multiple, guous sounds like guess, hence multiple-guesses"],
+   "sentence": ["His ambiguous instructions misled us; we did not know which road to take."]
+ },
+ {
+   "wordID": 14,
+   "title": "ambivalence",
+   "meaning": "the state of having contradictory or conflicting emotional attitudes",
+   "banglaMeaning": "একই ব্যক্তির যুগপৎ বিদ্যমানতা",
+   "mnemonic": ["matches with 'ambulance' . in case of severe emergency, inside an ambulance, you have mixed emotions.. bachega ya nahi!"],
+   "sentence": ["Torn between loving her parents one minute and hating them the next, she was confused by the"]
+ },
+ {
+   "wordID": 15,
+   "title": "ameliorate",
+   "meaning": "Improve",
+   "banglaMeaning": "উন্নত করা",
+   "mnemonic": ["ameli (imli) improves the taste of food."],
+   "sentence": ["Many social workers have attempted to ameliorate the conditions of people living in the slums."]
+ },
+ {
+   "wordID": 16,
+   "title": "anachronism",
+   "meaning": "Something or someone misplaced in time",
+   "banglaMeaning": "একযুগের বস্তু, ব্যক্তি, ঘটনা ইত্যাদিকে ভুল করে অন্য যুগের সংগে জড়িয়ে ফেলা",
+   "mnemonic": ["you know about chronometer- means clock. anything with 'chron' is related to time. anachronisim-an+chron+ism> here an is used in negative sense> so anachronism means something or someone that is not in its correct time"],
+   "sentence": ["Shakespeare's reference to clocks in Julius Caesar is an anachronism; no clocks existed in Caesar's time."]
+ },
+ {
+   "wordID": 17,
+   "title": "analogous",
+   "meaning": "comparable",
+   "banglaMeaning": "তুলনীয়",
+   "mnemonic": ["remember analogous from analogy"],
+   "sentence": ["She called our attention to the things that had been done in an analogous situation and recommended that"]
+ },
+ {
+   "wordID": 18,
+   "title": "anarchy",
+   "meaning": "Absence of governing body; state of disorder",
+   "banglaMeaning": "নৈরাজ্য",
+   "mnemonic": ["anarchy-sounds like 'monarchy' (like tibet was ruled by monarchy)...so, absenceof government"],
+   "sentence": ["The assassination of the leaders led to a period of anarchy."]
+ },
+ {
+   "wordID": 19,
+   "title": "anomalous",
+   "meaning": "abnormal; irregular",
+   "banglaMeaning": "নিয়মবহির্ভূত",
+   "mnemonic": ["in science we have studied anomalous(strange) behavior of water"],
+   "sentence": ["He was placed in the anomalous position of seeming to approve procedures that he despised."]
+ },
+ {
+   "wordID": 20,
+   "title": "antipathy",
+   "meaning": "aversion; dislike",
+   "banglaMeaning": "বিদ্বেষ",
+   "mnemonic": ["can remember it as opposite of sympathy.rhyming n opposite words - antipathy n sympathy"],
+   "sentence": ["His extreme antipathy to dispute caused him to avoid argumentative discussions with his friends."]
+ },
+ {
+   "wordID": 21,
+   "title": "apathy",
+   "meaning": "lack of caring; indifference",
+   "banglaMeaning": "অনাগ্রহ",
+   "mnemonic": ["consider pathy==sympathy, there are two words. 1. antipathy = dislike 2. apathy = disinterested Since \"anti\" is stronger than \"a\".. disliking is 1 step above disinterested.."],
+   "sentence": ["A firm believer in democratic government, she could not understand the apathy of people who never"]
+ },
+ {
+   "wordID": 22,
+   "title": "appease",
+   "meaning": "pacify or soothe; relieve",
+   "banglaMeaning": "শান্ত করা",
+   "mnemonic": ["sounds like please, to please/sooth someone"],
+   "sentence": ["We have discovered that, when we try to appease our enemies, we encourage them to make additional"]
+ },
+ {
+   "wordID": 23,
+   "title": "apprise",
+   "meaning": "Inform",
+   "banglaMeaning": "অবহিত করা",
+   "mnemonic": ["one who will inform will get the prize"],
+   "sentence": ["When he was apprised of the dangerous weather conditions, he decided to postpone his trip."]
+ },
+ {
+   "wordID": 24,
+   "title": "approbation",
+   "meaning": "Approval",
+   "banglaMeaning": "অনুমোদন",
+   "mnemonic": ["ap+probation: you get confirmation/approval in your job after your probation period"],
+   "sentence": ["Wanting her parents' regard, she looked for some sign of their approbation."]
+ },
+ {
+   "wordID": 25,
+   "title": "appropriate",
+   "meaning": "v. acquire; take possession of for one's own use",
+   "banglaMeaning": "উপযুক্ত",
+   "mnemonic": ["appropriate = a + property + iate.. i.e. to make it your own property, by force if required."],
+   "sentence": ["The ranch owners appropriated the lands that had originally been set aside for the Indians' use."]
+ },
+ {
+   "wordID": 26,
+   "title": "arduous",
+   "meaning": "hard; strenuous",
+   "banglaMeaning": "শ্রমসাধ্য",
+   "mnemonic": ["arduous = read it as: 'hard to do for us'"],
+   "sentence": ["Her arduous efforts had sapped her energy."]
+ },
+ {
+   "wordID": 27,
+   "title": "artless",
+   "meaning": "Without guile; open and honest",
+   "banglaMeaning": "কৌশলহীন",
+   "mnemonic": ["without the art of deception"],
+   "sentence": ["Red Riding Hood's artless comment, Grandma"]
+ },
+ {
+   "wordID": 28,
+   "title": "ascetic",
+   "meaning": "Practicing self-denial; austere",
+   "banglaMeaning": "কঠোর তপস্বী",
+   "mnemonic": ["someone who leaves all aesthetics is an ascetic"],
+   "sentence": ["The wealthy young man could not understand the ascetic life led by the monks."]
+ },
+ {
+   "wordID": 29,
+   "title": "assiduous",
+   "meaning": "Diligent",
+   "banglaMeaning": "পরিশ্রমী",
+   "mnemonic": ["sounds like industrious which means hard-working or diligent"],
+   "sentence": ["It took Rembrandt weeks of assiduous labor before he was satisfied with his portrait of his son."]
+ },
+ {
+   "wordID": 30,
+   "title": "assuage",
+   "meaning": "v. ease or lessen (pain); satisfy (hunger); soothe (anger)",
+   "banglaMeaning": "উপশম করা",
+   "mnemonic": ["ass-usage in the toilet gives huge relief"],
+   "sentence": ["Your messages of cheer should assuage her suffering."]
+ },
+ {
+   "wordID": 31,
+   "title": "attenuate",
+   "meaning": "Make thinner",
+   "banglaMeaning": "কৃশ করা",
+   "mnemonic": ["if tenu(=you) eat(ate) less you will attenuate"],
+   "sentence": ["By withdrawing their forces, the generals hoped to attenuate the enemy lines."]
+ },
+ {
+   "wordID": 32,
+   "title": "audacious",
+   "meaning": "daring; bold",
+   "banglaMeaning": "দুঃসাহসী",
+   "mnemonic": ["one who drives audi has a bold personality"],
+   "sentence": ["Audiences cheered as Luke Skywalker and Princess Leia made their audacious, death-defying leap to"]
+ },
+ {
+   "wordID": 33,
+   "title": "austere",
+   "meaning": "Forbiddingly stern; severely simple and unornamented",
+   "banglaMeaning": "কঠোরভাবাপন্ন",
+   "mnemonic": ["I steer away (from), practice self-denial"],
+   "sentence": ["His austere demeanor prevented us from engaging in our usual frivolous activities."]
+ },
+ {
+   "wordID": 34,
+   "title": "autonomous",
+   "meaning": "self-governing; independent",
+   "banglaMeaning": "স্বশাসিত",
+   "mnemonic": ["a very confident statement!"],
+   "sentence": ["This island is a colony; however, in most matters, it is autonomous and receives no orders from the mother"]
+ },
+ {
+   "wordID": 35,
+   "title": "aver",
+   "meaning": "Assert confidently or declare; as used in law, state formally as a fact",
+   "banglaMeaning": "সত্য বলিয়া প্রতিপাদন করা",
+   "mnemonic": ["ban all' those directors whose movies are 'banal' (the same old story lines are repeated)"],
+   "sentence": ["I wish to aver that I am certain of success."]
+ },
+ {
+   "wordID": 36,
+   "title": "banal",
+   "meaning": "hackneyed; commonplace; trite; lacking originality",
+   "banglaMeaning": "আকর্ষণহীন",
+   "mnemonic": ["belie has lie."],
+   "sentence": ["His frequent use of cliches made his essay seem banal."]
+ },
+ {
+   "wordID": 37,
+   "title": "belie",
+   "meaning": "contradict; give a false impression",
+   "banglaMeaning": "মিথ্যা বর্ণনা প্রদান করা",
+   "mnemonic": ["simply think about beneficial(something gives benefit) which help people."],
+   "sentence": ["His coarse, hard-bitten exterior belied his innate sensitivity."]
+ },
+ {
+   "wordID": 38,
+   "title": "beneficent",
+   "meaning": "kindly; doing good",
+   "banglaMeaning": "ক্ষমাপরায়ণ",
+   "mnemonic": ["relate to bolt -- used to support or reinforce"],
+   "sentence": ["The overgenerous philanthropist had to curb his beneficent impulses before he gave away all his money"]
+ },
+ {
+   "wordID": 39,
+   "title": "bolster",
+   "meaning": "support; reinforce",
+   "banglaMeaning": "ঠেস দেত্তয়ান",
+   "mnemonic": ["bombs and firecrackers are used to impress people and they cause high sound"],
+   "sentence": ["The debaters amassed file boxes full of evidence to bolster their arguments."]
+ },
+ {
+   "wordID": 40,
+   "title": "bombastic",
+   "meaning": "pompous; using inflated language",
+   "banglaMeaning": "শব্দাড়ম্বরপূর্ণ",
+   "mnemonic": ["boor means rude, ill mannered"],
+   "sentence": ["Those bombastic pronouncements are quite funny, and early on, \"Murder\" excels at delivering laughs."]
+ },
+ {
+   "wordID": 41,
+   "title": "boorish",
+   "meaning": "rude; insensitive",
+   "banglaMeaning": "অভদ্র",
+   "mnemonic": ["burge+on sounds like  bulge which means growing big"],
+   "sentence": ["Though Mr. Potts constantly interrupted his wife, she ignored his boorish behavior, for she had lost hope"]
+ },
+ {
+   "wordID": 42,
+   "title": "burgeon",
+   "meaning": "Grow forth; send out buds",
+   "banglaMeaning": "বাড়িয়া উঠিতে আরম্ভ করা",
+   "mnemonic": ["remember varnish - used on wooden things to make them shine"],
+   "sentence": ["In the spring, the plants that burgeon are a promise of the beauty that is to come."]
+ },
+ {
+   "wordID": 43,
+   "title": "burnish",
+   "meaning": "Make shiny by rubbing; polish",
+   "banglaMeaning": "পালিশ করা",
+   "mnemonic": ["remember by your butt or buttocks! what do they do? they provide you support when you sit"],
+   "sentence": ["The maid burnished the brass fixtures until they reflected the lamplight."]
+ },
+ {
+   "wordID": 44,
+   "title": "buttress",
+   "meaning": "v. support; prop up",
+   "banglaMeaning": "পৃষ্ঠরক্ষা করা",
+   "mnemonic": ["caco(root word) means bad and phonous means sound. so bad-sound"],
+   "sentence": ["Just as architects buttress the walls of cathedrals with flying buttresses, debates buttress their arguments"]
+ },
+ {
+   "wordID": 45,
+   "title": "capricious",
+   "meaning": "unpredictable; fickle",
+   "banglaMeaning": "অনির্ভরযোগ্য",
+   "mnemonic": ["ca(car) + pric(price)...price of cars nowadays is becoming  unpredictable"],
+   "sentence": ["The storm was capricious and changed course constantly."]
+ },
+ {
+   "wordID": 46,
+   "title": "castigation",
+   "meaning": "punishment; severe criticism",
+   "banglaMeaning": "কঠোর ভর্ত্সনা",
+   "mnemonic": ["in olden days lower cast people were severely criticized..."],
+   "sentence": ["Sensitive even to mild criticism, Woolf could not bear castigation that she found in certain reviews."]
+ },
+ {
+   "wordID": 47,
+   "title": "catalyst",
+   "meaning": "Agent that increases the pace of a chemical action",
+   "banglaMeaning": "অনুঘটক",
+   "mnemonic": ["in chemistry we have studied catalyst which helps in bringing chemical change in a reaction"],
+   "sentence": ["Many chemical reactions cannot take place without the presence of a catalyst."]
+ },
+ {
+   "wordID": 48,
+   "title": "caustic",
+   "meaning": "burning; sarcastically biting",
+   "banglaMeaning": "দগ্ধকারক পদার্থ",
+   "mnemonic": ["caustic soda is very common and its 'harmful ' for health if taken in large quantity, therefore caustic means harmful or burning"],
+   "sentence": ["The critic's caustic remarks angered the hapless actors who were the subjects of his sarcasm."]
+ },
+ {
+   "wordID": 49,
+   "title": "chicanery",
+   "meaning": "trickery; deception",
+   "banglaMeaning": "ছলচাতুরি",
+   "mnemonic": ["sounds like china, made in china products are duplicates/deceptive"],
+   "sentence": ["Your deceitful tactics in this case are indications of chicanery."]
+ },
+ {
+   "wordID": 50,
+   "title": "coagulate",
+   "meaning": "thicken; congeal; clot",
+   "banglaMeaning": "ঘনীভূত করা",
+   "mnemonic": ["colgate - think about the 'thick' paste"],
+   "sentence": ["Even after you remove the pudding from the burner, it will continue to coagulate as it stands."]
+ },
+ {
+   "wordID": 51,
+   "title": "coda",
+   "meaning": "Concluding section of a musical or literary composition; summarizes or concludes",
+   "banglaMeaning": "শেষভাগের বর্ণনা",
+   "mnemonic": ["ie ,conclusive part of the lunch ,is done by soda(coda) by watching music on television."],
+   "sentence": ["The piece concluded with a distinctive coda that strikingly brought together various motifs."]
+ },
+ {
+   "wordID": 52,
+   "title": "cogent",
+   "meaning": "convincing",
+   "banglaMeaning": "অকাট্য",
+   "mnemonic": ["cogent - gent - a gentle person  is always the right person to convince others."],
+   "sentence": ["She presented cogent arguments to the jury."]
+ },
+ {
+   "wordID": 53,
+   "title": "commensurate",
+   "meaning": "adj. corresponding in extent, degree, etc.; proportionate",
+   "banglaMeaning": "সামানুপাতিক",
+   "mnemonic": ["split as common - ensured -rate. which means, our rate will be equal to the cheapest product!"],
+   "sentence": ["Your reward will be commensurate with your effort."]
+ },
+ {
+   "wordID": 54,
+   "title": "compendium",
+   "meaning": "brief, comprehensive summary",
+   "banglaMeaning": "সংক্ষিপ্তসার",
+   "mnemonic": ["cum(hindi for less) pen use karke u can just write summary of topic."],
+   "sentence": ["This text can serve as a compendium of the tremendous amount of new material being developed in this"]
+ },
+ {
+   "wordID": 55,
+   "title": "complaisant",
+   "meaning": "trying to please; overly polite; obliging",
+   "banglaMeaning": "অন্যকে খুশি করতে আগ্রহী",
+   "mnemonic": ["sounds like come and please someone"],
+   "sentence": ["The courtier obeyed the king's orders in a complaisant manner."]
+ },
+ {
+   "wordID": 56,
+   "title": "compliant",
+   "meaning": "yielding; conforming to requirements",
+   "banglaMeaning": "বিনয়ী",
+   "mnemonic": ["one who never complains and obeys everything is compliant !"],
+   "sentence": ["He was compliant and ready to go along with his friends' desires."]
+ },
+ {
+   "wordID": 57,
+   "title": "conciliatory",
+   "meaning": "reconciling; soothing",
+   "banglaMeaning": "বন্ধুত্বপূর্ণ",
+   "mnemonic": ["sounds like consoling which means soothing"],
+   "sentence": ["She was still angry despite his conciliatory words."]
+ },
+ {
+   "wordID": 58,
+   "title": "condone",
+   "meaning": "overlook; forgive; give tacit approval; excuse",
+   "banglaMeaning": "ক্ষমা করা",
+   "mnemonic": ["condone = consideration + done ~ you do not consider(bother) that is already done .i.e you forgive them"],
+   "sentence": ["Unlike Widow Douglass, who condoned Huck's minor offenses, Miss Watson did nothing but scold."]
+ },
+ {
+   "wordID": 59,
+   "title": "confound",
+   "meaning": "confuse; puzzle",
+   "banglaMeaning": "ধাঁধা লাগান",
+   "mnemonic": ["confusion found == confound"],
+   "sentence": ["No mystery could confound Sherlock Holmes for long."]
+ },
+ {
+   "wordID": 60,
+   "title": "connoisseur",
+   "meaning": "Person competent to act as a judge of art; a lover of art",
+   "banglaMeaning": "শিল্পকলা প্রভৃতির সমঝদার",
+   "mnemonic": ["(In Hindi Language) Connoisseur sounds like kaun inse sure nahi hoga, kaun nahi sure.. Ye to expert hai. He is connoisseur. He is EXPERT."],
+   "sentence": ["The palace would send only an expert, a true connoisseur, to handle the task of commissioning work."]
+ },
+ {
+   "wordID": 61,
+   "title": "contention",
+   "meaning": "claim; thesis",
+   "banglaMeaning": "যুক্তি",
+   "mnemonic": ["contention = contend is to compete, but contention has tension also, so a person cannot win a sport if he is full of tension."],
+   "sentence": ["Obama may be facing more contention about the construction of his library than most former presidents."]
+ },
+ {
+   "wordID": 62,
+   "title": "contentious",
+   "meaning": "quarrelsome",
+   "banglaMeaning": "বিতর্কমূলক",
+   "mnemonic": ["contentious- (contender+serious) one who takes competition too serious always fights and quarrels)"],
+   "sentence": ["We heard loud and contentious noises in the next room."]
+ },
+ {
+   "wordID": 63,
+   "title": "contrite",
+   "meaning": "penitent- Her contrite tears did not influence the judge when he imposed sentence",
+   "banglaMeaning": "অনুতপ্ত",
+   "mnemonic": ["split as cont (count) - rite (right). count the cash right, else you will regret it."],
+   "sentence": ["Her contrite tears did not influence the judge when he imposed sentence."]
+ },
+ {
+   "wordID": 64,
+   "title": "conundrum",
+   "meaning": "riddle; difficult problem",
+   "banglaMeaning": "ধাঁধা",
+   "mnemonic": ["drum ke andar kaun hai"],
+   "sentence": ["During the long car ride, she invented conundrums to entertain the children."]
+ },
+ {
+   "wordID": 65,
+   "title": "converge",
+   "meaning": "approach; tend to meet; come together",
+   "banglaMeaning": "একই বিন্দুতে মিলিত হত্তয়া",
+   "mnemonic": ["co- togetherverge- become one"],
+   "sentence": ["Marchers converged on Washington for the great Save Our Cities-Save Our Children March."]
+ },
+ {
+   "wordID": 66,
+   "title": "convoluted",
+   "meaning": "Coiled around; involved; intricate",
+   "banglaMeaning": "কুণ্ডলিত",
+   "mnemonic": ["convolution theorem was very hard to understand!!"],
+   "sentence": ["His argument was so convoluted that few of us could follow a it intelligently."]
+ },
+ {
+   "wordID": 67,
+   "title": "craven",
+   "meaning": "Cowardly",
+   "banglaMeaning": "কাপুরূষ",
+   "mnemonic": ["craven --  is the opposite of 'brave'."],
+   "sentence": ["When he saw the enemy troops advancing, he had a craven impulse to run for his life."]
+ },
+ {
+   "wordID": 68,
+   "title": "daunt",
+   "meaning": "Intimidate ;frighten",
+   "banglaMeaning": "ভয় দেখানো",
+   "mnemonic": ["daunt = haunt = if you are frightened you will be discouraged to go into the haunted house."],
+   "sentence": ["Your threats cannot daunt me."]
+ },
+ {
+   "wordID": 69,
+   "title": "decorum",
+   "meaning": "propriety; orderliness and good taste in manners",
+   "banglaMeaning": "শোভনতা",
+   "mnemonic": ["\"decor um\"; decor them to make them more proper and correct"],
+   "sentence": ["Shocked by the unruly behavior, the teacher criticized the class for its lack of decorum."]
+ },
+ {
+   "wordID": 70,
+   "title": "default",
+   "meaning": "Failure to act",
+   "banglaMeaning": "অক্ষমতা",
+   "mnemonic": ["fault is a mistake and due to a mistake the person looses by default."],
+   "sentence": ["As a result of her husband's failure to appear in court, she was granted a divorce by default."]
+ },
+ {
+   "wordID": 71,
+   "title": "deference",
+   "meaning": "Courteous regard for another's wishes",
+   "banglaMeaning": "মানিয়া লত্তয়া",
+   "mnemonic": ["if there is no difference between you and him, then you will respect his wishes."],
+   "sentence": ["In deference to his desires, the employers granted him a holiday."]
+ },
+ {
+   "wordID": 72,
+   "title": "delineate",
+   "meaning": "portray; depict; sketch",
+   "banglaMeaning": "অঙ্কিত করা",
+   "mnemonic": ["delineate = (diligently and neatly) portrayed painting."],
+   "sentence": ["He is weakest when he attempts to delineate character."]
+ },
+ {
+   "wordID": 73,
+   "title": "denigrate",
+   "meaning": "Blacken",
+   "banglaMeaning": "কলঙ্কিত করা",
+   "mnemonic": ["focus on the 'nigrate' part of this word and relate it to 'nigger' (which means people who have black skin)no racism plz..."],
+   "sentence": ["That is our system of due process that we should cherish instead of denigrate."]
+ },
+ {
+   "wordID": 74,
+   "title": "deride",
+   "meaning": "ridicule; make fun of",
+   "banglaMeaning": "উপহাস করা",
+   "mnemonic": ["de -ride -- riding a horse upside down.. ppl will make fun of you ( ridicule)"],
+   "sentence": ["The people derided his grandiose schemes."]
+ },
+ {
+   "wordID": 75,
+   "title": "derivative",
+   "meaning": "unoriginal; obtained from another source",
+   "banglaMeaning": "অমৌলিক",
+   "mnemonic": ["deriv - drive /ative - relativemng:obtaining from the other source."],
+   "sentence": ["Apple Capital also uses derivatives in order to protect the firm against currency and interest-rate gyrations."]
+ },
+ {
+   "wordID": 76,
+   "title": "desiccate",
+   "meaning": "dry up",
+   "banglaMeaning": "শুষ্ক করা",
+   "mnemonic": ["desi cake is always dried up."],
+   "sentence": ["His desiccated body was found on a deserted island nearby, six months later."]
+ },
+ {
+   "wordID": 77,
+   "title": "desultory",
+   "meaning": "aimless; haphazard; digressing at random",
+   "banglaMeaning": "নিয়মশৃঙ্খলাহীন",
+   "mnemonic": ["de-result...obviously a haphazard or desultory approach will result to nothing."],
+   "sentence": ["People muttered in desultory conversations and flicked through newspapers."]
+ },
+ {
+   "wordID": 78,
+   "title": "deterrent",
+   "meaning": "Something that discourages; hindrance",
+   "banglaMeaning": "প্রতিবন্ধক",
+   "mnemonic": ["deter + rent. a high rent is always a discouraging factor for tenants."],
+   "sentence": ["Does the threat of capital punishment serve as a deterrent to potential killers?"]
+ },
+ {
+   "wordID": 79,
+   "title": "diatribe",
+   "meaning": "n. bitter scolding; invective",
+   "banglaMeaning": "তীব্র সমালোচনা",
+   "mnemonic": ["diatribe = di-tribe = two tribes fighting...criticize"],
+   "sentence": ["During the lengthy diatribe delivered by his opponent he remained calm and self-controlled."]
+ },
+ {
+   "wordID": 80,
+   "title": "dichotomy",
+   "meaning": "split; branching into two parts (especially contradictory ones)",
+   "banglaMeaning": "দ্বিবিভাজন",
+   "mnemonic": ["can be think as di + cut _ ... so dichotomy is cutting into two parts"],
+   "sentence": ["The dichotomy of our legislative system provides us with many safeguards."]
+ },
+ {
+   "wordID": 81,
+   "title": "diffidence",
+   "meaning": "shyness",
+   "banglaMeaning": "কুণ্ঠা",
+   "mnemonic": ["it is like opposite of confidence means you are shy not confident"],
+   "sentence": ["You must overcome your diffidence if you intend to become a salesperson."]
+ },
+ {
+   "wordID": 82,
+   "title": "diffuse",
+   "meaning": "adj. wordy, rambling, spread out (like a gas)",
+   "banglaMeaning": "ছড়াইয়া পড়া",
+   "mnemonic": ["wen there is a bomb in the building we spread this news widely and call the bomb (diffuse)ing squad"],
+   "sentence": ["A diffuse area of 600 million people, the region is divided by politics, language and culture."]
+ },
+ {
+   "wordID": 83,
+   "title": "digression",
+   "meaning": "Wandering away from the subject",
+   "banglaMeaning": "অবান্তরতা",
+   "mnemonic": ["because of depression ...we move or wander away from the path or subject of remorse."],
+   "sentence": ["Trump remains the master of constant action, of both strategic diversions and politically damaging digressions."]
+ },
+ {
+   "wordID": 84,
+   "title": "dirge",
+   "meaning": "Lament with music",
+   "banglaMeaning": "অন্ত্যোষ্টিগাথা",
+   "mnemonic": ["dirge -  di means die, so when you die and have done good things for people in life, a song of grief or lament will be sung for you."],
+   "sentence": ["The funeral dirge stirred us to tears."]
+ },
+ {
+   "wordID": 85,
+   "title": "disabuse",
+   "meaning": "correct a false impression; undeceive",
+   "banglaMeaning": "ভুল ধারণা বা মোহ থেকে মুক্ত করা",
+   "mnemonic": ["story: like a girl fall in love with a rascal, and her father comes to know. what he will do is abuse the boy and disabuse the girl about the boy. simple naa."],
+   "sentence": ["I will attempt to diabuse you of your impression of my client's guilt; I know he is innocent."]
+ },
+ {
+   "wordID": 86,
+   "title": "discerning",
+   "meaning": "Mentally quick and observant; having insight",
+   "banglaMeaning": "সূক্ষ্ম",
+   "mnemonic": ["read it as di-screening. a dual screening person, who keeps on screening everything around twice( very observant, alert)"],
+   "sentence": ["The luxury buyer is also a more discerning buyer, requiring quality in construction and finishes."]
+ },
+ {
+   "wordID": 87,
+   "title": "discordant",
+   "meaning": "Not harmonious; conflicting",
+   "banglaMeaning": "মিলহীন",
+   "mnemonic": ["focus on disco-rdant. discos are always inharmonious. same as cacophonous"],
+   "sentence": ["She tried to unite the discordant factions."]
+ },
+ {
+   "wordID": 88,
+   "title": "discredit",
+   "meaning": "defame; destroy confidence in; disbelieve",
+   "banglaMeaning": "অখ্যাতি",
+   "mnemonic": ["u will give the credit card to that person whom u have confidence.dis means  not having confidence"],
+   "sentence": ["We are expected to not complain as we are diminished, degraded and discredited."]
+ },
+ {
+   "wordID": 89,
+   "title": "discrepancy",
+   "meaning": "lack of consistency; difference",
+   "banglaMeaning": "অনৈক্য",
+   "mnemonic": ["break into dis+creep+fancy=this is creep and this is fancy what an inconsistency with this item .i.e fancy and creep are different"],
+   "sentence": ["The police noticed some discrepancies in his description of the crime and did not believe him."]
+ },
+ {
+   "wordID": 90,
+   "title": "discrete",
+   "meaning": "adj. separate; unconnected; consisting of distinct parts",
+   "banglaMeaning": "পৃথক্",
+   "mnemonic": ["this crate (thats used to keep cold drink bottles ) that keeps the bottles separate n unconnected... so that they don breakdis+crate"],
+   "sentence": ["The universe is composed of discrete bodies."]
+ },
+ {
+   "wordID": 91,
+   "title": "disingenuous",
+   "meaning": "Lacking genuine candor; insincere",
+   "banglaMeaning": "কৃত্রিম",
+   "mnemonic": ["ingenuous(can be remembered as genuine) is sincere, innocent and sophisticated.and disingenuous is not naive, insincere"],
+   "sentence": ["It would be disingenuous to say it's been happy families ever since."]
+ },
+ {
+   "wordID": 92,
+   "title": "disinterested",
+   "meaning": "Unprejudiced",
+   "banglaMeaning": "কৌতূহলশূন্য",
+   "mnemonic": ["dis-interest...if a particular issue is not of any interest to me (dis-interest), i'll pass a biased free opinion about it..."],
+   "sentence": ["The only disinterested person in the room was the judge."]
+ },
+ {
+   "wordID": 93,
+   "title": "disjointed",
+   "meaning": "Lacking coherence; separated at the joints",
+   "banglaMeaning": "টুকরা টুকরা",
+   "mnemonic": ["dis (not) + jointed (connected)...so disjointed is disconnected or scattered."],
+   "sentence": ["His remarks were so disjointed that we could not follow his reasoning."]
+ },
+ {
+   "wordID": 94,
+   "title": "dismiss",
+   "meaning": "Eliminate from consideration; reject",
+   "banglaMeaning": "বরখাস্ত করা",
+   "mnemonic": ["dis(these)-miss(girls) are careless drivers , they eliminate from consideration the traffic around & so are rejected @ licence interview..!!"],
+   "sentence": ["Believing in John's love for her, she dismissed the notion that he might be unfaithful."]
+ },
+ {
+   "wordID": 95,
+   "title": "disparage",
+   "meaning": "Belittle",
+   "banglaMeaning": "সম্মানহানি করা",
+   "mnemonic": ["dispa-rage can be read as display a  rage. when you display your rage on your juniors you belittle them in front of the others."],
+   "sentence": ["Do not disparage anyone's contribution; these little gifts add up to large sums."]
+ },
+ {
+   "wordID": 96,
+   "title": "disparate",
+   "meaning": "adj. basically different; unrelated",
+   "banglaMeaning": "অসদৃশ",
+   "mnemonic": ["dis(this) + parate(parrot) is different from the rest.but how?? it can talk!!!"],
+   "sentence": ["It is difficult, if not impossible, to organize these disparate elements into a coherent whole."]
+ },
+ {
+   "wordID": 97,
+   "title": "dissemble",
+   "meaning": "v. disguise; pretend",
+   "banglaMeaning": "ছদ্মবেশ ধারণ করা",
+   "mnemonic": ["the word sounds like 'resemble', the person of that type can be in disguise"],
+   "sentence": ["Even though John tried to dissemble his motive for taking modern dance, we all knew there not to dance"]
+ },
+ {
+   "wordID": 98,
+   "title": "disseminate",
+   "meaning": "distribute; spread; scatter (like seeds)",
+   "banglaMeaning": "প্রচার করা",
+   "mnemonic": ["dis + seminate seminate could be taken as seminar, so for a seminar people gather at a place. Hence disseminar could be understood as the scattering of people."],
+   "sentence": ["The invention of the radio helped propagandists to disseminate their favorite doctrines very easily."]
+ },
+ {
+   "wordID": 99,
+   "title": "dissolution",
+   "meaning": "disintegration; looseness in morals",
+   "banglaMeaning": "শিথিলীকরণ",
+   "mnemonic": ["dissolution is the opposite of resolution. when you make a resolution you make a promise, when you make a dissolution you break or dissolve the promise!"],
+   "sentence": ["The profligacy and dissolution of life in Caligula's Rome appall some historians."]
+ },
+ {
+   "wordID": 100,
+   "title": "dissonance",
+   "meaning": "discord; opposite of harmony",
+   "banglaMeaning": "অনৈক্য",
+   "mnemonic": ["dis-sonance::dis resonance--not resonant....so not in harmony"],
+   "sentence": ["Some contemporary musicians deliberately use dissonance to achieve certain effects."]
+ },
+ {
+   "wordID": 101,
+   "title": "distend",
+   "meaning": "expand; swell out",
+   "banglaMeaning": "স্ফীত হওয়া বা করা",
+   "mnemonic": ["try to relate it with dis means distance and  extend means to expand."],
+   "sentence": ["I can tell when he is under stress by the way the veins distend on his forehead."]
+ },
+ {
+   "wordID": 102,
+   "title": "distill",
+   "meaning": "purify; refine; concentrate",
+   "banglaMeaning": "পাতন করা",
+   "mnemonic": ["distilled water...distilleries..."],
+   "sentence": ["A moonshiner distills mash into whiskey; an epigrammatist distills thoughts into quips."]
+ },
+ {
+   "wordID": 103,
+   "title": "diverge",
+   "meaning": "vary; go in different directions from the same point",
+   "banglaMeaning": "বিকীর্ণ হত্তয়া",
+   "mnemonic": ["the driver diver(ge)ted into different directions"],
+   "sentence": ["The spokes of the wheel diverge from the hub."]
+ },
+ {
+   "wordID": 104,
+   "title": "divest",
+   "meaning": "strip; deprive",
+   "banglaMeaning": "পরিত্যাগ করা",
+   "mnemonic": ["opposite of invest"],
+   "sentence": ["He was divested of his power to act and could no longer govern."]
+ },
+ {
+   "wordID": 105,
+   "title": "document",
+   "meaning": "provide written evidence",
+   "banglaMeaning": "প্রমাণপত্র",
+   "mnemonic": ["n.a."],
+   "sentence": ["She kept all the receipts from her business trip in order to document her expenses for the firm."]
+ },
+ {
+   "wordID": 106,
+   "title": "dogmatic",
+   "meaning": "opinionated; arbitrary; doctrinal",
+   "banglaMeaning": "উদ্ধত",
+   "mnemonic": ["if you try to read 'dogmatic' from back to front, you will get 'i am god'. the person who think that he is a god is arrogant and stubborn"],
+   "sentence": ["Do not be so dogmatic about that statement; it can be easily refuted."]
+ },
+ {
+   "wordID": 107,
+   "title": "dormant",
+   "meaning": "sleeping; lethargic; latent",
+   "banglaMeaning": "সুপ্ত",
+   "mnemonic": ["see the word dormant, dorm is a dormitory a place to sleep..so if you are sleeping you are inactive or lethargic.."],
+   "sentence": ["He resumed his football career five years ago after it was dormant for a decade."]
+ },
+ {
+   "wordID": 108,
+   "title": "dupe",
+   "meaning": "Someone easily fooled",
+   "banglaMeaning": "প্রতারিত ব্যক্তি",
+   "mnemonic": ["duplicates(in movies) are used to fool people...."],
+   "sentence": ["Either you are being duped, or you are a liar."]
+ },
+ {
+   "wordID": 109,
+   "title": "ebullient",
+   "meaning": "Showing excitement; overflowing with enthusiasm",
+   "banglaMeaning": "উচ্ছ্বাসিত",
+   "mnemonic": ["your dad purchasing you a new 'enfield bullet' so you shpw ur 'excitement' -> ebullient! :d"],
+   "sentence": ["My friends' reaction was less ebullient than mine."]
+ },
+ {
+   "wordID": 110,
+   "title": "eclectic",
+   "meaning": "selective; composed of elements drawn from disparate sources",
+   "banglaMeaning": "সর্বদর্শন সংগ্রহকারী ব্যক্তি",
+   "mnemonic": ["eclectic or   elect means, chosing the best from many sources which is the meaning of the word eclectic"],
+   "sentence": ["What was really cool about the parties was that it was a very eclectic mix of people."]
+ },
+ {
+   "wordID": 111,
+   "title": "efficacy",
+   "meaning": "power to produce desired effect",
+   "banglaMeaning": "নিশ্চিত ফলদানের ক্ষমতা",
+   "mnemonic": ["effic(efficient)+ac(y)..so just check out if your ac has the efficiency to produce desired cooling ."],
+   "sentence": ["The efficacy of this drug depends on the regularity of the dosage."]
+ },
+ {
+   "wordID": 112,
+   "title": "effrontery",
+   "meaning": "impudence; shameless boldness; sheer nerve; presumptuousness",
+   "banglaMeaning": "নির্লজ্জতা",
+   "mnemonic": ["for every discussion he comes to the front and argues...in a rude manner."],
+   "sentence": ["She had the effrontery to insult the guest."]
+ },
+ {
+   "wordID": 113,
+   "title": "elegy",
+   "meaning": "poem or song expressing lamentation",
+   "banglaMeaning": "বিষাদসঙ্গীত",
+   "mnemonic": ["e(a)-legy(legendry).....so if a legendry person dies......people sing a mournful poem or people lament or regret for his death....."],
+   "sentence": ["The history at hand is too recent for elegy."]
+ },
+ {
+   "wordID": 114,
+   "title": "elicit",
+   "meaning": "draw out by discussion",
+   "banglaMeaning": "বাহির করা",
+   "mnemonic": ["elicit ~ explicit"],
+   "sentence": ["The detectives tried to elicit where he had hidden his loot."]
+ },
+ {
+   "wordID": 115,
+   "title": "embellish",
+   "meaning": "adorn; ornament; enhance, as a story",
+   "banglaMeaning": "অলঙ্কৃত করা",
+   "mnemonic": ["embellish--we add bell to the christmas tress to adorn it"],
+   "sentence": ["You can't write or speak about the princess without explicating and embellishing her myth."]
+ },
+ {
+   "wordID": 116,
+   "title": "empirical",
+   "meaning": "based on experience",
+   "banglaMeaning": "অভিজ্ঞতাজনিত",
+   "mnemonic": ["~ practical"],
+   "sentence": ["He distrusted hunches and intuitive flashes; he placed his reliance entirely on empirical data."]
+ },
+ {
+   "wordID": 117,
+   "title": "emulate",
+   "meaning": "imitate; rival",
+   "banglaMeaning": "সমকক্ষ হইতে চেষ্টা করা",
+   "mnemonic": ["we use emulator as to imitate our cell phone software in computer"],
+   "sentence": ["As long as our political leaders emulate the virtues of the great leaders of this country, we shall flourish."]
+ },
+ {
+   "wordID": 118,
+   "title": "endemic",
+   "meaning": "Prevailing among a specific group of people or in a specific area or country",
+   "banglaMeaning": "জাতিগত",
+   "mnemonic": ["simple think of epidemic as an epidemic desease that spreads a vast area and endemic disease as a disease that spreads only a confined area"],
+   "sentence": ["Sleeping sickness is endemic to Africa and generally infects extremely poor people who live in remote regions."]
+ },
+ {
+   "wordID": 119,
+   "title": "enervate",
+   "meaning": "Weaken",
+   "banglaMeaning": "শক্তিহীন করা",
+   "mnemonic": ["enerv(w)aste whwn you waste you energy you become weak"],
+   "sentence": ["She was slow to recover from her illness; even a short walk to the window evervated her."]
+ },
+ {
+   "wordID": 120,
+   "title": "engender",
+   "meaning": "cause; produce",
+   "banglaMeaning": "জন্ম দেত্তয়া",
+   "mnemonic": ["when two gender's male & female end up together .. they produce or give rise to a child.."],
+   "sentence": ["To receive praise for real accomplishments engenders self-confidence in a child."]
+ },
+ {
+   "wordID": 121,
+   "title": "enhance",
+   "meaning": "increase; improve",
+   "banglaMeaning": "উন্নত করা",
+   "mnemonic": ["when you are given a chance you try to improve more... that is enhance"],
+   "sentence": ["Your chances for promotion in this department will be enhanced if you take some more courses in evening."]
+ },
+ {
+   "wordID": 122,
+   "title": "ephemeral",
+   "meaning": "short-lived; fleeting",
+   "banglaMeaning": "অল্পক্ষণস্থায়ী",
+   "mnemonic": ["sounds like e-funeral. electric funeral is short"],
+   "sentence": ["The mayfly is an ephemeral creature."]
+ },
+ {
+   "wordID": 123,
+   "title": "equanimity",
+   "meaning": "Calmness of temperament; composure",
+   "banglaMeaning": "মনের স্থিরতা",
+   "mnemonic": ["equal+enemy(ity) seeeing enemy as a friend i.e., with calmness of temperament."],
+   "sentence": ["In his later years, he could look upon the foolishness of the world with equanimity and humor."]
+ },
+ {
+   "wordID": 124,
+   "title": "equivocate",
+   "meaning": "lie; mislead; attempt to conceal the truth",
+   "banglaMeaning": "সত্য গোপন করা, দ্ব্যর্থবাক্য ব্যবহার করা",
+   "mnemonic": ["equi(equal) vocal(sound)... if we make similar sounds then it would be ambiguous(unclear) to distinguish!!"],
+   "sentence": ["People hate to be wrong and hate to admit being wrong and will engage in cognitively dissonant actions to equivocate and justify past actions."]
+ },
+ {
+   "wordID": 125,
+   "title": "erudite",
+   "meaning": "learned; scholarly",
+   "banglaMeaning": "জ্ঞানী",
+   "mnemonic": ["taken from rude+ite...people who were highly educated are very rude with illiterate people"],
+   "sentence": ["Here was a writer who was both mouthy and erudite."]
+ },
+ {
+   "wordID": 126,
+   "title": "esoteric",
+   "meaning": "hard to understand; known only to the chosen few",
+   "banglaMeaning": "রহস্যমূলক",
+   "mnemonic": ["sounds like historic. historic things are known to few people"],
+   "sentence": ["Although it might seem like an esoteric scientific debate, there is actually a lot at stake."]
+ },
+ {
+   "wordID": 127,
+   "title": "eulogy",
+   "meaning": "Expression of praise, often on the occasion of someone's death",
+   "banglaMeaning": "প্রশংসাত্মক লেখা",
+   "mnemonic": ["Euler + geometry; Euler was very good at geometry; so we praise him, give him a eulogy"],
+   "sentence": ["All the eulogies of his friends could not remove the sting of the calumny heaped upon him by his enemies."]
+ },
+ {
+   "wordID": 128,
+   "title": "euphemism",
+   "meaning": "mild expression in place of an unpleasant one",
+   "banglaMeaning": "শ্রুতিকটু পদের পরিবর্তে কোমলতর পদের প্রয়োগ",
+   "mnemonic": ["assuming: females are milder than males as they are more emotionally inclined.it reads like e(xpress) u(yourself) phemism(like feminism)."],
+   "sentence": ["Ged, from Liverpool, suspects \"red tape\" is a euphemism for employment rights and environmental protection."]
+ },
+ {
+   "wordID": 129,
+   "title": "exacerbate",
+   "meaning": "worsen; embitter",
+   "banglaMeaning": "অধিকতর খারাপ",
+   "mnemonic": ["acerb- means bitter, harsh; so exacerbate means to make bitter, to worsen."],
+   "sentence": ["This latest arrest will exacerbate the already existing discontent of the people and enrage them."]
+ },
+ {
+   "wordID": 130,
+   "title": "exculpate",
+   "meaning": "Clear from blame",
+   "banglaMeaning": "দোষক্ষালন করা",
+   "mnemonic": ["exculpate sounds like ex-culprit = culprit...but now he has been cleared of the charges."],
+   "sentence": ["He was exculpated of the crime when the real criminal confessed."]
+ },
+ {
+   "wordID": 131,
+   "title": "exigency",
+   "meaning": "Urgent situation; pressing needs or demands; state of requiring immediate attention",
+   "banglaMeaning": "জরুরি অবস্থা",
+   "mnemonic": ["exigency ~ exit + emergency;you remember the emergency exit, only when at the time of an urgent situation."],
+   "sentence": ["In this exigency, we must look for aid from our allies."]
+ },
+ {
+   "wordID": 132,
+   "title": "extrapolation",
+   "meaning": "projection; conjecture",
+   "banglaMeaning": "বহির্পাতন",
+   "mnemonic": ["during election time many news channels show extrapole of elections they just try to make predict  who will going to win election based on current known information extrapolation is similar"],
+   "sentence": ["The fee is typically an extrapolation of the amount the company donates."]
+ },
+ {
+   "wordID": 133,
+   "title": "facetious",
+   "meaning": "joking (often inappropriately); humorous",
+   "banglaMeaning": "সদানন্দ",
+   "mnemonic": ["someone who makes funny faces; facetious >>> face is not serious"],
+   "sentence": ["Your facetious remarks are not appropriate at this serious moment."]
+ },
+ {
+   "wordID": 134,
+   "title": "facilitate",
+   "meaning": "help bring about; make less difficult",
+   "banglaMeaning": "সহজ করা",
+   "mnemonic": ["when you provide facilities(facilit+ ate).. it makes things less difficult."],
+   "sentence": ["He tried to facilitate repayment of the loan by getting a part-time job."]
+ },
+ {
+   "wordID": 135,
+   "title": "fallacious",
+   "meaning": "false; misleading",
+   "banglaMeaning": "প্রতারণাপূর্ণ",
+   "mnemonic": ["fallacious.split it like fallac+ious...if you just concentrate on fallac..it look like false,......so think that something is based on a false or incorrect notion....."],
+   "sentence": ["Your reasoning must be fallacious because it leads to a ridiculous answer."]
+ },
+ {
+   "wordID": 136,
+   "title": "fatuous",
+   "meaning": "brainless; inane; foolish, yet smug",
+   "banglaMeaning": "বোকা",
+   "mnemonic": ["remembles fat ass an ass is considered foolish"],
+   "sentence": ["He is far too intelligent to utter such fatuous remarks."]
+ },
+ {
+   "wordID": 137,
+   "title": "fawning",
+   "meaning": "trying to please by behaving obsequiously, flattering, or cringing",
+   "banglaMeaning": "তোষামোদী",
+   "mnemonic": ["relate it with fan..imagine of a crazy fan who always try to exhibit his affection....and court a favor to be with you whole day by flattering with you.."],
+   "sentence": ["She was constantly surrounded by a group of fawning admirers who had hoped to win some favor."]
+ },
+ {
+   "wordID": 138,
+   "title": "felicitous",
+   "meaning": "apt; suitably expressed; well chosen",
+   "banglaMeaning": "সুখপূর্ণ",
+   "mnemonic": ["felicitous sounds like felicitation... in felicitation the person is praised with suitable, apt , well chosen remarks.."],
+   "sentence": ["Her first experience in contemporary art was less felicitous, but no less powerful."]
+ },
+ {
+   "wordID": 139,
+   "title": "fervor",
+   "meaning": "Glowing ardor; intensity of feeling",
+   "banglaMeaning": "আবেগের তীব্রতা",
+   "mnemonic": ["fervor - relate it to exam fever. u become so much ardent and enthusiastic to study for that one night to get good marks.. u have an intense feeling to study.. hope this helps"],
+   "sentence": ["Their kiss was full of the fervor of first love."]
+ },
+ {
+   "wordID": 140,
+   "title": "flag",
+   "meaning": "droop; grow feeble",
+   "banglaMeaning": "নিস্তেজ হত্তয়া",
+   "mnemonic": ["flag always waves in the air because it is loosely hanged (drooped) to rod"],
+   "sentence": ["They were flagged for false starts on back-to-back plays in the first quarter."]
+ },
+ {
+   "wordID": 141,
+   "title": "fledgling",
+   "meaning": "inexperienced",
+   "banglaMeaning": "অনভিজ্ঞ লোক",
+   "mnemonic": ["sounds similar to sledging in cricket...normally inexperience young players if unable to get wickets than do sledging..hope this ll help"],
+   "sentence": ["His opponents argued that the minority government was unconstitutional and that his policy program didn�t address the fledgling country�s problems."]
+ },
+ {
+   "wordID": 142,
+   "title": "flout",
+   "meaning": "reject; mock; show contempt for",
+   "banglaMeaning": "বিদ্রুপ",
+   "mnemonic": ["flout... foul + out. when a player is sent out by foul, the player shows his contempt to the referee."],
+   "sentence": ["The headstrong youth flouted all authority; he refused to be curbed."]
+ },
+ {
+   "wordID": 143,
+   "title": "foment",
+   "meaning": "stir up; instigate",
+   "banglaMeaning": "প্ররোচিত করা; সেঁক দেওয়া",
+   "mnemonic": ["foam starts to appear once you profusely foment (stir up) a soapy hot water bucket(2nd meaning )."],
+   "sentence": ["This report will foment disssension in the club."]
+ },
+ {
+   "wordID": 144,
+   "title": "forestall",
+   "meaning": "prevent by taking action in advance",
+   "banglaMeaning": "কিছু আগে করা",
+   "mnemonic": ["fore means before. stall means to stop. hence forestall == before stop. i.e to stop something before it happens."],
+   "sentence": ["Perhaps they are trying to forestall messy policy debates that divide their party."]
+ },
+ {
+   "wordID": 145,
+   "title": "frugality",
+   "meaning": "thrift; economy",
+   "banglaMeaning": "মিতব্যয়িতা",
+   "mnemonic": ["frugal means avoiding waste"],
+   "sentence": ["In these economically difficult days businesses must practice frugality or risk bankruptcy."]
+ },
+ {
+   "wordID": 146,
+   "title": "futile",
+   "meaning": "useless; hopeless; ineffectual",
+   "banglaMeaning": "অকার্যকর",
+   "mnemonic": ["she has (gain)ed  weight but is not (say)ing it which means, she is denying the fact."],
+   "sentence": ["Why waste your time on futile pursuits?"]
+ },
+ {
+   "wordID": 147,
+   "title": "gainsay",
+   "meaning": "Deny",
+   "banglaMeaning": "অস্বীকার করা",
+   "mnemonic": ["futile is not fertile.. hence not fruitful"],
+   "sentence": ["She was too honest to gainsay the truth of the report."]
+ },
+ {
+   "wordID": 148,
+   "title": "garrulous",
+   "meaning": "loquacious; talkative; wordy",
+   "banglaMeaning": "অতিভাষী",
+   "mnemonic": ["(garrulous can be related to girls when pronounced)and girls talk more than boys"],
+   "sentence": ["Usually this involves a few perfunctory sentences but yesterday he was feeling unusually garrulous and it took me a while to get away from him."]
+ },
+ {
+   "wordID": 149,
+   "title": "goad",
+   "meaning": "urge on",
+   "banglaMeaning": "উত্সাহ দেত্তয়া",
+   "mnemonic": ["sounds like 'go and do [it]'"],
+   "sentence": ["He was goaded by his friends until he yielded to their wishes."]
+ },
+ {
+   "wordID": 150,
+   "title": "gouge",
+   "meaning": "Overcharge",
+   "banglaMeaning": "প্রতারণা",
+   "mnemonic": ["in slang language we call goggles as gouge - so when you buy a pair of branded gouge, which are expensive, you think the shopkeeper is overcharging you."],
+   "sentence": ["In that fight, all the rules were forgotten; the adversaries bit, kicked, and tried to gouge each other's eyes."]
+ },
+ {
+   "wordID": 151,
+   "title": "grandiloquent",
+   "meaning": "pompous; bombastic; using high-sounding language",
+   "banglaMeaning": "জাঁকজমকপূর্ণ",
+   "mnemonic": ["grand+eloquent -- only an eloquent speaker can deliver a pompous/bombastic speech in front a huge/grand crowd"],
+   "sentence": ["The politician could bever speak simply; she was always grandiloquent."]
+ },
+ {
+   "wordID": 152,
+   "title": "gregarious",
+   "meaning": "Sociable",
+   "banglaMeaning": "দলপ্রিয়",
+   "mnemonic": ["remember aggregation means gathering something together...similarily aggregation -> gregation ->gregarious"],
+   "sentence": ["Typically, party-throwers are gregarious; hermits are not."]
+ },
+ {
+   "wordID": 153,
+   "title": "guileless",
+   "meaning": "without deceit",
+   "banglaMeaning": "ছলাকলাশূন্য",
+   "mnemonic": ["guile' means to deceive, guile+less means no deception, only honesty."],
+   "sentence": ["He is naive, simple, and guileless; he cannot be guilty of fraud."]
+ },
+ {
+   "wordID": 154,
+   "title": "gullible",
+   "meaning": "easily deceived",
+   "banglaMeaning": "অতিসরল",
+   "mnemonic": ["gullible = gull + ible = girl/galli + able a girl who is able to be tricked or deceived easily."],
+   "sentence": ["He was naive and gullible in business in a way he was not in war."]
+ },
+ {
+   "wordID": 155,
+   "title": "harangue",
+   "meaning": "long, passionate, and vehement speech",
+   "banglaMeaning": "বাগাড়ম্বরপূর্ণ বক্তৃতা",
+   "mnemonic": ["she gave an aggressive speech because of her anger"],
+   "sentence": ["In her lengthy harangue, the principal berated the offenders."]
+ },
+ {
+   "wordID": 156,
+   "title": "homogeneous",
+   "meaning": "of the same kind",
+   "banglaMeaning": "সজাতি",
+   "mnemonic": ["n.a."],
+   "sentence": ["This notion of difference focuses on women as homogeneous ; as though they all are alike, and different from men in the same way."]
+ },
+ {
+   "wordID": 157,
+   "title": "hyperbole",
+   "meaning": "exaggeration; overstatement",
+   "banglaMeaning": "অতিশয়োক্তি",
+   "mnemonic": ["hyper(beyond the limit)+bole(means speak)..so someone who gives the statement beyond his limit..overstating basically."],
+   "sentence": ["This salesman is guilty of hyperbole in describing his product; it is wise to discount his claims."]
+ },
+ {
+   "wordID": 158,
+   "title": "iconoclastic",
+   "meaning": "Attacking cherished traditions",
+   "banglaMeaning": "কালাপাহাড়ী",
+   "mnemonic": ["icons-ideals; clast is like clash... so iconoclast is someone whose ideas clash with the traditional ideals."],
+   "sentence": ["George Bernard Shaw's iconoclastic plays often startled more conventional people."]
+ },
+ {
+   "wordID": 159,
+   "title": "idolatry",
+   "meaning": "Worship of idols; excessive admiration",
+   "banglaMeaning": "মূর্তিপূজা",
+   "mnemonic": ["idol + adulatory. adulatory means excessive praising"],
+   "sentence": ["Such idolatry of singers of country music is typical of the excessive enthusiasm of youth."]
+ },
+ {
+   "wordID": 160,
+   "title": "immutable",
+   "meaning": "Unchangeable",
+   "banglaMeaning": "অপরিবর্তনীয়",
+   "mnemonic": ["mutation implies changes in genes, so immutable means cannot change"],
+   "sentence": ["Scientists are constantly seeking to discover the immutable laws of nature."]
+ },
+ {
+   "wordID": 161,
+   "title": "impair",
+   "meaning": "injure; hurt",
+   "banglaMeaning": "ভাঙ্গা",
+   "mnemonic": ["opposite of repair. repair is to mend or fix, impair is to injure"],
+   "sentence": ["This arrest will impair her reputation in the community."]
+ },
+ {
+   "wordID": 162,
+   "title": "impassive",
+   "meaning": "without feeling; imperturbable; stoical",
+   "banglaMeaning": "অবিচলিত",
+   "mnemonic": ["a person saying I am passive (not active), that means he has no feelings, emotions."],
+   "sentence": ["I waited for the driver to glare at me, but his face was impassive."]
+ },
+ {
+   "wordID": 163,
+   "title": "impede",
+   "meaning": "hinder; block",
+   "banglaMeaning": "ব্যাহত করা",
+   "mnemonic": ["in electronics, resistance is for DC and impedance is AC requivalent"],
+   "sentence": ["The growth nearly doubled his body weight and impeded his ability to walk."]
+ },
+ {
+   "wordID": 164,
+   "title": "impermeable",
+   "meaning": "impervious; not permitting passage through its substance",
+   "banglaMeaning": "অপ্রবেশ্য",
+   "mnemonic": ["im(no)+permeable(permission)that means no permission for seepage"],
+   "sentence": ["This new material is impermeable to liquids."]
+ },
+ {
+   "wordID": 165,
+   "title": "imperturbable",
+   "meaning": "calm; placid",
+   "banglaMeaning": "শান্ত",
+   "mnemonic": ["the person who never babbles (talks foolish) is a very cool, calm and peaceful guy."],
+   "sentence": ["Wellington remained imperturbable and in full command of the situation in spite of the hyteria and panic."]
+ },
+ {
+   "wordID": 166,
+   "title": "impervious",
+   "meaning": "impenetrable; incapable of being damaged or distressed",
+   "banglaMeaning": "অভেদ্য",
+   "mnemonic": ["im(not)+pravesh(enter) so unpenetrable�"],
+   "sentence": ["You cannot change their habits for their minds are impervious to reasoning."]
+ },
+ {
+   "wordID": 167,
+   "title": "implacable",
+   "meaning": "incapable of being pacified",
+   "banglaMeaning": "হৃদয়হীন",
+   "mnemonic": ["sounds like impleasable -- some one who cannot be pleased or appeased -- not pacifiable"],
+   "sentence": ["Madame Defarge was the implacable enemy of the Evremonde family."]
+ },
+ {
+   "wordID": 168,
+   "title": "implicit",
+   "meaning": "understood but not stated",
+   "banglaMeaning": "অন্তর্নিহিত",
+   "mnemonic": ["n.a."],
+   "sentence": ["Jack never told Jill he adored her; he believed his love was implicit in his deeds."]
+ },
+ {
+   "wordID": 169,
+   "title": "implode",
+   "meaning": "burst inward",
+   "banglaMeaning": "কেন্দ্রীভূত করা",
+   "mnemonic": ["opposite of explode"],
+   "sentence": ["After her husband died, she felt she was \"a minute way from imploding.\""]
+ },
+ {
+   "wordID": 170,
+   "title": "inadvertently",
+   "meaning": "unintentionally; by oversight; carelessly",
+   "banglaMeaning": "অনবধানতাবশত",
+   "mnemonic": ["in + advertisements...without getting an idea from the advertisement we end up buying wrong product i.e. inadvertently"],
+   "sentence": ["She inadvertently omitted two questions on the examination and mismarked her answer sheet."]
+ },
+ {
+   "wordID": 171,
+   "title": "inchoate",
+   "meaning": "adj.recently begun; rudimentary; elementary",
+   "banglaMeaning": "অপরিণত",
+   "mnemonic": ["choate sounds like 'chote', means not fully grown up, in the initial stage of life."],
+   "sentence": ["Before the Creation, the world was an inchoate mass."]
+ },
+ {
+   "wordID": 172,
+   "title": "lack",
+   "meaning": "of harmony; absurdity",
+   "banglaMeaning": "অনৈক্য",
+   "mnemonic": ["congress -- no unity"],
+   "sentence": ["This is matter of the flesh and the lack of personal integrity."]
+ },
+ {
+   "wordID": 173,
+   "title": "inconsequential",
+   "meaning": "insignificant; unimportant",
+   "banglaMeaning": "অবান্তর",
+   "mnemonic": ["consequence means result- we are never worried about the result of inconsequential or worthless things."],
+   "sentence": ["We talked about inconsequential stuff, basically where we went to school, where we worked, so on and so forth."]
+ },
+ {
+   "wordID": 174,
+   "title": "incorporate",
+   "meaning": "introduce something into a larger whole; combine; unite",
+   "banglaMeaning": "সমিতিবদ্ধ",
+   "mnemonic": ["n.a."],
+   "sentence": ["The schools will need to agree to incorporate nutrition education into classrooms and to promote health messaging."]
+ },
+ {
+   "wordID": 175,
+   "title": "indeterminate",
+   "meaning": "uncertain; not clearly fixed; indefinite",
+   "banglaMeaning": "অনির্দিষ্ট",
+   "mnemonic": ["opposite of determinate. determinate means precise, limited or fixed."],
+   "sentence": ["That interest rates shall rise appears certain; when they will do so, however, remains indeterminate."]
+ },
+ {
+   "wordID": 176,
+   "title": "indigence",
+   "meaning": "poverty",
+   "banglaMeaning": "অভাব",
+   "mnemonic": ["indica and zen cars are owned by poor people. antonym:'opulence' which means 'rich' mnemonic :opel astra(its a car owned by very rich people)"],
+   "sentence": ["Thousands of families, once wealthy, were suddenly reduced to indigence."]
+ },
+ {
+   "wordID": 177,
+   "title": "indolent",
+   "meaning": "lazy",
+   "banglaMeaning": "অলস",
+   "mnemonic": ["indolent sounds like indoor and the person who stays indoor are lazy."],
+   "sentence": ["He also keeps a sharp lookout for thieves, delinquents and indolent workers."]
+ },
+ {
+   "wordID": 178,
+   "title": "inert",
+   "meaning": "inactive; lacking power to move",
+   "banglaMeaning": "নিষ্ক্রিয়",
+   "mnemonic": ["inert gases hardly react, therefore inert means lacking ability to move or act."],
+   "sentence": ["They moved away from Gray's inert body and waited for the machine to deliver the jolt of electricity."]
+ },
+ {
+   "wordID": 179,
+   "title": "ingenuous",
+   "meaning": "naive and trusting; young; unsophisticated",
+   "banglaMeaning": "মনখোলা",
+   "mnemonic": ["in+genuine- in genuine relationship people are naive and trusting to each other."],
+   "sentence": ["Although she was over forty, the movie star still insisted that she be cast as an ingenuous sweet young lady."]
+ },
+ {
+   "wordID": 180,
+   "title": "inherent",
+   "meaning": "firmly established by nature or habit",
+   "banglaMeaning": "সহজাত",
+   "mnemonic": ["in+ here"],
+   "sentence": ["His inherent love of justice compelled him to come to their aid."]
+ },
+ {
+   "wordID": 181,
+   "title": "innocuous",
+   "meaning": "harmless",
+   "banglaMeaning": "নির্দোষ",
+   "mnemonic": ["in(not) + nocuous(noxious) means not noxious. something which is not noxious is harmless."],
+   "sentence": ["Let him drink it; it is innocuous and will have no ill effect."]
+ },
+ {
+   "wordID": 182,
+   "title": "unconscious",
+   "meaning": "unresponsive",
+   "banglaMeaning": "অনুভূতিশূন্য",
+   "mnemonic": ["without sense"],
+   "sentence": ["Police say they found the man unconscious in a wooded area near the scene of the crash."]
+ },
+ {
+   "wordID": 183,
+   "title": "insinuate",
+   "meaning": "hint; imply; creep in",
+   "banglaMeaning": "আভাসে-ইঙ্গিতে বলা",
+   "mnemonic": ["insinuate sounds like sign. it has something to do with signs .i.e. hint"],
+   "sentence": ["What are you trying to insinuate by that remark?"]
+ },
+ {
+   "wordID": 184,
+   "title": "insipid",
+   "meaning": "Lacking in flavor; dull",
+   "banglaMeaning": "স্বাদহীন",
+   "mnemonic": ["when you do not sip it means the juice lacks flavor."],
+   "sentence": ["Flat prose and flat ginger ale are equally insipid: both lack sparkle."]
+ },
+ {
+   "wordID": 185,
+   "title": "insularity",
+   "meaning": "narrow-mindedness; isolation",
+   "banglaMeaning": "সংকীর্ণচিত্ততা, বিচ্ছিন্নতা;",
+   "mnemonic": ["by insulating, we isolate the wires from the environment."],
+   "sentence": ["The insularity of the islanders manifested itself in their suspicion of anyuthing foreign."]
+ },
+ {
+   "wordID": 186,
+   "title": "intractable",
+   "meaning": "unruly; stubborn; unyielding",
+   "banglaMeaning": "একগুঁয়ে",
+   "mnemonic": ["opposite of tractable"],
+   "sentence": ["The horse was intractable and refused to enter the starting gate."]
+ },
+ {
+   "wordID": 187,
+   "title": "intransigence",
+   "meaning": "n. refusal of any compromise; stubbornness",
+   "banglaMeaning": "জেদীতা",
+   "mnemonic": ["can be thought of as in-transit, lacking movement when you are stubborn"],
+   "sentence": ["The intransigence of both parties in the dispute makes an early settlement almost impossible to obtain."]
+ },
+ {
+   "wordID": 188,
+   "title": "inundate",
+   "meaning": "overwhelm; flood; submerge",
+   "banglaMeaning": "প্লাবিত",
+   "mnemonic": ["i+nun +date....i asked the nuns for a date and i was flooded with letters from christian societies for violating the social norms."],
+   "sentence": ["The tremendous waves inundated the town."]
+ },
+ {
+   "wordID": 189,
+   "title": "inured",
+   "meaning": "adj. accustomed; hardened",
+   "banglaMeaning": "অভ্যস্ত",
+   "mnemonic": ["someone injured again and again will become tough"],
+   "sentence": ["She became inured to the Alaskan cold."]
+ },
+ {
+   "wordID": 190,
+   "title": "invective",
+   "meaning": "n. abuse",
+   "banglaMeaning": "আক্রমণমূলক",
+   "mnemonic": ["envy + active or active jealousy can cause you to abuse the other person."],
+   "sentence": ["He had expected criticism but not the invective that greeted his proposal."]
+ },
+ {
+   "wordID": 191,
+   "title": "irascible",
+   "meaning": "irritable; easily angered",
+   "banglaMeaning": "একরোখা",
+   "mnemonic": ["concentrate on rasc- a rascal is one who is irritable, choleric, shor-tempered & hotheaded"],
+   "sentence": ["Her irascible temper frightened me."]
+ },
+ {
+   "wordID": 192,
+   "title": "irresolute",
+   "meaning": "uncertain how to act; weak",
+   "banglaMeaning": "অস্থিরসঙ্কল্প",
+   "mnemonic": ["(ir)not knowing... how to make resolutions."],
+   "sentence": ["She had no respect for him because he seemed weak-willed and irresolute."]
+ },
+ {
+   "wordID": 193,
+   "title": "itinerary",
+   "meaning": "plan of a trip",
+   "banglaMeaning": "ভ্রমণবৃত্তান্ত",
+   "mnemonic": ["generally plane ticket is referred as itinerary"],
+   "sentence": ["They�ve been sending me all kinds of stuff about my itinerary and what protocol will be observed in each district."]
+ },
+ {
+   "wordID": 194,
+   "title": "laconic",
+   "meaning": "brief and to the point",
+   "banglaMeaning": "অল্পকথায় অর্থপূর্ণ",
+   "mnemonic": ["lac..lack,  so lack of words in speech"],
+   "sentence": ["Many of the characters portrayed by Clint Eastwood are laconic types: strong men of few words."]
+ },
+ {
+   "wordID": 195,
+   "title": "lassitude",
+   "meaning": "languor; weariness",
+   "banglaMeaning": "অবসন্নতা",
+   "mnemonic": ["a glass of lassi (buttermilk) induces weariness, lethargy, languor"],
+   "sentence": ["The hot, tropical weather created a feeling of lassitude and encouraged drowsiness."]
+ },
+ {
+   "wordID": 196,
+   "title": "latent",
+   "meaning": "potential but undeveloped; dormant; hidden",
+   "banglaMeaning": "গুপ্ত",
+   "mnemonic": ["regroup the words and spell it as talent.. many people have potential(talent..)but undeveloped..where as some people hide their talent.."],
+   "sentence": ["Her latent talent was discovered by accident."]
+ },
+ {
+   "wordID": 197,
+   "title": "laud",
+   "meaning": "v. praise",
+   "banglaMeaning": "গুণকীর্তন",
+   "mnemonic": ["o, lord! let me laud you for all your help, applaud"],
+   "sentence": ["It deserves to be lauded and praised as much as it deserves to be scrutinized and picked apart."]
+ },
+ {
+   "wordID": 198,
+   "title": "lethargic",
+   "meaning": "drowsy; dull",
+   "banglaMeaning": "অলস",
+   "mnemonic": ["Sounds like alergic. When you have lack of interest in doing something i.e. alergy"],
+   "sentence": ["The stuffy room made her lethargic; she felt as if she was about to nod off."]
+ },
+ {
+   "wordID": 199,
+   "title": "levee",
+   "meaning": "stone embankment to prevent flooding",
+   "banglaMeaning": "নদীতীরের বাঁধ",
+   "mnemonic": ["sounds like level. we level the land, with levee so that there is no flooding"],
+   "sentence": ["As the river rose and threatened to overflow the levee, emergency workers rushed to reinforce the walls."]
+ },
+ {
+   "wordID": 200,
+   "title": "levity",
+   "meaning": "(n.) a lack of seriousness or earnestness, especially about things that should be treated with respect; buoyancy, lightness in weight",
+   "banglaMeaning": "মর্যাদাজ্ঞানহীন আচরণ",
+   "mnemonic": ["lev(leave)+it+y(.yaar)..you casually leave things without any seriousness"],
+   "sentence": ["Stop giggling abd wriggling around in the pew; such levity is improper in church."]
+ },
+ {
+   "wordID": 201,
+   "title": "log",
+   "meaning": "record of a voyage or flight; record of day-to-day activities",
+   "banglaMeaning": "নথি",
+   "mnemonic": ["every mobile has a log file, in which all your call records are stored."],
+   "sentence": ["Flight logs in the Appleby data show no sign that Hamilton's plane ever returned to the Isle of Man."]
+ },
+ {
+   "wordID": 202,
+   "title": "loquacious",
+   "meaning": "talkative",
+   "banglaMeaning": "বহুভাষী",
+   "mnemonic": ["it is derived from the root word 'loqua', which refers to speech or talk"],
+   "sentence": ["She is very loquacious and can speak on the telephone for hours."]
+ },
+ {
+   "wordID": 203,
+   "title": "lucid",
+   "meaning": "easily understood; clear; intelligible",
+   "banglaMeaning": "সহজবোধ্য",
+   "mnemonic": ["lucid has root 'luc', means 'light'. Under the light, we easily understand everything"],
+   "sentence": ["Her explanation was lucid enought for a child to grasp."]
+ },
+ {
+   "wordID": 204,
+   "title": "luminous",
+   "meaning": "shining; issuing light",
+   "banglaMeaning": "আলোকদায়ক",
+   "mnemonic": ["luminous = luminance ~ bright"],
+   "sentence": ["The sun is a luminous body."]
+ },
+ {
+   "wordID": 205,
+   "title": "magnanimity",
+   "meaning": "generosity",
+   "banglaMeaning": "মহানুভবতা",
+   "mnemonic": ["magnanimaous, nani ma in hindi, is always 'generous' to us"],
+   "sentence": ["Noted for his magnanimity, philanthropist Eugene Lang donated millions to charity."]
+ },
+ {
+   "wordID": 206,
+   "title": "malingerer",
+   "meaning": "one who feigns illness to escape duty",
+   "banglaMeaning": "রোগভানকারী",
+   "mnemonic": ["ma linger= child lingering around her mom to avoid going to school."],
+   "sentence": ["The captain ordered the sergeant to punish all malingerers and force them to work."]
+ },
+ {
+   "wordID": 207,
+   "title": "malleable",
+   "meaning": "capable of being shaped by pounding; impressionable",
+   "banglaMeaning": "ঘাতসহ",
+   "mnemonic": ["relate with meltable; so possible to reshape"],
+   "sentence": ["Gold is a malleable metal."]
+ },
+ {
+   "wordID": 208,
+   "title": "maverick",
+   "meaning": "rebel; nonconformist",
+   "banglaMeaning": "বাউণ্ডুলে",
+   "mnemonic": ["mave+'rick' sounds like ricky ponting who is rebellious and non-conformist as he does not believe in umpire descisions during india's cricket match"],
+   "sentence": ["He was the quintessential intellectual maverick - a man who thrived on bending the rules and violating the regulations."]
+ },
+ {
+   "wordID": 209,
+   "title": "mendacious",
+   "meaning": "lying; habitually dishonest",
+   "banglaMeaning": "মিথ্যাবাদী",
+   "mnemonic": ["mendacious = requiring mending (correction)"],
+   "sentence": ["He was pathological liar, and his friends learned to discount his mendacious stories."]
+ },
+ {
+   "wordID": 210,
+   "title": "metamorphosis",
+   "meaning": "change of form",
+   "banglaMeaning": "রুপান্তর",
+   "mnemonic": ["meta means many + morp (derived from morphic) means shape or form."],
+   "sentence": ["The metamorphosis of caterpillar to butterfly is typical of many such changes in animal life."]
+ },
+ {
+   "wordID": 211,
+   "title": "meticulous",
+   "meaning": "Excessively careful; painstaking; scrupulous",
+   "banglaMeaning": "অতিসতর্ক",
+   "mnemonic": ["it sounds like matriculation(admission to a college).to  get matriculation we  should be as a meticulous(careful) aspirant to clear the exam."],
+   "sentence": ["He was meticulous in checking his accounts and never made mistakes."]
+ },
+ {
+   "wordID": 212,
+   "title": "misanthrope",
+   "meaning": "one who hates mankind",
+   "banglaMeaning": "মানুষ্যবিদ্বেষী",
+   "mnemonic": ["misien' in greek means 'to hate' and 'anthropos' means 'mankind'. So misanthrope means one who hates mankind"],
+   "sentence": ["We thought the hermit was a miantrope because he shunned our society."]
+ },
+ {
+   "wordID": 213,
+   "title": "mitigate",
+   "meaning": "appease; moderate",
+   "banglaMeaning": "উপশম করা",
+   "mnemonic": ["in I.T. it is always used with risk. Risk Mitigation is the process of reducing risk"],
+   "sentence": ["Nothing he did could mitigate her wrath; she was unforgiving."]
+ },
+ {
+   "wordID": 214,
+   "title": "mollify",
+   "meaning": "Soothe",
+   "banglaMeaning": "শান্ত করা",
+   "mnemonic": ["mollify sounds like nullify...so just think of nullifying something...nullifying your temper"],
+   "sentence": ["We tried to mollify the hysterical child by promising her many gifts."]
+ },
+ {
+   "wordID": 215,
+   "title": "morose",
+   "meaning": "ill-humored; sullen; melancholy",
+   "banglaMeaning": "বিমর্ষ",
+   "mnemonic": ["if you give 'sad' person a 'rose', he will be happy"],
+   "sentence": ["When we first meet Hamlet, we find him morose and depressed."]
+ },
+ {
+   "wordID": 216,
+   "title": "mundane",
+   "meaning": "Worldly as opposed to spiritual; everyday",
+   "banglaMeaning": "জাগতিক",
+   "mnemonic": ["monday, tuesday, wednesday....everyday"],
+   "sentence": ["He was concerned only with mundane matters, especially the daily stock market quotations."]
+ },
+ {
+   "wordID": 217,
+   "title": "negate",
+   "meaning": "Cancel out; nullify; deny",
+   "banglaMeaning": "অস্বীকার করা",
+   "mnemonic": ["n.a."],
+   "sentence": ["Patient approach play is negated in favor of quick passes up to the front three."]
+ },
+ {
+   "wordID": 218,
+   "title": "neophyte",
+   "meaning": "Recent convert; beginner",
+   "banglaMeaning": "নবদীক্ষিত ব্যক্তি",
+   "mnemonic": ["neo = the matrix hero' and 'phyte = fight'. neo fights in matrix movie as a beginner or new comer to save the revolution."],
+   "sentence": ["This monuntain slope contains slides that will challenge esperts as well as neophytes."]
+ },
+ {
+   "wordID": 219,
+   "title": "obdurate",
+   "meaning": "adj. stubborn",
+   "banglaMeaning": "একগুঁয়ে",
+   "mnemonic": ["ob+dura (relate it to word durability). so, anything which has durability is stubborn."],
+   "sentence": ["He was obdurate in his refusal to listen to our complaints."]
+ },
+ {
+   "wordID": 220,
+   "title": "obsequious",
+   "meaning": "Slavishly attentive; servile; sycophantic",
+   "banglaMeaning": "চাটুকার",
+   "mnemonic": ["obse(ssed)-qui(yes in frech)-ous = always obsessed with saying yes to all"],
+   "sentence": ["The only problem is that when they came back, the panel was as obsequious as ever and they let him go on and on."]
+ },
+ {
+   "wordID": 221,
+   "title": "obviate",
+   "meaning": "Make unnecessary; get rid of",
+   "banglaMeaning": "কৌশলে পরিহার করা",
+   "mnemonic": ["viate sounds like deviate. we deviate ourselves from unnecessary things."],
+   "sentence": ["I hope this contribution will obviate any need for further collections of funds."]
+ },
+ {
+   "wordID": 222,
+   "title": "occlude",
+   "meaning": "shut; close",
+   "banglaMeaning": "বন্ধ করে দেওয়া",
+   "mnemonic": ["sounds like conclude. Means close or shut something."],
+   "sentence": ["A blood clot occluded an artery to the heart."]
+ },
+ {
+   "wordID": 223,
+   "title": "officious",
+   "meaning": "meddlesome; excessively pushy in offering one's services",
+   "banglaMeaning": "অনধিকারচর্চী",
+   "mnemonic": ["sounds similar to office. imagine a office where people are intrusive in a meddling or offensive manner, interfering"],
+   "sentence": ["An officious young woman dressed like a 1960s airline flight attendant blocked my way."]
+ },
+ {
+   "wordID": 224,
+   "title": "onerous",
+   "meaning": "burdensome",
+   "banglaMeaning": "গুরুভার",
+   "mnemonic": ["sounds like 'on us'. when something is on us, we feel burdensome"],
+   "sentence": ["He asked for an assistant because his work load was too onerous."]
+ },
+ {
+   "wordID": 225,
+   "title": "opprobrium",
+   "meaning": "infamy; vilification",
+   "banglaMeaning": "নিন্দা",
+   "mnemonic": ["if you take opium(banned drug) you will be criticized, humiliated & put to shame."],
+   "sentence": ["He refused to defend himself against the slander and opprobrium hurled against him by the newspapers."]
+ },
+ {
+   "wordID": 226,
+   "title": "oscillate",
+   "meaning": "vibrate; waver",
+   "banglaMeaning": "স্পন্দিত হত্তয়া",
+   "mnemonic": ["n.a."],
+   "sentence": ["It is interesting to note how public opinion oscillates between the extremes of optimism and pessimism."]
+ },
+ {
+   "wordID": 227,
+   "title": "ostentatious",
+   "meaning": "showy; pretentious; trying to attract attention",
+   "banglaMeaning": "জাঁকজমকপ্রিয়",
+   "mnemonic": ["read it as stuntatious (stunts), you perform stunts to attract attention, showy."],
+   "sentence": ["Trump's latest casino in Atlantic City is the most ostentatious gambling place in the East."]
+ },
+ {
+   "wordID": 228,
+   "title": "paragon",
+   "meaning": "model of perfection",
+   "banglaMeaning": "সম্পূর্ণতার আদর্শ",
+   "mnemonic": ["sounds like pentagon. The Pentagon, headquarters of the United States Department of Defense is model of perfection."],
+   "sentence": ["The class disliked him because the teacher was always pointing him out as a paragon of virtue."]
+ },
+ {
+   "wordID": 229,
+   "title": "partisan",
+   "meaning": "one-sided; prejudiced; committed to a party",
+   "banglaMeaning": "পক্ষভুক্ত লোক",
+   "mnemonic": ["parti(think of a political party)+san(son)...so a father who is favouring his son's political party, instead of a good party."],
+   "sentence": ["On certain issues of conscience, she refused to take a partisan stand."]
+ },
+ {
+   "wordID": 230,
+   "title": "pathological",
+   "meaning": "Pertaining to disease",
+   "banglaMeaning": "রোগবিদ্যাগত",
+   "mnemonic": ["relating to pathogens (viruses, bacterium or micro-organisms)"],
+   "sentence": ["As we study the pathological aspects of this disease, we must not overlook the psychological elements."]
+ },
+ {
+   "wordID": 231,
+   "title": "paucity",
+   "meaning": "Scarcity",
+   "banglaMeaning": "অভাব",
+   "mnemonic": ["when you pause a production line, there would be scarcity of goods"],
+   "sentence": ["They closed the restaurant because the paucity of customers made it uneconomical to operate."]
+ },
+ {
+   "wordID": 232,
+   "title": "pedantic",
+   "meaning": "Showing off learning; bookish",
+   "banglaMeaning": "বিচারবুদ্ধিহীন পণ্ডিতসুলভ",
+   "mnemonic": ["sounds like 'pundit', pundits are usually very bookish."],
+   "sentence": ["Leaving his decisions with humorous, down-to-earth anecdotes, Judge Walker was not at all pedantic legal scholar."]
+ },
+ {
+   "wordID": 233,
+   "title": "penchant",
+   "meaning": "Strong inclination; liking",
+   "banglaMeaning": "আসক্তি",
+   "mnemonic": ["you have a strong liking for something that enchants(attracts) you"],
+   "sentence": ["He had a strong penchant for sculpture and owned many statues."]
+ },
+ {
+   "wordID": 234,
+   "title": "penury",
+   "meaning": "Severe poverty; stinginess",
+   "banglaMeaning": "অভাব",
+   "mnemonic": ["I have only one penny and a rupee"],
+   "sentence": ["When his pension fund failed, George feared he would end his days in penury."]
+ },
+ {
+   "wordID": 235,
+   "title": "perennial",
+   "meaning": "Something long-lasting",
+   "banglaMeaning": "বহুবর্ষজীবী",
+   "mnemonic": ["perennial rivers are rivers that has water throughout the year i.e. they never dry up"],
+   "sentence": ["Tese plants are hardy perennials and will bloom for many years."]
+ },
+ {
+   "wordID": 236,
+   "title": "perfidious",
+   "meaning": "treacherous; disloyal",
+   "banglaMeaning": "বিশ্বাসঘাতক",
+   "mnemonic": ["per+fid+ious, fid stands for fidelity i.e. loyalty. hence perfidious is the opposite"],
+   "sentence": ["His attitude was that of the one and only righteous man in a perfidious and dissolute world."]
+ },
+ {
+   "wordID": 237,
+   "title": "perfunctory",
+   "meaning": "superficial; not thorough; lacking interest, care, or enthusiasm",
+   "banglaMeaning": "অগভীর",
+   "mnemonic": ["if you perform your functions in hurry, means you lack interest"],
+   "sentence": ["The auditor's perfunctory inspection of the books overlooked many errors."]
+ },
+ {
+   "wordID": 238,
+   "title": "permeable",
+   "meaning": "penetrable; porous; allowing liquids or gas to pass through",
+   "banglaMeaning": "ভেদ্য",
+   "mnemonic": ["n.a."],
+   "sentence": ["Glass is permeable to light."]
+ },
+ {
+   "wordID": 239,
+   "title": "pervasive",
+   "meaning": "Spread throughout",
+   "banglaMeaning": "অনুপ্রবেশপ্রবণ",
+   "mnemonic": ["sounds like invasive. when you invade, you spread throughout"],
+   "sentence": ["Tesla is still in the middle of lawsuit from former employee who alleged that women experienced \"unwanted and pervasive harassment.\""]
+ },
+ {
+   "wordID": 240,
+   "title": "phlegmatic",
+   "meaning": "calm; not easily disturbed",
+   "banglaMeaning": "শান্ত",
+   "mnemonic": ["when we hoist a flag we have the reaction to be calm and unexcited."],
+   "sentence": ["The nurse was a cheerful but phlegmatic person, unexcited in the face of sudden emergencies."]
+ },
+ {
+   "wordID": 241,
+   "title": "piety",
+   "meaning": "devoutness; reverence for God",
+   "banglaMeaning": "ভক্তি",
+   "mnemonic": ["pie+tea if we get a pie and a tea when we are hungry we thank god and devout to him. or else when we need them we devout to god..."],
+   "sentence": ["Living her life in prayer and good works, Mother Teresa exemplifies the true sprit of piety."]
+ },
+ {
+   "wordID": 242,
+   "title": "placate",
+   "meaning": "pacify; conciliate",
+   "banglaMeaning": "শান্ত করা",
+   "mnemonic": ["a plate full of tasty food to please(root word) someone."],
+   "sentence": ["The teacher tried to placate the angry mother."]
+ },
+ {
+   "wordID": 243,
+   "title": "plasticity",
+   "meaning": "Ability to be molded",
+   "banglaMeaning": "নমনীয়তা",
+   "mnemonic": ["plasticity-plastic-by heating plastic we can mould it to any shape pretty easily without any breakage."],
+   "sentence": ["When clay dries out, it loses its plasticity and becomes less malleable."]
+ },
+ {
+   "wordID": 244,
+   "title": "platitude",
+   "meaning": "n. trite remark; commonplace statement",
+   "banglaMeaning": "মামুলি মন্তব্য",
+   "mnemonic": ["flat + attitude:something flat does not attract us as it is very common. so you will obviously give trite remarks."],
+   "sentence": ["The platitudes in his speech were applauded by the vast majority in his audience; only a few people"]
+ },
+ {
+   "wordID": 245,
+   "title": "plethora",
+   "meaning": "excess; overabundance",
+   "banglaMeaning": "রক্তাধিক্য",
+   "mnemonic": ["plenty (root word)"],
+   "sentence": ["She offered a plethora of excuses for her shortcomings."]
+ },
+ {
+   "wordID": 246,
+   "title": "plummet",
+   "meaning": "Fall sharply",
+   "banglaMeaning": "ত্তলনদড়ি",
+   "mnemonic": ["plummet rhymes with 'comet' which falls so sharply."],
+   "sentence": ["Johns Hopkins is not alone in seeing its rate plummet over the last three decades."]
+ },
+ {
+   "wordID": 247,
+   "title": "porous",
+   "meaning": "full of pores; like a sieve",
+   "banglaMeaning": "সচ্ছিদ্র",
+   "mnemonic": ["n.a."],
+   "sentence": ["Boundaries that were once porous became fixed, leading to disputes."]
+ },
+ {
+   "wordID": 248,
+   "title": "pragmatic",
+   "meaning": "Practical (as opposed to idealistic); concerned with the practical worth or impact of something",
+   "banglaMeaning": "প্রায়োগিক",
+   "mnemonic": ["pra + gma + tic    =    pra + c + tic + al"],
+   "sentence": ["It is recommended night-table reading in the most pragmatic sense."]
+ },
+ {
+   "wordID": 249,
+   "title": "preamble",
+   "meaning": "Introductory statement",
+   "banglaMeaning": "ভূমিকা",
+   "mnemonic": ["constitution of India has a preamble, which is a brief introductory statement"],
+   "sentence": ["In the preamble to the Constitution, the purpose of the document is set forth."]
+ },
+ {
+   "wordID": 250,
+   "title": "precarious",
+   "meaning": "uncertain; risky",
+   "banglaMeaning": "অনিশ্চিত",
+   "mnemonic": ["pre+care+ious -- we have to take care while doing something risky."],
+   "sentence": ["I think this stock is a precarious investment and advise against its purchase."]
+ },
+ {
+   "wordID": 251,
+   "title": "precipitate",
+   "meaning": "adj. rash, premature, hasty, sudden",
+   "banglaMeaning": "প্রচণ্ডবেগে প্রস্থান করান",
+   "mnemonic": ["pre + anticipate. you don't think/anticipate before you do something. you do it in rash or haste."],
+   "sentence": ["Do not be precipitate in this matter; investigate further."]
+ },
+ {
+   "wordID": 252,
+   "title": "precursor",
+   "meaning": "Forerunner",
+   "banglaMeaning": "অগ্রদূত",
+   "mnemonic": ["precursor' = pre(before) + cursor(that points out) == something that points out in advance == forerunner :)"],
+   "sentence": ["Though Gray and Burns share many traits with the Romantic poets who followed them, most critics consider them precursors of the Romantic Movement, not true Romantics."]
+ },
+ {
+   "wordID": 253,
+   "title": "presumptuous",
+   "meaning": "arrogant; taking liberties",
+   "banglaMeaning": "গর্বিত",
+   "mnemonic": ["focus on 'presum' (presume) ~ to overstep your boundaries by boldly presuming/assuming something."],
+   "sentence": ["When a team hasn't won a World Series in 55 years, it's probably presumptuous to expect anything but the latter."]
+ },
+ {
+   "wordID": 254,
+   "title": "prevaricate",
+   "meaning": "Lie",
+   "banglaMeaning": "কৌশল সত্যকে এড়াইয়া যাওয়া",
+   "mnemonic": ["pre+var(truth)+icate(fabricate) == fabricate the truth"],
+   "sentence": ["People are prevaricating; distracting, making listeners believe things that aren't always factually true."]
+ },
+ {
+   "wordID": 255,
+   "title": "pristine",
+   "meaning": "Characteristic of earlier times; primitive; unspoiled",
+   "banglaMeaning": "আদিম",
+   "mnemonic": ["sounds like priest, they are pure, unspoiled"],
+   "sentence": ["A picture of the original, wall-sized device appears in a spread from Life magazine; Stevenson's version is decidedly less pristine."]
+ },
+ {
+   "wordID": 256,
+   "title": "probity",
+   "meaning": "uprightness; incorruptibility",
+   "banglaMeaning": "ন্যায়পরতা",
+   "mnemonic": ["probe(investigation) is done to verify probity"],
+   "sentence": ["Everyone took his probity for granted; his defalcations, therefore, shocked us all."]
+ },
+ {
+   "wordID": 257,
+   "title": "problematic",
+   "meaning": "doubtful; unsettled; questionable; perplexing",
+   "banglaMeaning": "সন্দেহযুক্ত",
+   "mnemonic": ["(doubt)you always have doubts with while solving problems."],
+   "sentence": ["Obviously, this entire situation is beyond problematic, but the moderators did their jobs as directed."]
+ },
+ {
+   "wordID": 258,
+   "title": "prodigal",
+   "meaning": "wasteful; reckless with money",
+   "banglaMeaning": "অপব্যয়ী",
+   "mnemonic": ["if you want to be pro among gals, you need to waste money"],
+   "sentence": ["The prodigal son squandered his inheritance."]
+ },
+ {
+   "wordID": 259,
+   "title": "profound",
+   "meaning": "deep; not superficial; complete",
+   "banglaMeaning": "গভীরে নিহিত",
+   "mnemonic": ["whatever professional or researchers found has to be deep."],
+   "sentence": ["That doesn't diminish their profound contribution to scientific knowledge�indeed, it enlarges it."]
+ },
+ {
+   "wordID": 260,
+   "title": "prohibitive",
+   "meaning": "Tending to prevent the purchase or use of something; inclined to prevent or forbid",
+   "banglaMeaning": "নিষেধাজ্ঞামূলক",
+   "mnemonic": ["prohibit means restrcit"],
+   "sentence": ["The super computer's price was prohibitive."]
+ },
+ {
+   "wordID": 261,
+   "title": "proliferate",
+   "meaning": "Grow rapidly; spread; multiply",
+   "banglaMeaning": "প্রচুর সংখ্যায় স্বীয় বংশবৃদ্ধি করা",
+   "mnemonic": ["life rate=its always increasing"],
+   "sentence": ["They offer a powerful understanding of why jellyfish and cephalopods are proliferating."]
+ },
+ {
+   "wordID": 262,
+   "title": "propensity",
+   "meaning": "Natural inclination",
+   "banglaMeaning": "প্রবণতা",
+   "mnemonic": ["now a days people are inclined towards 'city' dats y thery r migrating from villages...."],
+   "sentence": ["Convinced of his own talent, Sol has an unfortunate propensity to belittle the talents of others."]
+ },
+ {
+   "wordID": 263,
+   "title": "propitiate",
+   "meaning": "Appease",
+   "banglaMeaning": "শান্ত করা",
+   "mnemonic": ["prof+piti- if you want professor's pity then you would have to appease him/her."],
+   "sentence": ["The natives offered sacrifices to propitiate the gods."]
+ },
+ {
+   "wordID": 264,
+   "title": "propriety",
+   "meaning": "fitness; correct conduct",
+   "banglaMeaning": "উপযুক্ততা",
+   "mnemonic": ["divide the word as propr+iety ..propr(sounds like proper)..hence it refers to being proper or correct in conduct.."],
+   "sentence": ["I want you to behave at this dinner with propriety; don't embarass me."]
+ },
+ {
+   "wordID": 265,
+   "title": "proscribe",
+   "meaning": "ostracize; banish; outlaw",
+   "banglaMeaning": "সমাজচু্যত করা",
+   "mnemonic": ["when you want a magazine, you prescribe(subscribe) it. similarly when you want to stop it, you will have to proscribe.so proscribe = prohibit"],
+   "sentence": ["Antony, Octavius and Lepidus proscribed all those who had conspired against Julius Caesar."]
+ },
+ {
+   "wordID": 266,
+   "title": "pungent",
+   "meaning": "stinging; sharp in taste or smell; caustic",
+   "banglaMeaning": "কটুগন্ধ",
+   "mnemonic": ["pun-punch+agent ,punch a agent he is strong and sharp"],
+   "sentence": ["They offer a powerful understanding of why jellyfish and cephalopods are proliferating."]
+ },
+ {
+   "wordID": 267,
+   "title": "qualified",
+   "meaning": "limited; restricted",
+   "banglaMeaning": "নিয়ন্ত্রিত",
+   "mnemonic": ["primary meaning qualified :above a given standard(quality)secondary meaning:limited in quality(just the opposite)"],
+   "sentence": ["Unable to give the candidate full support, the mayor gave him only a qualified endorsement."]
+ },
+ {
+   "wordID": 268,
+   "title": "quibble",
+   "meaning": "Minor objection or complaint",
+   "banglaMeaning": "কৌশলে পরিহার করা",
+   "mnemonic": ["query + babble (minor objection/murmuring)."],
+   "sentence": ["Do not quibble; I want a straightforward and definite answer."]
+ },
+ {
+   "wordID": 269,
+   "title": "quiescent",
+   "meaning": "at rest; dormant; temporarily inactive",
+   "banglaMeaning": "নিশ্চল",
+   "mnemonic": ["quite + silent"],
+   "sentence": ["After this geyser erupts, it will remain quiescent for twenty-four hours."]
+ },
+ {
+   "wordID": 270,
+   "title": "rarefied",
+   "meaning": "made less dense (of a gas)",
+   "banglaMeaning": "তনু",
+   "mnemonic": ["rare(very less) + fied(like field which means environment), hence environment where gas is very less dense"],
+   "sentence": ["The mountain climbers had difficulty breathing in the rarefied atmosphere."]
+ },
+ {
+   "wordID": 271,
+   "title": "recalcitrant",
+   "meaning": "Obstinately stubborn; determined to resist authority; unruly",
+   "banglaMeaning": "বিরুপ",
+   "mnemonic": ["re+calcit(sounds like calcium)+rant, calcium make bones strong/stubborn"],
+   "sentence": ["Donkeys are reputed to be the most recalcitrant of animals."]
+ },
+ {
+   "wordID": 272,
+   "title": "recant",
+   "meaning": "Disclaim or disavow; retract a previous statement; openly confess error",
+   "banglaMeaning": "প্রত্যাহার করা",
+   "mnemonic": ["re (again) + cant (cannot) = i have told you this again and again, it cannot be done, it has been rejected."],
+   "sentence": ["Unless you recant your confession, you will be punished severely."]
+ },
+ {
+   "wordID": 273,
+   "title": "recluse",
+   "meaning": "hermit; loner",
+   "banglaMeaning": "নির্জনবাসী",
+   "mnemonic": ["sounds like seclude(keep away from other people)"],
+   "sentence": ["The recluse lived in a hut in the forest."]
+ },
+ {
+   "wordID": 274,
+   "title": "recondite",
+   "meaning": "abstruse; profound; secret",
+   "banglaMeaning": "দুর্বোধ্য",
+   "mnemonic": ["read recondite as 're conduct'. the professor re coducted(repeated) the topic as the students could not understand properly."],
+   "sentence": ["He read many recondite books in order to obtain the material for the scholarly thesis."]
+ },
+ {
+   "wordID": 275,
+   "title": "refractory",
+   "meaning": "stubborn; unmanageable",
+   "banglaMeaning": "অদমনীয়",
+   "mnemonic": ["one who doesn't refract(bend) at all, meaning stubborn"],
+   "sentence": ["The refractory horse was eliminated from the race when he refused to obey the jockey."]
+ },
+ {
+   "wordID": 276,
+   "title": "refute",
+   "meaning": "Disprove",
+   "banglaMeaning": "মিথ্যা বা ভুল প্রমাণ করা",
+   "mnemonic": ["sounds like refuse, we refuse something that is proved wrong"],
+   "sentence": ["It is a more persuasive way of refuting criticism than, say, cursing, especially when there are facts to support the claim."]
+ },
+ {
+   "wordID": 277,
+   "title": "relegate",
+   "meaning": "banish to an inferior position; delegate; assign",
+   "banglaMeaning": "নির্বাসিত",
+   "mnemonic": ["sounds like delegate which mean you assign a task to your juniors."],
+   "sentence": ["That's not to say the game isn't challenging, but most of the really difficult segments are relegated to optional side quests."]
+ },
+ {
+   "wordID": 278,
+   "title": "reproach",
+   "meaning": "Express disapproval or disappointment",
+   "banglaMeaning": "ভর্ত্সনা",
+   "mnemonic": ["re(again..)+proach(..approach).. you ask someone to approach again & again since you disapprove of his work..(eg during submissions)"],
+   "sentence": ["I want my work to be above reproach and without error."]
+ },
+ {
+   "wordID": 279,
+   "title": "reprobate",
+   "meaning": "Person hardened in sin; devoid of a sense of decency",
+   "banglaMeaning": "দুশ্চরিত্র ব্যক্তি",
+   "mnemonic": ["reprobate: rep(repeatedly)+rob+ate.. a person who again and again robs other peoples food and eats it up has no moral values."],
+   "sentence": ["I cannot understand why he has so many admirers if he is the reprobate you say he is."]
+ },
+ {
+   "wordID": 280,
+   "title": "repudiate",
+   "meaning": "disown; disavow",
+   "banglaMeaning": "অস্বীকার করা",
+   "mnemonic": ["he ate the pudding again.. when his mother asked him if he ate the pudding, he tried to repudiate (deny eating it)... :)"],
+   "sentence": ["He announced that he would repudiate all debts incurred by his wife."]
+ },
+ {
+   "wordID": 281,
+   "title": "rescind",
+   "meaning": "Cancel",
+   "banglaMeaning": "বাতিল করা",
+   "mnemonic": ["sounds like 'resign', where resign is to cancel your appointment and rescind is to cancel an agreement."],
+   "sentence": ["Because of public resentment, the king had to rescind his order."]
+ },
+ {
+   "wordID": 282,
+   "title": "resolution",
+   "meaning": "determination",
+   "banglaMeaning": "সমাধান",
+   "mnemonic": ["new year resolution, we are determined to achieve new year goals"],
+   "sentence": ["Nothing could shake his resolution to succeed despite all difficulties."]
+ },
+ {
+   "wordID": 283,
+   "title": "resolve",
+   "meaning": "determination; firmness of purpose",
+   "banglaMeaning": "মীমাংসা",
+   "mnemonic": ["if u r solving problems in a chapter again & again, then u have determination to do that chapter in exams"],
+   "sentence": ["Nothing could shake his resolve that his children would get the best education that money could buy."]
+ },
+ {
+   "wordID": 284,
+   "title": "reticent",
+   "meaning": "reserved; uncommunicative; inclined to silence",
+   "banglaMeaning": "স্বল্পভাষী",
+   "mnemonic": ["cent (saint) is stereotypically reluctant to speak or draw attention to themselves."],
+   "sentence": ["Not many people are considered a close, let alone the closest, confidant of the notoriously reticent leader."]
+ },
+ {
+   "wordID": 285,
+   "title": "reverent",
+   "meaning": "respectful; worshipful",
+   "banglaMeaning": "ভক্তিপূর্ণ",
+   "mnemonic": ["reverent-divide as river end i.e we bath in the rivr end as a part of worship"],
+   "sentence": ["His reverent attitude was appropriate in a house of worship."]
+ },
+ {
+   "wordID": 286,
+   "title": "sage",
+   "meaning": "Person celebrated for wisdom",
+   "banglaMeaning": "মহাজ্ঞানী",
+   "mnemonic": ["resembles saga, meaning any legend. a saga will be a wise, sensible person"],
+   "sentence": ["The cool morning air was pungent with sage."]
+ },
+ {
+   "wordID": 287,
+   "title": "salubrious",
+   "meaning": "healthful",
+   "banglaMeaning": "স্বাস্থ্যকর",
+   "mnemonic": ["(related to bollywood) remember salman khan and his brothers, all are healthy"],
+   "sentence": ["Many people with hay fever move to more salubrious sections of the country during the months of August."]
+ },
+ {
+   "wordID": 288,
+   "title": "sanction",
+   "meaning": "approve; ratify",
+   "banglaMeaning": "অনুমোদন",
+   "mnemonic": ["n.a."],
+   "sentence": ["Nothing will convince me to sanction the engagement of my daughter to such a worthless young man."]
+ },
+ {
+   "wordID": 289,
+   "title": "satiate",
+   "meaning": "Satisfy fully",
+   "banglaMeaning": "সম্পূর্ণ পরিতৃপ্ত করা",
+   "mnemonic": ["i sat & ate till i was full!"],
+   "sentence": ["The guests, having eaten until they were satiated, now listened inattentively to the speakers."]
+ },
+ {
+   "wordID": 290,
+   "title": "saturate",
+   "meaning": "Soak thoroughly",
+   "banglaMeaning": "পরিপূর্ণ করা",
+   "mnemonic": ["n.a."],
+   "sentence": ["Their clothes were saturated by the rain."]
+ },
+ {
+   "wordID": 291,
+   "title": "savor",
+   "meaning": "enjoy; have a distinctive flavor, smell, or quality",
+   "banglaMeaning": "সুস্বাদ",
+   "mnemonic": ["sounds like flavor. you savor (feel the taste) the flavor (taste) of the food you eat."],
+   "sentence": ["Relishing his triumph, Costner especially savored the chagrin of the critics who had predicted his failure."]
+ },
+ {
+   "wordID": 292,
+   "title": "secrete",
+   "meaning": "hide away or cache; produce and release a substance into an organism",
+   "banglaMeaning": "লুকাইয়া রাখা",
+   "mnemonic": ["secret+e which is to be concealed or hidden"],
+   "sentence": ["The pack rat secretes odds and ends in its nest; the pancreas secretes insulin in the islets of Langerhans."]
+ },
+ {
+   "wordID": 293,
+   "title": "shard",
+   "meaning": "fragment, generally of pottery",
+   "banglaMeaning": "মৃতপাত্রের ভাঙা টুকরো",
+   "mnemonic": ["s + hard..it is very hard to join the broken fragments of pottery."],
+   "sentence": ["The archaeologist assigned several students the task of reassembling earthenware vessels from the shards point of view."]
+ },
+ {
+   "wordID": 294,
+   "title": "skeptic",
+   "meaning": "doubter; person who suspends judgment until having examined evidence supporting a point of view",
+   "banglaMeaning": "নাস্তিক্যপূর্ণ",
+   "mnemonic": ["should I keep this? in a doubt"],
+   "sentence": ["She noted that skeptics sometimes claim naloxone is a waste of money, because it just postpones addicts� deaths."]
+ },
+ {
+   "wordID": 295,
+   "title": "solicitous",
+   "meaning": "worried; concerned",
+   "banglaMeaning": "একান্তভাবে কামনাকারী",
+   "mnemonic": ["n.a."],
+   "sentence": ["The employer was very solicitous about the health of her employees as replacements were difficult to get."]
+ },
+ {
+   "wordID": 296,
+   "title": "soporific",
+   "meaning": "sleep-causing; marked by sleepiness",
+   "banglaMeaning": "নিদ্রাকর্ষক",
+   "mnemonic": ["watching \"SOaP Operas\" makes u sleepy"],
+   "sentence": ["I do not need a sedative when I listen to one of his soporific speeches."]
+ },
+ {
+   "wordID": 297,
+   "title": "specious",
+   "meaning": "Seemingly reasonable but incorrect; misleading (often intentionally)",
+   "banglaMeaning": "আচমকা",
+   "mnemonic": ["it sounds like 'suspicious'."],
+   "sentence": ["Let us not be misled by such specious arguments."]
+ },
+ {
+   "wordID": 298,
+   "title": "spectrum",
+   "meaning": "Colored band produced when a beam of light passes through a prism",
+   "banglaMeaning": "বর্ণালি",
+   "mnemonic": ["n.a."],
+   "sentence": ["The visible portion of the spectrum includes red at one end and violet at the other."]
+ },
+ {
+   "wordID": 299,
+   "title": "sporadic",
+   "meaning": "Occurring irregularly",
+   "banglaMeaning": "বিক্ষিপ্ত",
+   "mnemonic": ["sporadic== opposite of periodic, we know periodic things occur regularly."],
+   "sentence": ["Although there are still sporadic outbursts of shooting in the streets, the rebellion is essentially over."]
+ },
+ {
+   "wordID": 300,
+   "title": "stigma",
+   "meaning": "token of disgrace; brand",
+   "banglaMeaning": "কলঙ্ক",
+   "mnemonic": ["stigma (stick + maa)imagine someone hitting his maa with a stick. how disgraceful it will  be !!!"],
+   "sentence": ["I do not attach any stigma to the fact that you were accused of this crime."]
+ },
+ {
+   "wordID": 301,
+   "title": "stint",
+   "meaning": "v. be thrifty; set limits",
+   "banglaMeaning": "মাত্রা",
+   "mnemonic": ["you perform stunts for limited period of time"],
+   "sentence": ["He said he hoped his third stint in a rehabilitation program would be his last."]
+ },
+ {
+   "wordID": 302,
+   "title": "stipulate",
+   "meaning": "Make express conditions; specify",
+   "banglaMeaning": "চুক্তির শর্ত করা",
+   "mnemonic": ["staple+it-- staple the documents, so that it guarantees that they stay together permanently!"],
+   "sentence": ["Before agreeing to reduce American military forces in Europe, the president stipulated that NATO teams."]
+ },
+ {
+   "wordID": 303,
+   "title": "stolid",
+   "meaning": "dull; impassive",
+   "banglaMeaning": "অবিচলিত",
+   "mnemonic": ["sounds like solid, having solid / stone like heart"],
+   "sentence": ["The prose is dry and stolid, accompanied by neither rhetorical flourish nor lavish praise."]
+ },
+ {
+   "wordID": 304,
+   "title": "striated",
+   "meaning": "Marked with parallel bands; grooved",
+   "banglaMeaning": "বিলেখিত",
+   "mnemonic": ["n.a."],
+   "sentence": ["The glacier left many striated rocks."]
+ },
+ {
+   "wordID": 305,
+   "title": "strut",
+   "meaning": "Pompous walk",
+   "banglaMeaning": "বৃথা গর্বে বা আত্মগরিমায় গটগট করিয়া হাঁটা",
+   "mnemonic": ["rhymes with slut - imagine the way she walks...pompous, with head erect and chest thrown out."],
+   "sentence": ["His strut as he marched about the parade ground revealed him for what he was: a pompous buffoon."]
+ },
+ {
+   "wordID": 306,
+   "title": "strut",
+   "meaning": "Supporting bar",
+   "banglaMeaning": "ভাররক্ষা করা",
+   "mnemonic": ["rhymes with slut - imagine the way she walks...pompous, with head erect and chest thrown out."],
+   "sentence": ["A ring-necked pheasant strutted alongside Wolf Creek Pass."]
+ },
+ {
+   "wordID": 307,
+   "title": "subpoena",
+   "meaning": "Writ summoning a witness to appear",
+   "banglaMeaning": "সাক্ষীকে তলব করা",
+   "mnemonic": ["its pretty simple... read it as court mein 'saboot post karna'!!!"],
+   "sentence": ["The prosecutor's office was ready to serve a subpoena on the reluctant witness."]
+ },
+ {
+   "wordID": 308,
+   "title": "subside",
+   "meaning": "Settle down; descend; grow quiet",
+   "banglaMeaning": "হ্রাস পাত্তয়া",
+   "mnemonic": ["subsidies/discounts given to employess"],
+   "sentence": ["The doctor assured us that the fever would eventually subside."]
+ },
+ {
+   "wordID": 309,
+   "title": "substantiate",
+   "meaning": "Establish by evidence; verify; support",
+   "banglaMeaning": "প্রতিপাদন করা",
+   "mnemonic": ["provide substantial evidence."],
+   "sentence": ["I intend to substantiate my statement by producing witnesses."]
+ },
+ {
+   "wordID": 310,
+   "title": "supersede",
+   "meaning": "cause to be set aside; replace; make obsolete",
+   "banglaMeaning": "রহিত বা বাতিল করা",
+   "mnemonic": ["when a super new thing arrives, we replace aside the old thing because it is obsolete.."],
+   "sentence": ["This regulation will supersede all previous rules."]
+ },
+ {
+   "wordID": 311,
+   "title": "supposition",
+   "meaning": "hypothesis; surmise",
+   "banglaMeaning": "কল্পনা",
+   "mnemonic": ["akin to 'suppose'."],
+   "sentence": ["I based my decision to confide in him on the supposition that he would be discreet."]
+ },
+ {
+   "wordID": 312,
+   "title": "tacit",
+   "meaning": "understood; not put into words",
+   "banglaMeaning": "ঊহ্য",
+   "mnemonic": ["sounds like implicit, hence the meaning"],
+   "sentence": ["We have a tacit agreement based on only a handshake."]
+ },
+ {
+   "wordID": 313,
+   "title": "tangential",
+   "meaning": "peripheral; only slightly connected; digressing",
+   "banglaMeaning": "স্পর্শকতুল্য",
+   "mnemonic": ["a tangent is a line that touches a circle with a 90`degree angle. so the meaning comes from there, slightly connected, preipheral."],
+   "sentence": ["Far from being tangential, party is currently the most important driver of voter and legislator behavior."]
+ },
+ {
+   "wordID": 314,
+   "title": "tenuous",
+   "meaning": "thin; rare; slim",
+   "banglaMeaning": "পাতলা",
+   "mnemonic": ["this word sound very close to tennis....and most of the female tennis players are very slim and thin..."],
+   "sentence": ["The allegiance of our allies is held by rather tenuous ties; let us hope they will remain loyal."]
+ },
+ {
+   "wordID": 315,
+   "title": "tirade",
+   "meaning": "Extended scolding; denunciation; harangue",
+   "banglaMeaning": "সুদীর্ঘ বক্তৃতা",
+   "mnemonic": ["sounds like tired.. your mom gets tired after a tirade..i.e. long angry denunciatory speech.."],
+   "sentence": ["Long before he had finished his tirade, we were sufficiently aware of the seriousness of our misconduct."]
+ },
+ {
+   "wordID": 316,
+   "title": "torpor",
+   "meaning": "lethargy; sluggishness; dormancy",
+   "banglaMeaning": "অক্রিয়তা",
+   "mnemonic": ["well its quite opposite to what is a topper who is naturally diligent"],
+   "sentence": ["Nothing seemed to arouse him from his torpor; he had wholly surrendered himself to lethargy."]
+ },
+ {
+   "wordID": 317,
+   "title": "tortuous",
+   "meaning": "winding; full of curves",
+   "banglaMeaning": "বহু পেঁচত্তয়ালা",
+   "mnemonic": ["a tortoise does not move in straight line... it keeps twisting and turning making path complicated."],
+   "sentence": ["Because this road is so tortuous, it is unwise to go faster than twenty miles an hour on it."]
+ },
+ {
+   "wordID": 318,
+   "title": "tractable",
+   "meaning": "docile; easily managed",
+   "banglaMeaning": "সহজে পরিচালনা করা যায় এমন",
+   "mnemonic": ["tractable sounds like tractor ,which makes it easy to manage a field ."],
+   "sentence": ["You will find the children in this school very tractable and willing to learn."]
+ },
+ {
+   "wordID": 319,
+   "title": "transgression",
+   "meaning": "Violation of a law; sin",
+   "banglaMeaning": "পাপ",
+   "mnemonic": ["trans + aggression, imagine the army aggressively crossing the line of control (loc) and hence violating the law trans(=across) border."],
+   "sentence": ["Forgive us our transgressions; we know not what we do."]
+ },
+ {
+   "wordID": 320,
+   "title": "truculence",
+   "meaning": "aggressiveness; ferocity",
+   "banglaMeaning": "নৃশংসতা",
+   "mnemonic": ["sounds like truck, trucks are aggressive on roads"],
+   "sentence": ["Tynan's reviews were noted for their caustic attacks and general tone of truculence."]
+ },
+ {
+   "wordID": 321,
+   "title": "vacillate",
+   "meaning": "waver; fluctuate",
+   "banglaMeaning": "দোলায়মান হত্তয়া",
+   "mnemonic": ["sounds like oscillate..so something which moves from one position to another position."],
+   "sentence": ["Uncertain which suitor she ought to marry, the princess vacillated, saying now one, now the other."]
+ },
+ {
+   "wordID": 322,
+   "title": "venerate",
+   "meaning": "Revere",
+   "banglaMeaning": "শ্রদ্ধা করা",
+   "mnemonic": ["ven(..when)u rate someone higher.. you treat them with respect ."],
+   "sentence": ["In China, the people venerate their ancestors."]
+ },
+ {
+   "wordID": 323,
+   "title": "veracious",
+   "meaning": "Truthful",
+   "banglaMeaning": "সত্যপরায়ণ",
+   "mnemonic": ["the root word 'ver' refers to true.. hence we can frame words like:veracious - truthful and verisimilitude - an appearence of truth."],
+   "sentence": ["I can recommend him for this position because I have always found him veracious and reliable."]
+ },
+ {
+   "wordID": 324,
+   "title": "verbose",
+   "meaning": "Wordy",
+   "banglaMeaning": "শব্দবহুল",
+   "mnemonic": ["ver for verbal bose for boss; so you may say that your boss is excessively verbal."],
+   "sentence": ["This article is too verbose; we must edit it."]
+ },
+ {
+   "wordID": 325,
+   "title": "viable",
+   "meaning": "Practical or workable",
+   "banglaMeaning": "টেকসই",
+   "mnemonic": ["survivable"],
+   "sentence": ["The infant, though prematurely born, is viable and has a good chance to survive."]
+ },
+ {
+   "wordID": 326,
+   "title": "viscous",
+   "meaning": "sticky, gluey",
+   "banglaMeaning": "আঠাল",
+   "mnemonic": ["Viscous is like mucus - both mean something sticky or gooey."],
+   "sentence": ["Melted tar is a viscous substance."]
+ },
+ {
+   "wordID": 327,
+   "title": "vituperative",
+   "meaning": "adj. abusive; scolding",
+   "banglaMeaning": "অপবাদসূচক",
+   "mnemonic": ["you are always pissed off with IToperator, so you abuse, scold him"],
+   "sentence": ["Many thousands of people do so, as evidenced on social media in vituperative postings and below-the-line comments on mainstream media sites."]
+ },
+ {
+   "wordID": 328,
+   "title": "volatile",
+   "meaning": "changeable; explosive; evaporation rapidly",
+   "banglaMeaning": "পরিবর্তনশীল",
+   "mnemonic": ["volatile memory is a computer memory which gets erased when power is turned off, i.e., changed suddenly like ram, so volatile means lliable to change"],
+   "sentence": ["The political climate today is extremely volatile: no one can predict what the electorate will do next."]
+ },
+ {
+   "wordID": 329,
+   "title": "warranted",
+   "meaning": "justified; authorized",
+   "banglaMeaning": "নির্ভরপত্র",
+   "mnemonic": ["n.a."],
+   "sentence": ["A careful investigation into these matters was warranted."]
+ },
+ {
+   "wordID": 330,
+   "title": "wary",
+   "meaning": "Very cautious",
+   "banglaMeaning": "সতর্ক",
+   "mnemonic": ["sounds like worry, you become wary (cautious) if you have too many worries in life."],
+   "sentence": ["The spies grew wary as they approached the sentry."]
+ },
+ {
+   "wordID": 331,
+   "title": "welter",
+   "meaning": "turmoil; bewildering jumble",
+   "banglaMeaning": "বিশৃঙ্খলা",
+   "mnemonic": ["i would remember it as 'world tour'.so you are planning for a world tour, but 'confused' as where to start from, because there are quite a lot countries to be covered.hence 'confused due to multiple things'."],
+   "sentence": ["The existing welter of overlapping federal and state proclaims cries out for immediate reform."]
+ },
+ {
+   "wordID": 332,
+   "title": "whimsical",
+   "meaning": "capricious; fanciful",
+   "banglaMeaning": "খামখেয়ালী",
+   "mnemonic": ["in your childhood, it was unpredictable 'which cycle' you will get on your birthday"],
+   "sentence": ["He dismissed his generous gift to his college as a sentimental fancy, an old man's whimsical gesture."]
+ },
+ {
+   "wordID": 333,
+   "title": "zealot",
+   "meaning": "fanatic; person who shows excessive zeal",
+   "banglaMeaning": "অতি গোঁড়া লোক",
+   "mnemonic": ["zealot -- zeal + lot one who shows a lot of zeal"],
+   "sentence": ["It is good to have a few zealots in our group for their enthusiasm is contagious."]
+ }
+]

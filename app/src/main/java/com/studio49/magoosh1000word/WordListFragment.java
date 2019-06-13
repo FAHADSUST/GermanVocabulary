@@ -5,7 +5,6 @@ import android.os.Bundle;
 import android.support.annotation.Nullable;
 import android.support.v4.app.Fragment;
 import android.support.v4.view.MenuItemCompat;
-import android.support.v4.widget.SwipeRefreshLayout;
 import android.support.v7.widget.SearchView;
 import android.util.Base64;
 import android.util.Log;
@@ -54,7 +53,7 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
 
     Gson gson;
 
-    SwipeRefreshLayout mSwipeRefreshLayout;
+    //SwipeRefreshLayout mSwipeRefreshLayout;
 
 
     public WordListFragment() {
@@ -86,8 +85,8 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
 
         View rootView = inflater.inflate(R.layout.fragment_year_month_list, container, false);
 
-        mSwipeRefreshLayout = (SwipeRefreshLayout) rootView.findViewById(R.id.activity_main_swipe_refresh_layout);
-        mSwipeRefreshLayout.setColorSchemeResources(R.color.orange, R.color.green, R.color.blue);
+        //mSwipeRefreshLayout = (SwipeRefreshLayout) rootView.findViewById(R.id.activity_main_swipe_refresh_layout);
+        //mSwipeRefreshLayout.setColorSchemeResources(R.color.orange, R.color.green, R.color.blue);
 
         expListView = (ListView) rootView.findViewById(R.id.lvExp);
 
@@ -115,13 +114,6 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
         });
 
 
-        mSwipeRefreshLayout.setOnRefreshListener(new SwipeRefreshLayout.OnRefreshListener() {
-            @Override
-            public void onRefresh() {
-                prepareListData();
-            }
-        });
-
         return rootView;
     }
 
@@ -131,18 +123,44 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
         String wordData = Utils.readRawTextFile(getActivity(), R.raw.gre_word_list_with_syn_antyn);
         wordArrayList = new ArrayList<>(Arrays.asList(gson.fromJson(wordData, WordModel[].class)));
 
-        for(int i=0; i<wordArrayList.size(); i++)
-        {
-            String[] wordName =  wordArrayList.get(i).getTitle().split(" ");
-            wordModelHashMap.put(wordName[0].trim(), wordArrayList.get(i));
-        }
-
         Collections.sort(wordArrayList, new Comparator<WordModel>() {
             @Override
             public int compare(WordModel o, WordModel t1) {
                 return (int) (o.getTitle().compareTo(t1.getTitle()));
             }
         });
+
+        for(int i=0; i<wordArrayList.size(); i++)
+        {
+            String[] wordName =  wordArrayList.get(i).getTitle().split(" ");
+            wordModelHashMap.put(wordName[0].trim(), wordArrayList.get(i));
+        }
+
+
+        String barronData = Utils.readRawTextFile(getActivity(), R.raw.barron_333);
+        ArrayList<WordModel> barronWordDataList = new ArrayList<>(Arrays.asList(gson.fromJson(barronData, WordModel[].class)));
+
+        for(int i=0; i<barronWordDataList.size(); i++)
+        {
+            WordModel barronWord = wordModelHashMap.get(barronWordDataList.get(i).getTitle().trim());
+            if(barronWord != null)
+            {
+                barronWord.setMeaning(barronWordDataList.get(i).getMeaning() + "; " +barronWord.getMeaning());
+                barronWord.setBanglaMeaning(barronWordDataList.get(i).getBanglaMeaning() + "; " +barronWord.getBanglaMeaning());
+
+                String[] newMnemonic = new String[barronWord.getMnemonic().length + 1];
+                for(int j=0; j<newMnemonic.length; j++)
+                {
+                    if(j==0){
+                        newMnemonic[j] = barronWordDataList.get(i).getMnemonic()[0];
+                    }else{
+                        newMnemonic[j] = barronWord.getMnemonic()[j-1];
+                    }
+                }
+                barronWord.setMnemonic(newMnemonic);
+            }
+        }
+
     }
 
     public void filterByCategory(String title) {

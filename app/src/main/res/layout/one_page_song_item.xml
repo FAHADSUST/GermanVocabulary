@@ -48,7 +48,7 @@
                     android:layout_centerVertical="true"
                     android:layout_alignParentRight="true"
                     android:text="1001"
-                    android:textColor="#A6B2DA"
+                    android:textColor="#393A3D"
                     />
 
             </RelativeLayout>
