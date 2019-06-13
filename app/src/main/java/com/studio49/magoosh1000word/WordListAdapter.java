@@ -1,0 +1,422 @@
+package com.studio49.magoosh1000word;
+
+
+import android.app.Activity;
+import android.app.AlertDialog;
+import android.app.ProgressDialog;
+import android.content.Context;
+import android.content.DialogInterface;
+import android.graphics.Color;
+import android.os.AsyncTask;
+import android.os.Environment;
+import android.os.PowerManager;
+import android.support.v7.widget.PopupMenu;
+import android.text.Spannable;
+import android.text.SpannableStringBuilder;
+import android.text.style.ForegroundColorSpan;
+import android.util.Log;
+import android.view.LayoutInflater;
+import android.view.MenuItem;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.BaseAdapter;
+import android.widget.ImageView;
+import android.widget.TextView;
+import android.widget.Toast;
+import com.studio49.magoosh1000word.WordModel;
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.OutputStream;
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.List;
+import java.util.Locale;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+
+public class WordListAdapter extends BaseAdapter {
+
+	private Context context;
+	private ArrayList<WordModel> wordModel = null;
+	private static List<WordModel> wordModel2  = null;
+
+	static ArrayList<WordModel> wordModel3 = new ArrayList<WordModel>();
+	ArrayList<CompareObject> SuggestionListAfterFilter = new ArrayList<CompareObject>();
+
+	LayoutInflater mInflater;
+
+	public WordListAdapter(Context context, ArrayList<WordModel> wordModel){
+
+		this.wordModel = wordModel;
+		this.wordModel2 = new ArrayList<WordModel>(wordModel);
+		this.wordModel3 = new ArrayList<WordModel>(wordModel);
+
+		this.context = context;
+	}
+
+	@Override
+	public int getCount() {
+		return wordModel.size();
+	}
+
+	@Override
+	public Object getItem(int position) {		
+		return wordModel.get(position);
+	}
+
+	@Override
+	public long getItemId(int position) {
+		return position;
+	}
+
+	@Override
+	public View getView(int position, View convertView, ViewGroup parent) {
+		if (convertView == null) {
+            mInflater = (LayoutInflater)
+                    context.getSystemService(Activity.LAYOUT_INFLATER_SERVICE);
+            convertView = mInflater.inflate(R.layout.one_page_song_item, null);
+        }
+
+		final PakHolder pakHolder = new PakHolder(convertView);
+
+		pakHolder.position = position;
+		pakHolder.title = (TextView) convertView.findViewById(R.id.titleTxt);
+		pakHolder.meaning = (TextView) convertView.findViewById(R.id.meaningTxt);
+		pakHolder.banglaMeaning = (TextView) convertView.findViewById(R.id.banglaMeaningTxt);
+		pakHolder.counter = (TextView) convertView.findViewById(R.id.counterTxt);
+
+
+
+		pakHolder.title.setText(wordModel.get(position).getTitle());
+		pakHolder.meaning.setText(wordModel.get(position).getMeaning());
+		pakHolder.banglaMeaning.setText(wordModel.get(position).getBanglaMeaning());
+		pakHolder.counter.setText(String.valueOf(position));
+
+
+		if (!SuggestionListAfterFilter.isEmpty()) {
+			String PakTitle = wordModel.get(position).getTitle();
+
+
+			SpannableStringBuilder sb = new SpannableStringBuilder(PakTitle);
+			String searchTextView = "";
+
+			if(WordListFragment.searchText.length() > 0)
+			{
+				if(WordListFragment.searchText.charAt(0)=='(' || WordListFragment.searchText.charAt(0)==')' || WordListFragment.searchText.charAt(0)=='[' || WordListFragment.searchText.charAt(0)==']')
+				{
+					searchTextView = "\\"+WordListFragment.searchText;
+				}else{
+					searchTextView = WordListFragment.searchText;
+				}
+			}
+			Pattern p = Pattern.compile(searchTextView, Pattern.CASE_INSENSITIVE);
+			Matcher m = p.matcher(PakTitle);
+			while (m.find()){
+
+				sb.setSpan(new ForegroundColorSpan(Color.rgb(173, 20, 58)), m.start(), m.end(), Spannable.SPAN_INCLUSIVE_INCLUSIVE);
+			}
+
+
+			pakHolder.title.setText(sb);
+		} else {
+			pakHolder.title.setText(wordModel.get(position).getTitle());
+		}
+
+
+        //convertView.setBackgroundColor(position % 2 == 0 ? Color.WHITE : Color.GRAY);
+        return convertView;
+	}
+
+	public void filterByCategory(String title) {
+		title = title.replaceAll(" ", "_");
+
+	}
+
+    public static class PakHolder {
+		TextView title;
+		TextView meaning;
+		TextView banglaMeaning;
+		TextView counter;
+		int position;
+
+
+		View rowView;
+		boolean isDownloading;
+
+		public PakHolder(View rowView) {
+			this.rowView = rowView;
+		}
+
+		public void setIsDownloading(boolean isDownload) {
+			isDownloading = isDownload;
+		}
+
+		public boolean getIsDownloading() {
+			return isDownloading;
+		}
+	}
+
+	public void setWordModel(List<WordModel> wordModel)
+	{
+		this.wordModel = new ArrayList<WordModel>(wordModel);
+		wordModel2 = new ArrayList<WordModel>(wordModel);
+		wordModel3 = new ArrayList<WordModel>(wordModel);
+	}
+
+	public void sortByID() {
+
+		Collections.sort(wordModel, new Comparator<WordModel>() {
+			@Override
+			public int compare(WordModel o, WordModel t1) {
+				return (int) (o.getWordID()-t1.getWordID());
+			}
+		});
+
+		notifyDataSetChanged();
+	}
+
+	public void sortAsc() {
+
+		Collections.sort(wordModel, new Comparator<WordModel>() {
+			@Override
+			public int compare(WordModel o, WordModel t1) {
+				return (int) (o.getTitle().compareTo(t1.getTitle()));
+			}
+		});
+
+		notifyDataSetChanged();
+	}
+
+	public void sortDesc() {
+
+		Collections.sort(wordModel, new Comparator<WordModel>() {
+			@Override
+			public int compare(WordModel o, WordModel t1) {
+				return (int) (t1.getTitle().compareTo(o.getTitle()));
+			}
+		});
+
+		notifyDataSetChanged();
+	}
+
+	public void filterByStart(String charText) {
+
+		SuggestionListAfterFilter.clear();
+
+		charText = charText.toLowerCase(Locale.getDefault());
+		wordModel.clear();
+		if (charText.length() == 0) {
+			wordModel.addAll(wordModel2);
+		} else {
+			for (WordModel wp : wordModel2) {
+
+				//get The Pak Title from the PakItem Object
+				String data = wp.getTitle().toLowerCase(Locale.getDefault());
+				data = data.toLowerCase();
+
+				//check if PakTitle contains substring of User searchText
+				if (data.startsWith(charText)) {
+
+					int sub_pos = data.indexOf(charText);
+					int second_sub_pos = data.indexOf(charText, sub_pos + 1);
+
+					int sub_distance = 1000;
+					if (second_sub_pos != -1) {
+						sub_distance = second_sub_pos - sub_pos;
+					}
+
+
+					int sub_amount = 0;
+					ArrayList<Integer> sub_occurance = new ArrayList<Integer>();
+					// find all sub string occurrences forward
+					for (int pos = -1; (pos = data.indexOf(charText, pos + 1)) != -1; ) {
+
+						sub_amount++;
+						sub_occurance.add(pos);
+
+					} // prints "4", "13", "22"
+
+
+					SuggestionListAfterFilter.add(new CompareObject(wp, sub_pos, sub_occurance, sub_distance));
+
+				}
+
+			}
+
+			//Apply sorting on the SuggestionList
+			Collections.sort(SuggestionListAfterFilter, CompareObject.myComparator2);
+			for (CompareObject str : SuggestionListAfterFilter) {
+				wordModel.add(str.getWordModel());
+
+			}
+
+
+		}
+
+		notifyDataSetChanged();
+	}
+
+	public void filter(String charText) {
+
+		SuggestionListAfterFilter.clear();
+
+		charText = charText.toLowerCase(Locale.getDefault());
+		wordModel.clear();
+		if (charText.length() == 0) {
+			wordModel.addAll(wordModel2);
+		} else {
+			for (WordModel wp : wordModel2) {
+
+				//get The Pak Title from the PakItem Object
+				String data = wp.getTitle().toLowerCase(Locale.getDefault());
+				data = data.toLowerCase();
+
+				//check if PakTitle contains substring of User searchText
+				if (data.contains(charText)) {
+
+					int sub_pos = data.indexOf(charText);
+					int second_sub_pos = data.indexOf(charText, sub_pos + 1);
+
+					int sub_distance = 1000;
+					if (second_sub_pos != -1) {
+						sub_distance = second_sub_pos - sub_pos;
+					}
+
+
+					int sub_amount = 0;
+					ArrayList<Integer> sub_occurance = new ArrayList<Integer>();
+					// find all sub string occurrences forward
+					for (int pos = -1; (pos = data.indexOf(charText, pos + 1)) != -1; ) {
+
+						sub_amount++;
+						sub_occurance.add(pos);
+
+					} // prints "4", "13", "22"
+
+
+					SuggestionListAfterFilter.add(new CompareObject(wp, sub_pos, sub_occurance, sub_distance));
+
+				}
+
+			}
+
+			//Apply sorting on the SuggestionList
+			Collections.sort(SuggestionListAfterFilter, CompareObject.myComparator2);
+			for (CompareObject str : SuggestionListAfterFilter) {
+				wordModel.add(str.getWordModel());
+
+			}
+
+
+		}
+
+		notifyDataSetChanged();
+	}
+
+
+	public static class CompareObject {
+
+		private WordModel wordModel;
+		private int sub_pos;
+		private int sub_distance;
+		private ArrayList<Integer> sub_occurance;
+
+		public CompareObject(WordModel wordModel, int sub_pos,  ArrayList<Integer> sub_occurance, int sub_distance) {
+			this.wordModel = wordModel;
+			this.sub_pos = sub_pos;
+			this.sub_occurance = sub_occurance;
+			this.sub_distance = sub_distance;
+
+		}
+
+		public ArrayList<Integer> getSub_occurance() {
+			return sub_occurance;
+		}
+
+		public void setSub_occurance(ArrayList<Integer> sub_occurance) {
+			this.sub_occurance = sub_occurance;
+		}
+
+		public int getSub_distance() {
+			return sub_distance;
+		}
+
+		public void setSub_distance(int sub_distance) {
+			this.sub_distance = sub_distance;
+		}
+
+
+		public WordModel getWordModel() {
+			return wordModel;
+		}
+
+		public void setWordModel(WordModel pakitem) {
+			this.wordModel = pakitem;
+		}
+
+		public int getSub_pos() {
+			return sub_pos;
+		}
+
+		public void setSub_pos(int sub_pos) {
+			this.sub_pos = sub_pos;
+		}
+
+
+		@Override
+		public String toString() {
+			return "CompareObject{" +
+					"pakitem=" + wordModel +
+					", sub_pos=" + sub_pos +
+					", sub_distance=" + sub_distance +
+					", sub_occurance=" + sub_occurance +
+					'}';
+		}
+
+		/*Comparator for sorting the list by pakTitle Properties no*/
+		public static Comparator<CompareObject> myComparator2 = new Comparator<CompareObject>() {
+
+			@Override
+			public int compare(CompareObject s1, CompareObject s2) {
+
+				String name1 = s1.getWordModel().getTitle().toLowerCase(Locale.ENGLISH);
+				String name2 = s2.getWordModel().getTitle().toLowerCase(Locale.ENGLISH);
+
+
+				int sub_pos1 = s1.getSub_pos();
+				int sub_pos2 = s2.getSub_pos();
+
+
+				int subs1 = s1.getSub_occurance().size();
+				int subs2 = s2.getSub_occurance().size();
+
+				int subs_dis1 = s1.getSub_distance();
+				int subs_dis2 = s2.getSub_distance();
+
+
+				if (sub_pos1 == sub_pos2 && subs1 == subs2 && subs_dis1 == subs_dis2) {
+					return name1.compareTo(name2);
+				}
+				if (sub_pos1 == sub_pos2 && subs1 == subs2) {
+					return (int) (subs_dis1 - subs_dis2);
+				}
+				if (sub_pos1 == sub_pos2) {
+					return (int) (subs2 - subs1);
+				}
+
+				return (int) (sub_pos1 - sub_pos2);
+
+
+			}
+		};
+
+
+	}
+
+}

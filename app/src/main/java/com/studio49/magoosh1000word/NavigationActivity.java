@@ -1,0 +1,159 @@
+package com.studio49.magoosh1000word;
+
+import android.content.Context;
+import android.content.DialogInterface;
+import android.os.Bundle;
+import android.support.design.widget.NavigationView;
+import android.support.v4.app.Fragment;
+import android.support.v4.view.GravityCompat;
+import android.support.v4.widget.DrawerLayout;
+import android.support.v7.app.ActionBarDrawerToggle;
+import android.support.v7.app.AlertDialog;
+import android.support.v7.app.AppCompatActivity;
+import android.support.v7.widget.Toolbar;
+import android.view.MenuItem;
+import android.widget.EditText;
+import android.widget.LinearLayout;
+
+
+public class NavigationActivity extends AppCompatActivity
+        implements NavigationView.OnNavigationItemSelectedListener{
+
+    public static boolean isAppRunning;
+
+
+    Context context;
+
+    WordListFragment wordListFragment;
+
+    Toolbar toolbar;
+
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        setTheme(R.style.AppTheme_NoActionBar);
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+        toolbar = (Toolbar) findViewById(R.id.toolbar);
+        setSupportActionBar(toolbar);
+
+        context = NavigationActivity.this;
+
+
+
+        DrawerLayout drawer = (DrawerLayout) findViewById(R.id.drawer_layout);
+        ActionBarDrawerToggle toggle = new ActionBarDrawerToggle(
+                this, drawer, toolbar, R.string.navigation_drawer_open, R.string.navigation_drawer_close);
+        drawer.setDrawerListener(toggle);
+        toggle.syncState();
+
+        NavigationView navigationView = (NavigationView) findViewById(R.id.nav_view);
+        navigationView.setNavigationItemSelectedListener(this);
+
+        wordListFragment = new WordListFragment();
+        getSupportFragmentManager().beginTransaction().replace(R.id.fragment_container, wordListFragment).commit();
+
+    }
+
+    @Override
+    public void onBackPressed() {
+        DrawerLayout drawer = (DrawerLayout) findViewById(R.id.drawer_layout);
+        if (drawer.isDrawerOpen(GravityCompat.START)) {
+            drawer.closeDrawer(GravityCompat.START);
+        } else {
+            super.onBackPressed();
+        }
+    }
+
+
+    Fragment fragment = null;
+
+
+    @SuppressWarnings("StatementWithEmptyBody")
+    @Override
+    public boolean onNavigationItemSelected(MenuItem item) {
+        // Handle navigation view item clicks here.
+        int id = item.getItemId();
+
+        fragment = null;
+
+        if (id == R.id.nav_camera) {
+            fragment = wordListFragment;
+            wordListFragment.listAdapter.sortAsc();
+            toolbar.setTitle(item.getTitle());
+        } else if (id == R.id.nav_gallery) {
+            fragment = wordListFragment;
+            wordListFragment.listAdapter.sortDesc();
+            toolbar.setTitle("Magoosh Dsc");
+        } else if (id == R.id.nav_slideshow) {
+            fragment = wordListFragment;
+            wordListFragment.listAdapter.sortByID();
+            toolbar.setTitle("Magoosh ID");
+        } else if (id == R.id.nav_manage) {
+            AlertDialog.Builder alertDialog = new AlertDialog.Builder(NavigationActivity.this);
+            alertDialog.setTitle("PASSWORD");
+            alertDialog.setMessage("Enter Password");
+
+            final EditText input = new EditText(NavigationActivity.this);
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    LinearLayout.LayoutParams.MATCH_PARENT);
+            input.setLayoutParams(lp);
+            alertDialog.setView(input);
+
+            alertDialog.setPositiveButton("YES",
+                    new DialogInterface.OnClickListener() {
+                        public void onClick(DialogInterface dialog,int which) {
+                            String a = input.getText().toString();
+                            fragment = wordListFragment;
+                            wordListFragment.listAdapter.filterByStart(a);
+                            toolbar.setTitle(a.toUpperCase());
+                        }
+                    });
+            alertDialog.setNegativeButton("NO",
+                    new DialogInterface.OnClickListener() {
+                        public void onClick(DialogInterface dialog, int which) {
+
+                        }
+                    });
+
+            alertDialog.show();
+
+        } else if (id == R.id.nav_share) {
+
+        } else if (id == R.id.nav_send) {
+
+        }
+
+        if(fragment!=null)getSupportFragmentManager().beginTransaction().replace(R.id.fragment_container, fragment).commit();
+
+        DrawerLayout drawer = (DrawerLayout) findViewById(R.id.drawer_layout);
+        drawer.closeDrawer(GravityCompat.START);
+        return true;
+    }
+
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+
+    }
+
+
+
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        isAppRunning = false;
+
+    }
+
+
+}

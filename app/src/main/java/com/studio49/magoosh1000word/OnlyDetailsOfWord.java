@@ -1,0 +1,171 @@
+package com.studio49.magoosh1000word;
+
+import android.os.Bundle;
+import android.support.v7.app.AppCompatActivity;
+import android.support.v7.widget.Toolbar;
+import android.view.WindowManager;
+import android.widget.ExpandableListView;
+import android.widget.TextView;
+
+import com.google.gson.Gson;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+
+public class OnlyDetailsOfWord extends AppCompatActivity {
+
+    TextView title;
+    TextView meaning;
+    TextView banglaMeaning;
+    TextView counter;
+    int position;
+
+    ExpandableListAdapter listAdapter;
+    ExpandableListView expListView;
+    List<String> listDataHeader;
+    HashMap<String, List<String>> listDataChild;
+
+    int wordID;
+    Gson gson;
+
+    static List<WordModel> wordArrayList = new ArrayList<>();
+
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_only_details_of_word);
+
+        Toolbar toolbar = (Toolbar) findViewById(R.id.toolbar);
+        setSupportActionBar(toolbar);
+        getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+        getSupportActionBar().setHomeButtonEnabled(true);
+
+        getWindow().addFlags(WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS);
+        getWindow().clearFlags(WindowManager.LayoutParams.FLAG_TRANSLUCENT_STATUS);
+
+        gson = new Gson();
+
+
+        position = getIntent().getIntExtra("position", -1);
+        wordID = getIntent().getIntExtra("wordID", -1);
+
+        prepareListData();
+
+        for(int i=0; i<wordArrayList.size();i++)
+        {
+            if(wordID == wordArrayList.get(i).getWordID())
+            {
+                position = i;
+            }
+        }
+
+
+        title = (TextView) findViewById(R.id.titleTxt);
+        meaning = (TextView) findViewById(R.id.meaningTxt);
+        banglaMeaning = (TextView) findViewById(R.id.banglaMeaningTxt);
+        counter = (TextView) findViewById(R.id.counterTxt);
+
+        expListView = (ExpandableListView) findViewById(R.id.lvExp);
+
+        prepareExpListData(wordArrayList.get(position));
+
+
+        title.setText(wordArrayList.get(position).getTitle());
+        meaning.setText(wordArrayList.get(position).getMeaning());
+        banglaMeaning.setText(wordArrayList.get(position).getBanglaMeaning());
+        counter.setText(String.valueOf(position));
+
+
+        listAdapter = new ExpandableListAdapter(this, listDataHeader, listDataChild);
+        expListView.setAdapter(listAdapter);
+
+
+        expListView.expandGroup(0);
+        expListView.expandGroup(1);
+        expListView.expandGroup(2);
+    }
+
+    private void prepareListData() {
+
+        //String wordData = Utils.readRawTextFile(this, R.raw.gre_word_list_with_syn_antyn);
+        //wordArrayList = Arrays.asList(gson.fromJson(wordData, WordModel[].class));
+
+        wordArrayList = WordListFragment.wordArrayList;
+    }
+
+    @Override
+    public void onBackPressed() {
+        super.onBackPressed();
+        finish();
+    }
+
+    @Override
+    public boolean onSupportNavigateUp() {
+        onBackPressed();
+        return true;
+    }
+
+    private void prepareExpListData(WordModel wordModel) {
+        listDataHeader = new ArrayList<String>();
+        listDataChild = new HashMap<String, List<String>>();
+
+        listDataHeader.add("Mnemonic");
+        listDataHeader.add("Gre-Synonyms");
+        listDataHeader.add("Gre-Antonyms");
+        listDataHeader.add("Sntonyms");
+        listDataHeader.add("Sentence");
+
+
+        // Adding child data
+        List<String> sentenceList = new ArrayList<String>();
+
+        if(wordModel.getSentence() != null) {
+            for (int i = 0; i < wordModel.getSentence().length; i++) {
+                sentenceList.add(wordModel.getSentence()[i]);
+            }
+        }
+
+        List<String> mnemonicList = new ArrayList<String>();
+
+        if(wordModel.getMnemonic() != null) {
+            int size =  (wordModel.getMnemonic().length>3)? 3: wordModel.getMnemonic().length;
+            for (int i = 0; i <size; i++) {
+                mnemonicList.add(wordModel.getMnemonic()[i]);
+            }
+        }
+
+        List<String> greSynonymsList = new ArrayList<String>();
+
+        if(wordModel.getGreSynonyms() != null) {
+            for (int i = 0; i < wordModel.getGreSynonyms().length; i++) {
+                WordModel wordModel1 = WordListFragment.wordModelHashMap.get(wordModel.getGreSynonyms()[i].trim());
+                greSynonymsList.add(wordModel.getGreSynonyms()[i] + " (" + wordModel1.getMeaning()+"; " + wordModel1.getBanglaMeaning()+")");
+            }
+        }
+
+        List<String> greAntonyms = new ArrayList<String>();
+
+        if(wordModel.getAntonyms() != null) {
+            for (int i = 0; i < wordModel.getAntonyms().length; i++) {
+                WordModel wordModel1 = WordListFragment.wordModelHashMap.get(wordModel.getAntonyms()[i].trim());
+                greAntonyms.add(wordModel.getAntonyms()[i] + " (" + wordModel1.getMeaning()+"; " + wordModel1.getBanglaMeaning()+")");
+            }
+        }
+
+        List<String> synonymsList = new ArrayList<String>();
+
+        if(wordModel.getSynonyms() != null) {
+            for (int i = 0; i < wordModel.getSynonyms().length; i++) {
+                synonymsList.add(wordModel.getSynonyms()[i]);
+            }
+        }
+
+        listDataChild.put(listDataHeader.get(0), mnemonicList);
+        listDataChild.put(listDataHeader.get(1), greSynonymsList);
+        listDataChild.put(listDataHeader.get(2), greAntonyms);
+        listDataChild.put(listDataHeader.get(3), sentenceList); // Header, Child data
+        listDataChild.put(listDataHeader.get(4), synonymsList);
+    }
+}
