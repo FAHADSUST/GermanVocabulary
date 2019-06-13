@@ -29,6 +29,7 @@ public class WordListAdapter extends BaseAdapter {
 
 	private Context context;
 	private ArrayList<WordModel> wordModel = null;
+	private ArrayList<WordModel> barronsWord = null;
 	private static List<WordModel> wordModel2  = null;
 
 	static ArrayList<WordModel> wordModel3 = new ArrayList<WordModel>();
@@ -36,9 +37,10 @@ public class WordListAdapter extends BaseAdapter {
 
 	LayoutInflater mInflater;
 
-	public WordListAdapter(Context context, ArrayList<WordModel> wordModel){
+	public WordListAdapter(Context context, ArrayList<WordModel> wordModel, ArrayList<WordModel> barronsWord){
 
 		this.wordModel = wordModel;
+		this.barronsWord = barronsWord;
 		this.wordModel2 = new ArrayList<WordModel>(wordModel);
 		this.wordModel3 = new ArrayList<WordModel>(wordModel);
 
@@ -113,9 +115,13 @@ public class WordListAdapter extends BaseAdapter {
 			pakHolder.title.setText(wordModel.get(position).getTitle());
 		}
 
+		if(wordModel.get(position).getGenres()!= null && wordModel.get(position).getGenres().equals("Barrons")) {
+			convertView.setBackgroundColor(Color.GRAY);
+		}else{
+			convertView.setBackgroundColor(Color.WHITE);
+		}
 
-        //convertView.setBackgroundColor(position % 2 == 0 ? Color.WHITE : Color.GRAY);
-        return convertView;
+		return convertView;
 	}
 
 	public void filterByCategory(String title) {
@@ -166,7 +172,27 @@ public class WordListAdapter extends BaseAdapter {
 		notifyDataSetChanged();
 	}
 
+	public void filterOnlyBarrons() {
+		wordModel.clear();
+		for (WordModel wp : barronsWord) {
+			wordModel.add(wp);
+		}
+
+		Collections.sort(wordModel, new Comparator<WordModel>() {
+			@Override
+			public int compare(WordModel o, WordModel t1) {
+				return (int) (o.getTitle().compareTo(t1.getTitle()));
+			}
+		});
+
+		notifyDataSetChanged();
+	}
+
 	public void sortAsc() {
+		wordModel.clear();
+		for (WordModel wp : wordModel2) {
+			wordModel.add(wp);
+		}
 
 		Collections.sort(wordModel, new Comparator<WordModel>() {
 			@Override
@@ -180,12 +206,41 @@ public class WordListAdapter extends BaseAdapter {
 
 	public void sortDesc() {
 
+		wordModel.clear();
+		for (WordModel wp : wordModel2) {
+			wordModel.add(wp);
+		}
+
 		Collections.sort(wordModel, new Comparator<WordModel>() {
 			@Override
 			public int compare(WordModel o, WordModel t1) {
 				return (int) (t1.getTitle().compareTo(o.getTitle()));
 			}
 		});
+
+		notifyDataSetChanged();
+	}
+
+	public void filterByBarrons() {
+
+		wordModel.clear();
+		for (WordModel wp : wordModel2) {
+			if (wp.getGenres().equals("Barrons")) {
+				wordModel.add(wp);
+			}
+		}
+
+		notifyDataSetChanged();
+	}
+
+	public void filterByMagoosh() {
+
+		wordModel.clear();
+		for (WordModel wp : wordModel2) {
+			if (!wp.getGenres().equals("Barrons")) {
+				wordModel.add(wp);
+			}
+		}
 
 		notifyDataSetChanged();
 	}

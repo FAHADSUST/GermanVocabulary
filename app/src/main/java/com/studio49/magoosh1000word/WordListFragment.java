@@ -49,6 +49,7 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
     public WordListAdapter listAdapter;
     ListView expListView;
     public static ArrayList<WordModel> wordArrayList;
+    public static ArrayList<WordModel> barronWordDataList;
     public static HashMap<String, WordModel> wordModelHashMap;
 
     Gson gson;
@@ -95,7 +96,7 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
 
         prepareListData();
 
-        listAdapter = new WordListAdapter(getActivity(), wordArrayList);
+        listAdapter = new WordListAdapter(getActivity(), wordArrayList, barronWordDataList);
 
         // setting list adapter
         expListView.setAdapter(listAdapter);
@@ -138,7 +139,7 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
 
 
         String barronData = Utils.readRawTextFile(getActivity(), R.raw.barron_333);
-        ArrayList<WordModel> barronWordDataList = new ArrayList<>(Arrays.asList(gson.fromJson(barronData, WordModel[].class)));
+        barronWordDataList = new ArrayList<>(Arrays.asList(gson.fromJson(barronData, WordModel[].class)));
 
         for(int i=0; i<barronWordDataList.size(); i++)
         {
@@ -158,6 +159,7 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
                     }
                 }
                 barronWord.setMnemonic(newMnemonic);
+                barronWord.setGenres("Barrons");
             }
         }
 

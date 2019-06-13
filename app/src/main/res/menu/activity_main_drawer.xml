@@ -16,6 +16,17 @@
         <item
             android:id="@+id/nav_manage"
             android:title="Filter by" />
+
+        <item
+            android:id="@+id/nav_barrons"
+            android:title="Barrons" />
+        <item
+            android:id="@+id/nav_magoosh_only"
+            android:title="Magoosh only" />
+
+        <item
+            android:id="@+id/nav_barrons_only"
+            android:title="only Barrons" />
     </group>
 
     <item android:title="Communicate">

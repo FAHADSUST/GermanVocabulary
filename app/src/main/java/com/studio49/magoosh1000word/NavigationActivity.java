@@ -119,10 +119,18 @@ public class NavigationActivity extends AppCompatActivity
 
             alertDialog.show();
 
-        } else if (id == R.id.nav_share) {
-
-        } else if (id == R.id.nav_send) {
-
+        } else if (id == R.id.nav_barrons) {
+            fragment = wordListFragment;
+            wordListFragment.listAdapter.filterByBarrons();
+            toolbar.setTitle("Barrons");
+        } else if (id == R.id.nav_magoosh_only) {
+            fragment = wordListFragment;
+            wordListFragment.listAdapter.filterByMagoosh();
+            toolbar.setTitle("Magoosh Only");
+        }else if (id == R.id.nav_barrons_only) {
+            fragment = wordListFragment;
+            wordListFragment.listAdapter.filterOnlyBarrons();
+            toolbar.setTitle("Barrons Only");
         }
 
         if(fragment!=null)getSupportFragmentManager().beginTransaction().replace(R.id.fragment_container, fragment).commit();
