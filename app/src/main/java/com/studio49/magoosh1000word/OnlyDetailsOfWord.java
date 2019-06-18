@@ -2,9 +2,12 @@ package com.studio49.magoosh1000word;
 
 import android.os.Build;
 import android.os.Bundle;
+import android.speech.tts.TextToSpeech;
 import android.support.v7.app.AppCompatActivity;
 import android.support.v7.widget.Toolbar;
+import android.view.View;
 import android.view.WindowManager;
+import android.widget.Button;
 import android.widget.ExpandableListView;
 import android.widget.TextView;
 
@@ -13,6 +16,7 @@ import com.google.gson.Gson;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
+import java.util.Locale;
 
 public class OnlyDetailsOfWord extends AppCompatActivity {
 
@@ -20,6 +24,7 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
     TextView meaning;
     TextView banglaMeaning;
     TextView counter;
+    Button pronounceBtn;
     int position;
 
     ExpandableListAdapter listAdapter;
@@ -32,6 +37,7 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
 
     static List<WordModel> wordArrayList = new ArrayList<>();
 
+    TextToSpeech t1;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -73,6 +79,15 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
         meaning = (TextView) findViewById(R.id.meaningTxt);
         banglaMeaning = (TextView) findViewById(R.id.banglaMeaningTxt);
         counter = (TextView) findViewById(R.id.counterTxt);
+        pronounceBtn = (Button) findViewById(R.id.pronounceBtn);
+        t1=new TextToSpeech(getApplicationContext(), new TextToSpeech.OnInitListener() {
+            @Override
+            public void onInit(int status) {
+                if(status != TextToSpeech.ERROR) {
+                    t1.setLanguage(Locale.US);
+                }
+            }
+        });
 
         expListView = (ExpandableListView) findViewById(R.id.lvExp);
 
@@ -92,6 +107,13 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
         expListView.expandGroup(0);
         expListView.expandGroup(1);
         expListView.expandGroup(2);
+
+        pronounceBtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                t1.speak(title.getText().toString().split(" ")[0].trim(), TextToSpeech.QUEUE_FLUSH, null);
+            }
+        });
     }
 
     private void prepareListData() {
