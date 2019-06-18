@@ -131,11 +131,21 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
             }
         });
 
+        ArrayList<WordModel> wordModelArrayListDup = new ArrayList<>();
         for(int i=0; i<wordArrayList.size(); i++)
         {
             String[] wordName =  wordArrayList.get(i).getTitle().split(" ");
+
+            if(wordModelHashMap.get(wordName[0].trim()) == null)
+            {
+                wordModelArrayListDup.add(wordArrayList.get(i));
+            }
+
             wordModelHashMap.put(wordName[0].trim(), wordArrayList.get(i));
         }
+
+        wordArrayList.clear();
+        wordArrayList = wordModelArrayListDup;
 
 
         String barronData = Utils.readRawTextFile(getActivity(), R.raw.barron_333);
