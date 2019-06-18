@@ -143,13 +143,20 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
                 Toast.makeText(getApplicationContext(),"Item 2 Selected",Toast.LENGTH_LONG).show();
                 return true;
             case R.id.action_hard:
-                Toast.makeText(getApplicationContext(),"Item 3 Selected",Toast.LENGTH_LONG).show();
+                Toast.makeText(getApplicationContext(),"Add to hard",Toast.LENGTH_LONG).show();
+                NavigationActivity.sqliteDb.insertRecordIntoTable(DbConfig.TABLE_HARD, DbConfig.HardName, "("+wordID+" , 2)");
                 return true;
             case R.id.action_need_revision:
-                Toast.makeText(getApplicationContext(),"Item 2 Selected",Toast.LENGTH_LONG).show();
+                Toast.makeText(getApplicationContext(),"Need Revised",Toast.LENGTH_LONG).show();
+                NavigationActivity.sqliteDb.insertRecordIntoTable(DbConfig.TABLE_HARD, DbConfig.HardName, "("+wordID+" , 3)");
                 return true;
             case R.id.action_final:
-                Toast.makeText(getApplicationContext(),"Item 3 Selected",Toast.LENGTH_LONG).show();
+                Toast.makeText(getApplicationContext(),"Final",Toast.LENGTH_LONG).show();
+                NavigationActivity.sqliteDb.insertRecordIntoTable(DbConfig.TABLE_HARD, DbConfig.HardName, "("+wordID+" , 4)");
+                return true;
+            case R.id.action_remove:
+                Toast.makeText(getApplicationContext(),"Final",Toast.LENGTH_LONG).show();
+                NavigationActivity.sqliteDb.insertRecordIntoTable(DbConfig.TABLE_HARD, DbConfig.HardName, "("+wordID+" , 0)");
                 return true;
             default:
                 return super.onOptionsItemSelected(item);

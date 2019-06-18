@@ -15,6 +15,7 @@ import android.widget.Button;
 import android.widget.TextView;
 
 import com.studio49.magoosh1000word.db.CustomDB;
+import com.studio49.magoosh1000word.db.DbConfig;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -115,10 +116,21 @@ public class WordListAdapter extends BaseAdapter {
 			pakHolder.title.setText(wordModel.get(position).getTitle());
 		}
 
+		int type = NavigationActivity.sqliteDb.typeInTable(DbConfig.TABLE_HARD, " id = " + wordModel.get(position).getWordID());
 		if(wordModel.get(position).getGenres()!= null && wordModel.get(position).getGenres().equals("Barrons")) {
 			convertView.setBackgroundColor(Color.GRAY);
 		}else{
-			convertView.setBackgroundColor(Color.WHITE);
+			if(type==2) {
+				convertView.setBackgroundColor(Color.YELLOW);
+			}else if(type == 3)
+			{
+				convertView.setBackgroundColor(Color.LTGRAY);
+			}else if(type == 4)
+			{
+				convertView.setBackgroundColor(Color.CYAN);
+			}else{
+				convertView.setBackgroundColor(Color.WHITE);
+			}
 		}
 
 		return convertView;

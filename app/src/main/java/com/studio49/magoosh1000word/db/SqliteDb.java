@@ -324,6 +324,29 @@ public class SqliteDb extends SQLiteOpenHelper {
 
     }
 
+    public int typeInTable(String TableName, String KeyValue){
+
+
+        String selectQuery = "SELECT type FROM " + TableName + " WHERE " + KeyValue + "";
+        Cursor cursor = null;
+        try {
+            if (db != null && db.isOpen()) {
+                cursor = db.rawQuery(selectQuery, null);
+                if (cursor.moveToFirst()) {
+                    return cursor.getInt(0);
+                }
+            }
+
+        } catch (Exception exception) {
+
+        } finally {
+            if (cursor != null && !cursor.isClosed()) cursor.close();
+        }
+
+
+        return 0;
+
+    }
 
     public int existInTable(String TableName, String KeyValue){
 
