@@ -15,6 +15,10 @@ import android.view.MenuItem;
 import android.widget.EditText;
 import android.widget.LinearLayout;
 
+import com.studio49.magoosh1000word.db.SqliteDb;
+
+import net.sqlcipher.database.SQLiteDatabase;
+
 
 public class NavigationActivity extends AppCompatActivity
         implements NavigationView.OnNavigationItemSelectedListener{
@@ -28,6 +32,7 @@ public class NavigationActivity extends AppCompatActivity
 
     Toolbar toolbar;
 
+    public static SqliteDb sqliteDb;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -39,7 +44,9 @@ public class NavigationActivity extends AppCompatActivity
 
         context = NavigationActivity.this;
 
-
+        SQLiteDatabase.loadLibs(this);
+        sqliteDb = new SqliteDb(getApplicationContext());
+        sqliteDb.open();
 
         DrawerLayout drawer = (DrawerLayout) findViewById(R.id.drawer_layout);
         ActionBarDrawerToggle toggle = new ActionBarDrawerToggle(

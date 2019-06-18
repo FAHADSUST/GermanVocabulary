@@ -4,6 +4,7 @@ import android.content.Context;
 import android.database.Cursor;
 
 import net.sqlcipher.database.SQLiteDatabase;
+import net.sqlcipher.database.SQLiteDatabaseHook;
 import net.sqlcipher.database.SQLiteOpenHelper;
 
 import java.io.File;
@@ -24,7 +25,17 @@ public class SqliteDb extends SQLiteOpenHelper {
     SQLiteDatabase db;
 
     public SqliteDb(Context context) {
-        super(context, DbConfig.DB_NAME, null, DbConfig.DB_VERSION);
+        super(context, DbConfig.DB_NAME, null, DbConfig.DB_VERSION, new SQLiteDatabaseHook() {
+            @Override
+            public void postKey(SQLiteDatabase database) {
+                database.rawQuery("PRAGMA cipher_migrate", null).close();
+            }
+
+            @Override
+            public void preKey(SQLiteDatabase database) {
+
+            }
+        });
 
     }
 
@@ -380,9 +391,9 @@ public class SqliteDb extends SQLiteOpenHelper {
         if (BookList.size() > 0) {
             for (int i = 0; i < BookList.size(); i += DbConfig.MAX_DATA_INSERT) {
                 if (i + DbConfig.MAX_DATA_INSERT <= BookList.size()) {
-                    insertRecordIntoTable(DbConfig.TABLE_BOOK, DbConfig.BookName, WordModel.getBunchInsertionIntoTableValue(BookList.subList(i, i + DbConfig.MAX_DATA_INSERT)));
+                    insertRecordIntoTable(DbConfig.TABLE_SYNO, DbConfig.SynoName, WordModel.getBunchInsertionIntoTableValue(BookList.subList(i, i + DbConfig.MAX_DATA_INSERT)));
                 } else if (i < BookList.size()) {
-                    insertRecordIntoTable(DbConfig.TABLE_BOOK, DbConfig.BookName, WordModel.getBunchInsertionIntoTableValue(BookList.subList(i, BookList.size())));
+                    insertRecordIntoTable(DbConfig.TABLE_SYNO, DbConfig.SynoName, WordModel.getBunchInsertionIntoTableValue(BookList.subList(i, BookList.size())));
                 }
             }
         }
@@ -393,9 +404,9 @@ public class SqliteDb extends SQLiteOpenHelper {
         if (BookList.size() > 0) {
             for (int i = 0; i < BookList.size(); i += DbConfig.MAX_DATA_INSERT) {
                 if (i + DbConfig.MAX_DATA_INSERT <= BookList.size()) {
-                    insertRecordIntoTable(db, DbConfig.TABLE_BOOK, DbConfig.BookName, WordModel.getBunchInsertionIntoTableValue(BookList.subList(i, i + DbConfig.MAX_DATA_INSERT)));
+                    insertRecordIntoTable(db, DbConfig.TABLE_SYNO, DbConfig.SynoName, WordModel.getBunchInsertionIntoTableValue(BookList.subList(i, i + DbConfig.MAX_DATA_INSERT)));
                 } else if (i < BookList.size()) {
-                    insertRecordIntoTable(db, DbConfig.TABLE_BOOK, DbConfig.BookName, WordModel.getBunchInsertionIntoTableValue(BookList.subList(i, BookList.size())));
+                    insertRecordIntoTable(db, DbConfig.TABLE_SYNO, DbConfig.SynoName, WordModel.getBunchInsertionIntoTableValue(BookList.subList(i, BookList.size())));
                 }
             }
         }
@@ -404,7 +415,7 @@ public class SqliteDb extends SQLiteOpenHelper {
     public int getIsFavouriteBook(int bookId) {
 
 
-        String selectQuery = "SELECT favourite FROM "+DbConfig.TABLE_BOOK+" where bookId="+bookId;
+        String selectQuery = "SELECT favourite FROM "+DbConfig.TABLE_SYNO +" where bookId="+bookId;
         Cursor cursor = null;
         int favourite = 0 ;
 

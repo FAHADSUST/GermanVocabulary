@@ -1,17 +1,25 @@
 package com.studio49.magoosh1000word;
 
+import android.content.DialogInterface;
 import android.os.Build;
 import android.os.Bundle;
 import android.speech.tts.TextToSpeech;
+import android.support.v7.app.AlertDialog;
 import android.support.v7.app.AppCompatActivity;
 import android.support.v7.widget.Toolbar;
+import android.view.Menu;
+import android.view.MenuItem;
 import android.view.View;
 import android.view.WindowManager;
 import android.widget.Button;
+import android.widget.EditText;
 import android.widget.ExpandableListView;
+import android.widget.LinearLayout;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import com.google.gson.Gson;
+import com.studio49.magoosh1000word.db.DbConfig;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -116,6 +124,68 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
         });
     }
 
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        // Inflate the menu; this adds items to the action bar if it is present.
+        getMenuInflater().inflate(R.menu.menu_details_view, menu);
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        int id = item.getItemId();
+        switch (id){
+            case R.id.action_mnem:
+                Toast.makeText(getApplicationContext(),"Mne",Toast.LENGTH_LONG).show();
+                addMnemonic();
+                return true;
+            case R.id.action_meaning:
+                Toast.makeText(getApplicationContext(),"Item 2 Selected",Toast.LENGTH_LONG).show();
+                return true;
+            case R.id.action_hard:
+                Toast.makeText(getApplicationContext(),"Item 3 Selected",Toast.LENGTH_LONG).show();
+                return true;
+            case R.id.action_need_revision:
+                Toast.makeText(getApplicationContext(),"Item 2 Selected",Toast.LENGTH_LONG).show();
+                return true;
+            case R.id.action_final:
+                Toast.makeText(getApplicationContext(),"Item 3 Selected",Toast.LENGTH_LONG).show();
+                return true;
+            default:
+                return super.onOptionsItemSelected(item);
+        }
+    }
+
+    private void addMnemonic() {
+        AlertDialog.Builder alertDialog = new AlertDialog.Builder(OnlyDetailsOfWord.this);
+        alertDialog.setMessage("Add Mnemonic");
+
+        final EditText input = new EditText(OnlyDetailsOfWord.this);
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.MATCH_PARENT);
+        input.setLayoutParams(lp);
+        alertDialog.setView(input);
+
+        alertDialog.setPositiveButton("YES",
+                new DialogInterface.OnClickListener() {
+                    public void onClick(DialogInterface dialog,int which) {
+                        String a = input.getText().toString();
+                        if(!a.isEmpty()) {
+                            NavigationActivity.sqliteDb.insertRecordIntoTable(DbConfig.TABLE_MNE, DbConfig.MneNameInsert, "("+wordID+" , '"+a +"')");
+                        }
+                    }
+                });
+        alertDialog.setNegativeButton("NO",
+                new DialogInterface.OnClickListener() {
+                    public void onClick(DialogInterface dialog, int which) {
+
+                    }
+                });
+
+        alertDialog.show();
+    }
+
     private void prepareListData() {
 
         //String wordData = Utils.readRawTextFile(this, R.raw.gre_word_list_with_syn_antyn);
@@ -135,6 +205,8 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
         onBackPressed();
         return true;
     }
+
+    List<String> mnemonicList = new ArrayList<String>();
 
     private void prepareExpListData(WordModel wordModel) {
         listDataHeader = new ArrayList<String>();
@@ -156,12 +228,16 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
             }
         }
 
-        List<String> mnemonicList = new ArrayList<String>();
+        ArrayList<HashMap<String, String>> resMapList = NavigationActivity.sqliteDb.selectColumns(DbConfig.TABLE_MNE, DbConfig.MneName, " Where wordID = " + wordID , "", "");
 
+        if(resMapList!=null && resMapList.size()>0 && resMapList.get(0).get("text") != null && !resMapList.get(0).get("text").isEmpty())
+        {
+            mnemonicList.add(resMapList.get(0).get("text"));
+        }
         if(wordModel.getMnemonic() != null) {
             int size =  (wordModel.getMnemonic().length>3)? 3: wordModel.getMnemonic().length;
             for (int i = 0; i <size; i++) {
-                mnemonicList.add(wordModel.getMnemonic()[i]);
+                mnemonicList.add(wordModel.getMnemonic()[i].replaceAll("Powered by Mnemonic Dictionary", ""));
             }
         }
 

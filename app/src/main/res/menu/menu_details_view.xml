@@ -3,8 +3,33 @@
     xmlns:tools="http://schemas.android.com/tools"
     tools:context="com.studio49.magoosh1000word.DetailsViewActivity">
     <item
-        android:id="@+id/action_settings"
+        android:id="@+id/action_mnem"
         android:orderInCategory="100"
-        android:title="@string/action_settings"
+        android:title="ADD mnemonic"
         app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_meaning"
+        android:orderInCategory="100"
+        android:title="Add Meaning"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_hard"
+        android:orderInCategory="100"
+        android:title="Add Hard"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_need_revision"
+        android:orderInCategory="100"
+        android:title="Add Revision"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_final"
+        android:orderInCategory="100"
+        android:title="Add Final"
+        app:showAsAction="never" />
+
 </menu>
