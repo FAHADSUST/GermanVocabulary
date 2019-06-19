@@ -134,6 +134,14 @@ public class NavigationActivity extends AppCompatActivity
             fragment = wordListFragment;
             wordListFragment.listAdapter.filterByMagoosh();
             toolbar.setTitle("Magoosh Only");
+        }else if (id == R.id.nav_magoosh_basic) {
+            fragment = wordListFragment;
+            wordListFragment.listAdapter.filterByMagooshBasic();
+            toolbar.setTitle("Magoosh Basic");
+        }else if (id == R.id.nav_magoosh_advance) {
+            fragment = wordListFragment;
+            wordListFragment.listAdapter.filterByMagooshAdvance();
+            toolbar.setTitle("Magoosh Advance");
         }else if (id == R.id.nav_barrons_only) {
             fragment = wordListFragment;
             wordListFragment.listAdapter.filterOnlyBarrons();

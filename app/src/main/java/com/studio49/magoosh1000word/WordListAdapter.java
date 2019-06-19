@@ -11,17 +11,19 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.BaseAdapter;
-import android.widget.Button;
 import android.widget.TextView;
 
-import com.studio49.magoosh1000word.db.CustomDB;
 import com.studio49.magoosh1000word.db.DbConfig;
 
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
+import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -251,6 +253,55 @@ public class WordListAdapter extends BaseAdapter {
 		for (WordModel wp : wordModel2) {
 			if (!wp.getGenres().equals("Barrons")) {
 				wordModel.add(wp);
+			}
+		}
+
+		notifyDataSetChanged();
+	}
+
+	public void filterByMagooshBasic() {
+
+		ArrayList<String> lineList = Utils.readRawTextFileInString(context, R.raw.basic_mag);
+		wordModel.clear();
+
+		Set<String> dupDel  = new HashSet<>();
+
+		for(int i=0;i<lineList.size();i++)
+		{
+			if(lineList.get(i).length()>0 && lineList.get(i).contains(":"))
+			{
+				String word = lineList.get(i).split(":")[0].trim();
+				word = word.split(" ")[0].trim();
+
+				if(WordListFragment.wordModelHashMap.containsKey(word) && !dupDel.contains(word))
+				{
+					wordModel.add(WordListFragment.wordModelHashMap.get(word));
+					dupDel.add(word);
+				}
+			}
+		}
+
+		notifyDataSetChanged();
+	}
+
+	public void filterByMagooshAdvance() {
+
+		ArrayList<String> lineList = Utils.readRawTextFileInString(context, R.raw.advance_mag);
+		wordModel.clear();
+		Set<String> dupDel  = new HashSet<>();
+
+		for(int i=0;i<lineList.size();i++)
+		{
+			if(lineList.get(i).length()>0 && lineList.get(i).contains(":"))
+			{
+				String word = lineList.get(i).split(":")[0].trim();
+				word = word.split(" ")[0].trim();
+
+				if(WordListFragment.wordModelHashMap.containsKey(word) && !dupDel.contains(word))
+				{
+					wordModel.add(WordListFragment.wordModelHashMap.get(word));
+					dupDel.add(word);
+				}
 			}
 		}
 

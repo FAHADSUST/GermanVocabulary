@@ -9,6 +9,7 @@ import java.io.FileReader;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
+import java.util.ArrayList;
 
 public class Utils {
 
@@ -30,6 +31,27 @@ public class Utils {
             return null;
         }
         return text.toString();
+    }
+
+    public static ArrayList<String> readRawTextFileInString(Context ctx, int resId)
+    {
+        InputStream inputStream = ctx.getResources().openRawResource(resId);
+
+        InputStreamReader inputreader = new InputStreamReader(inputStream);
+        BufferedReader buffreader = new BufferedReader(inputreader);
+        String line;
+        StringBuilder text = new StringBuilder();
+
+        ArrayList<String> lineList = new ArrayList<>();
+
+        try {
+            while (( line = buffreader.readLine()) != null) {
+                lineList.add(line);
+            }
+        } catch (IOException e) {
+            return null;
+        }
+        return lineList;
     }
 
 

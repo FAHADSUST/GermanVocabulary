@@ -25,6 +25,14 @@
             android:title="Magoosh only" />
 
         <item
+            android:id="@+id/nav_magoosh_basic"
+            android:title="Magoosh Basic" />
+
+        <item
+            android:id="@+id/nav_magoosh_advance"
+            android:title="Magoosh Advance" />
+
+        <item
             android:id="@+id/nav_barrons_only"
             android:title="only Barrons" />
     </group>
