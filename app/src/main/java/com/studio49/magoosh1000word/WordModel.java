@@ -119,4 +119,12 @@ public class WordModel {
     public void setGreSynonyms(String[] greSynonyms) {
         this.greSynonyms = greSynonyms;
     }
+
+    public int getLevel() {
+        return level;
+    }
+
+    public void setLevel(int level) {
+        this.level = level;
+    }
 }

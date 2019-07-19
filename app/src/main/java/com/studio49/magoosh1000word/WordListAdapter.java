@@ -284,6 +284,117 @@ public class WordListAdapter extends BaseAdapter {
 		notifyDataSetChanged();
 	}
 
+
+	public void filterByMagooshAdvanceAndBasic() {
+
+
+		ArrayList<String> basicLineList = Utils.readRawTextFileInString(context, R.raw.basic_mag);
+		wordModel.clear();
+
+		Set<String> dupDel  = new HashSet<>();
+
+		for(int i=0;i<basicLineList.size();i++)
+		{
+			if(basicLineList.get(i).length()>0 && basicLineList.get(i).contains(":"))
+			{
+				String word = basicLineList.get(i).split(":")[0].trim();
+				word = word.split(" ")[0].trim();
+
+				if(WordListFragment.wordModelHashMap.containsKey(word) && !dupDel.contains(word))
+				{
+					WordListFragment.wordModelHashMap.get(word).setLevel(1);
+					wordModel.add(WordListFragment.wordModelHashMap.get(word));
+					dupDel.add(word);
+				}
+			}
+		}
+
+		ArrayList<String> advanceLineList = Utils.readRawTextFileInString(context, R.raw.advance_mag);
+
+		for(int i=0;i<advanceLineList.size();i++)
+		{
+			if(advanceLineList.get(i).length()>0 && advanceLineList.get(i).contains(":"))
+			{
+				String word = advanceLineList.get(i).split(":")[0].trim();
+				word = word.split(" ")[0].trim();
+
+				if(WordListFragment.wordModelHashMap.containsKey(word) && !dupDel.contains(word))
+				{
+					WordListFragment.wordModelHashMap.get(word).setLevel(2);
+					wordModel.add(WordListFragment.wordModelHashMap.get(word));
+					dupDel.add(word);
+				}
+			}
+		}
+
+		Collections.sort(wordModel, new Comparator<WordModel>() {
+			@Override
+			public int compare(WordModel o, WordModel t1) {
+				return (int) (o.getTitle().compareTo(t1.getTitle()));
+			}
+		});
+
+		notifyDataSetChanged();
+	}
+
+	public void filterByMagooshAdvanceAndBasicAndBarrons() {
+
+		ArrayList<String> basicLineList = Utils.readRawTextFileInString(context, R.raw.basic_mag);
+		wordModel.clear();
+
+		Set<String> dupDel  = new HashSet<>();
+
+		for(int i=0;i<basicLineList.size();i++)
+		{
+			if(basicLineList.get(i).length()>0 && basicLineList.get(i).contains(":"))
+			{
+				String word = basicLineList.get(i).split(":")[0].trim();
+				word = word.split(" ")[0].trim();
+
+				if(WordListFragment.wordModelHashMap.containsKey(word) && !dupDel.contains(word))
+				{
+					WordListFragment.wordModelHashMap.get(word).setLevel(1);
+					wordModel.add(WordListFragment.wordModelHashMap.get(word));
+					dupDel.add(word);
+				}
+			}
+		}
+
+		ArrayList<String> advanceLineList = Utils.readRawTextFileInString(context, R.raw.advance_mag);
+
+		for(int i=0;i<advanceLineList.size();i++)
+		{
+			if(advanceLineList.get(i).length()>0 && advanceLineList.get(i).contains(":"))
+			{
+				String word = advanceLineList.get(i).split(":")[0].trim();
+				word = word.split(" ")[0].trim();
+
+				if(WordListFragment.wordModelHashMap.containsKey(word) && !dupDel.contains(word))
+				{
+					WordListFragment.wordModelHashMap.get(word).setLevel(2);
+					wordModel.add(WordListFragment.wordModelHashMap.get(word));
+					dupDel.add(word);
+				}
+			}
+		}
+
+		for (WordModel wp : barronsWord) {
+			if(!dupDel.contains(wp.getTitle())) {
+				wordModel.add(wp);
+				dupDel.add(wp.getTitle());
+			}
+		}
+
+		Collections.sort(wordModel, new Comparator<WordModel>() {
+			@Override
+			public int compare(WordModel o, WordModel t1) {
+				return (int) (o.getTitle().compareTo(t1.getTitle()));
+			}
+		});
+
+		notifyDataSetChanged();
+	}
+
 	public void filterByMagooshAdvance() {
 
 		ArrayList<String> lineList = Utils.readRawTextFileInString(context, R.raw.advance_mag);

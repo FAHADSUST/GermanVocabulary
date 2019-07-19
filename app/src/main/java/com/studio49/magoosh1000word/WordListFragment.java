@@ -153,6 +153,8 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
 
         for(int i=0; i<barronWordDataList.size(); i++)
         {
+            barronWordDataList.get(i).setWordID(3000+barronWordDataList.get(i).getWordID());
+
             WordModel barronWord = wordModelHashMap.get(barronWordDataList.get(i).getTitle().trim());
             if(barronWord != null)
             {

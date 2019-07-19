@@ -7,6 +7,7 @@ import android.speech.tts.TextToSpeech;
 import android.support.v7.app.AlertDialog;
 import android.support.v7.app.AppCompatActivity;
 import android.support.v7.widget.Toolbar;
+import android.view.LayoutInflater;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
@@ -122,7 +123,92 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
                 t1.speak(title.getText().toString().split(" ")[0].trim(), TextToSpeech.QUEUE_FLUSH, null);
             }
         });
+
+        expListView.setOnChildClickListener(new ExpandableListView.OnChildClickListener() {
+            @Override
+            public boolean onChildClick(ExpandableListView parent, View v, int groupPosition, int childPosition, long id) {
+
+                if(groupPosition == 1 || groupPosition == 2)
+                {
+                    String wordString = listDataChild.get(listDataHeader.get(groupPosition)).get(childPosition);
+
+                    String word = wordString.split(" ")[0].trim();
+
+                    if(WordListFragment.wordModelHashMap.containsKey(word))
+                    {
+                        WordModel wordModel = WordListFragment.wordModelHashMap.get(word);
+
+                        showMneMonicAndSynonyms(word, wordModel);
+                    }
+                }
+
+                return false;
+            }
+        });
     }
+
+    private void showMneMonicAndSynonyms(String word, WordModel wordModel) {
+
+        String msg = "";
+
+        ArrayList<HashMap<String, String>> resMapList = NavigationActivity.sqliteDb.selectColumns(DbConfig.TABLE_MNE, DbConfig.MneName, " Where wordID = " + wordID , "", " order by DESC");
+
+        if(resMapList!=null && resMapList.size()>0 && resMapList.get(0).get("text") != null && !resMapList.get(0).get("text").isEmpty())
+        {
+            msg += "1. " +resMapList.get(0).get("text") + "\n";
+
+            if(resMapList!=null && resMapList.size()>1 && resMapList.get(1).get("text") != null && !resMapList.get(1).get("text").isEmpty())
+            {
+                msg += "2. " +mnemonicList.add(resMapList.get(1).get("text")) + "\n";
+            }
+        }
+
+        if(wordModel.getMnemonic() != null) {
+            int size =  (wordModel.getMnemonic().length>3)? 3: wordModel.getMnemonic().length;
+            for (int i = 0; i <size; i++) {
+                msg += (i+1) + ". " +wordModel.getMnemonic()[i].replaceAll("Powered by Mnemonic Dictionary", "") + "\n";
+            }
+        }
+
+
+
+        if(wordModel.getSynonyms() != null) {
+
+            msg += " \n\n Synonyms\n";
+            for (int i = 0; i < wordModel.getSynonyms().length; i++) {
+                msg += wordModel.getSynonyms()[i].split(" ")[0] + ", ";
+            }
+        }
+
+
+
+        if(wordModel.getAntonyms() != null) {
+            msg += " \n\n Antonyms\n";
+
+            for (int i = 0; i < wordModel.getAntonyms().length; i++) {
+                msg += wordModel.getAntonyms()[i].split(" ")[0] + ", ";
+            }
+        }
+
+        LayoutInflater inflater = this.getLayoutInflater();
+        View layout = inflater.inflate(R.layout.alert_text_view, null);
+        TextView textView = (TextView) layout.findViewById(R.id.textView);
+        textView.setText(msg);
+        AlertDialog dlg = new AlertDialog.Builder(this)
+                .setView(layout)
+                .setTitle(word)
+                .setCancelable(false)
+                .setPositiveButton("Ok", new DialogInterface.OnClickListener() {
+
+                    @Override
+                    public void onClick(DialogInterface dialog, int which) {
+                        // TODO Auto-generated method stub
+                    }
+                }).create();
+        dlg.show();
+
+    }
+
 
     @Override
     public boolean onCreateOptionsMenu(Menu menu) {
@@ -224,6 +310,7 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
         listDataHeader.add("Gre-Antonyms");
         listDataHeader.add("Sntonyms");
         listDataHeader.add("Sentence");
+        listDataHeader.add("Mne");
 
 
         // Adding child data
@@ -235,12 +322,18 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
             }
         }
 
-        ArrayList<HashMap<String, String>> resMapList = NavigationActivity.sqliteDb.selectColumns(DbConfig.TABLE_MNE, DbConfig.MneName, " Where wordID = " + wordID , "", "");
+        ArrayList<HashMap<String, String>> resMapList = NavigationActivity.sqliteDb.selectColumns(DbConfig.TABLE_MNE, DbConfig.MneName, " Where wordID = " + wordID , "", " order by DESC");
 
         if(resMapList!=null && resMapList.size()>0 && resMapList.get(0).get("text") != null && !resMapList.get(0).get("text").isEmpty())
         {
             mnemonicList.add(resMapList.get(0).get("text"));
+
+            if(resMapList!=null && resMapList.size()>1 && resMapList.get(1).get("text") != null && !resMapList.get(1).get("text").isEmpty())
+            {
+                mnemonicList.add(resMapList.get(1).get("text"));
+            }
         }
+
         if(wordModel.getMnemonic() != null) {
             int size =  (wordModel.getMnemonic().length>3)? 3: wordModel.getMnemonic().length;
             for (int i = 0; i <size; i++) {
@@ -274,10 +367,22 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
             }
         }
 
+
+        List<String> mn2 = new ArrayList<String>();
+
+        for(int i=0; i<resMapList.size(); i++)
+        {
+            if(resMapList!=null && resMapList.get(i).get("text") != null && !resMapList.get(i).get("text").isEmpty())
+            {
+                mn2.add(resMapList.get(i).get("text"));
+            }
+        }
+
         listDataChild.put(listDataHeader.get(0), mnemonicList);
         listDataChild.put(listDataHeader.get(1), greSynonymsList);
         listDataChild.put(listDataHeader.get(2), greAntonyms);
         listDataChild.put(listDataHeader.get(3), sentenceList); // Header, Child data
         listDataChild.put(listDataHeader.get(4), synonymsList);
+        listDataChild.put(listDataHeader.get(5), mn2);
     }
 }
