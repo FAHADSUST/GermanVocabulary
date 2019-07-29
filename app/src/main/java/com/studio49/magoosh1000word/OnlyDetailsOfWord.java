@@ -151,7 +151,7 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
 
         String msg = "";
 
-        ArrayList<HashMap<String, String>> resMapList = NavigationActivity.sqliteDb.selectColumns(DbConfig.TABLE_MNE, DbConfig.MneName, " Where wordID = " + wordID , "", " order by DESC");
+        ArrayList<HashMap<String, String>> resMapList = NavigationActivity.sqliteDb.selectColumns(DbConfig.TABLE_MNE, DbConfig.MneName, " Where wordID = " + wordModel.getWordID() , "", "");
 
         if(resMapList!=null && resMapList.size()>0 && resMapList.get(0).get("text") != null && !resMapList.get(0).get("text").isEmpty())
         {
@@ -172,11 +172,11 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
 
 
 
-        if(wordModel.getSynonyms() != null) {
+        if(wordModel.getGreSynonyms() != null) {
 
             msg += " \n\n Synonyms\n";
-            for (int i = 0; i < wordModel.getSynonyms().length; i++) {
-                msg += wordModel.getSynonyms()[i].split(" ")[0] + ", ";
+            for (int i = 0; i < wordModel.getGreSynonyms().length; i++) {
+                msg += wordModel.getGreSynonyms()[i].split(" ")[0] + ", ";
             }
         }
 
@@ -193,7 +193,7 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
         LayoutInflater inflater = this.getLayoutInflater();
         View layout = inflater.inflate(R.layout.alert_text_view, null);
         TextView textView = (TextView) layout.findViewById(R.id.textView);
-        textView.setText(msg);
+        textView.setText(msg + "\n\n" + String.valueOf(wordModel.getLevel()));
         AlertDialog dlg = new AlertDialog.Builder(this)
                 .setView(layout)
                 .setTitle(word)
@@ -322,7 +322,7 @@ public class OnlyDetailsOfWord extends AppCompatActivity {
             }
         }
 
-        ArrayList<HashMap<String, String>> resMapList = NavigationActivity.sqliteDb.selectColumns(DbConfig.TABLE_MNE, DbConfig.MneName, " Where wordID = " + wordID , "", " order by DESC");
+        ArrayList<HashMap<String, String>> resMapList = NavigationActivity.sqliteDb.selectColumns(DbConfig.TABLE_MNE, DbConfig.MneName, " Where wordID = " + wordID , "", "");
 
         if(resMapList!=null && resMapList.size()>0 && resMapList.get(0).get("text") != null && !resMapList.get(0).get("text").isEmpty())
         {

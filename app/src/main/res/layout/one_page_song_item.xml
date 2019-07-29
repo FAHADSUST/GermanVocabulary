@@ -51,6 +51,17 @@
                     android:textColor="#393A3D"
                     />
 
+                <TextView
+                    android:id="@+id/counterTxt2"
+                    android:layout_toLeftOf="@id/counterTxt"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="8sp"
+                    android:layout_centerVertical="true"
+                    android:text="999"
+                    android:textColor="#28992C"
+                    />
+
             </RelativeLayout>
 
             <TextView

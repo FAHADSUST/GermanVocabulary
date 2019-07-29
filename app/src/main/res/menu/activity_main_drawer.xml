@@ -38,11 +38,11 @@
 
         <item
             android:id="@+id/nav_magoosh_advance_basic"
-            android:title="Magoosh Advance" />
+            android:title="Magoosh ADV + Basc" />
 
         <item
             android:id="@+id/nav_magoosh_advance_basic_barrons"
-            android:title="only Barrons" />
+            android:title="Magoosh ADV + Basc + Barrons" />
     </group>
 
     <item android:title="Communicate">

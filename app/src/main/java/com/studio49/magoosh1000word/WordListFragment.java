@@ -29,6 +29,8 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Set;
 import java.util.zip.GZIPInputStream;
 
 
@@ -142,6 +144,42 @@ public class WordListFragment extends Fragment implements SearchView.OnQueryText
             }
 
             wordModelHashMap.put(wordName[0].trim(), wordArrayList.get(i));
+        }
+
+        ArrayList<String> basicLineList = Utils.readRawTextFileInString(getActivity(), R.raw.basic_mag);
+
+        Set<String> dupDel  = new HashSet<>();
+
+        for(int i=0;i<basicLineList.size();i++)
+        {
+            if(basicLineList.get(i).length()>0 && basicLineList.get(i).contains(":"))
+            {
+                String word = basicLineList.get(i).split(":")[0].trim();
+                word = word.split(" ")[0].trim();
+
+                if(WordListFragment.wordModelHashMap.containsKey(word) && !dupDel.contains(word))
+                {
+                    WordListFragment.wordModelHashMap.get(word).setLevel(1);
+                    dupDel.add(word);
+                }
+            }
+        }
+
+        ArrayList<String> advanceLineList = Utils.readRawTextFileInString(getActivity(), R.raw.advance_mag);
+
+        for(int i=0;i<advanceLineList.size();i++)
+        {
+            if(advanceLineList.get(i).length()>0 && advanceLineList.get(i).contains(":"))
+            {
+                String word = advanceLineList.get(i).split(":")[0].trim();
+                word = word.split(" ")[0].trim();
+
+                if(WordListFragment.wordModelHashMap.containsKey(word) && !dupDel.contains(word))
+                {
+                    WordListFragment.wordModelHashMap.get(word).setLevel(2);
+                    dupDel.add(word);
+                }
+            }
         }
 
         wordArrayList.clear();

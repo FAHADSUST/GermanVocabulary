@@ -80,6 +80,7 @@ public class WordListAdapter extends BaseAdapter {
 		pakHolder.meaning = (TextView) convertView.findViewById(R.id.meaningTxt);
 		pakHolder.banglaMeaning = (TextView) convertView.findViewById(R.id.banglaMeaningTxt);
 		pakHolder.counter = (TextView) convertView.findViewById(R.id.counterTxt);
+		pakHolder.level = (TextView) convertView.findViewById(R.id.counterTxt2);
 
 
 
@@ -87,6 +88,7 @@ public class WordListAdapter extends BaseAdapter {
 		pakHolder.meaning.setText(wordModel.get(position).getMeaning());
 		pakHolder.banglaMeaning.setText(wordModel.get(position).getBanglaMeaning());
 		pakHolder.counter.setText(String.valueOf(position));
+		pakHolder.level.setText(String.valueOf(wordModel.get(position).getLevel()) + ", ");
 
 
 		if (!SuggestionListAfterFilter.isEmpty()) {
@@ -122,14 +124,15 @@ public class WordListAdapter extends BaseAdapter {
 		if(wordModel.get(position).getGenres()!= null && wordModel.get(position).getGenres().equals("Barrons")) {
 			convertView.setBackgroundColor(Color.GRAY);
 		}else{
-			if(type==2) {
-				convertView.setBackgroundColor(Color.YELLOW);
+			if(type == 4)
+			{
+				convertView.setBackgroundColor(Color.CYAN);
 			}else if(type == 3)
 			{
 				convertView.setBackgroundColor(Color.LTGRAY);
-			}else if(type == 4)
-			{
-				convertView.setBackgroundColor(Color.CYAN);
+			}
+			else if(type==2) {
+				convertView.setBackgroundColor(Color.YELLOW);
 			}else{
 				convertView.setBackgroundColor(Color.WHITE);
 			}
@@ -148,6 +151,7 @@ public class WordListAdapter extends BaseAdapter {
 		TextView meaning;
 		TextView banglaMeaning;
 		TextView counter;
+		TextView level;
 		int position;
 
 
