@@ -383,7 +383,7 @@ public class WordListAdapter extends BaseAdapter {
 		int level = Utils.checkInt(a)%10;
 
 		String whereCond = "";
-		if(level == 1 || level ==2 || level==3)
+		if(level == 2 || level ==3 || level==4)
 		{
 			whereCond = " type = " + level;;
 		}
@@ -480,42 +480,22 @@ public class WordListAdapter extends BaseAdapter {
 	public void filterByMagooshCommon() {
 
 		wordModel.clear();
-		wordModel.addAll(wordModel2);
-
-		ArrayList<String> basicLineList = Utils.readRawTextFileInString(context, R.raw.basic_mag);
 
 		Set<String> dupDel  = new HashSet<>();
 
-		for(int i=0;i<basicLineList.size();i++)
+		for(int i=0;i<wordModel2.size();i++)
 		{
-			if(basicLineList.get(i).length()>0 && basicLineList.get(i).contains(":"))
+			if(wordModel2.get(i).getLevel() == 0 && !wordModel2.get(i).getGenres().equals("Barrons"))
 			{
-				String word = basicLineList.get(i).split(":")[0].trim();
+
+				String word = wordModel2.get(i).getTitle().split(":")[0].trim();
 				word = word.split(" ")[0].trim();
 
-				if(WordListFragment.wordModelHashMap.containsKey(word))
+				if(!dupDel.contains(word))
 				{
-					WordListFragment.wordModelHashMap.get(word).setLevel(1);
-					wordModel.remove(WordListFragment.wordModelHashMap.get(word));
 					dupDel.add(word);
-				}
-			}
-		}
+					wordModel.add(wordModel2.get(i));
 
-		ArrayList<String> advanceLineList = Utils.readRawTextFileInString(context, R.raw.advance_mag);
-
-		for(int i=0;i<advanceLineList.size();i++)
-		{
-			if(advanceLineList.get(i).length()>0 && advanceLineList.get(i).contains(":"))
-			{
-				String word = advanceLineList.get(i).split(":")[0].trim();
-				word = word.split(" ")[0].trim();
-
-				if(WordListFragment.wordModelHashMap.containsKey(word) )
-				{
-					WordListFragment.wordModelHashMap.get(word).setLevel(2);
-					wordModel.remove(WordListFragment.wordModelHashMap.get(word));
-					dupDel.add(word);
 				}
 			}
 		}
