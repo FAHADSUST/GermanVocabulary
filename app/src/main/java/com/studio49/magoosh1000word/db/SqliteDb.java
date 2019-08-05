@@ -15,7 +15,9 @@ import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 /**
  * Created by fahad_000 on 7/8/2015.
@@ -321,6 +323,36 @@ public class SqliteDb extends SQLiteOpenHelper {
         SQLiteDatabase db = this.getReadableDatabase(DbConfig.DB_PASSWORD);
         String resultTableQuery = "DELETE From "+TableName;
         if (db != null && db.isOpen()) db.execSQL(resultTableQuery);
+
+    }
+
+    public Set<Integer>  allByTable(String TableName, String KeyValue){
+
+
+        Set<Integer> resMap = new HashSet<>();
+        String selectQuery = "SELECT id FROM " + TableName + " WHERE " + KeyValue + "";
+        Cursor cursor = null;
+        try {
+            if (db != null && db.isOpen()) {
+                cursor = db.rawQuery(selectQuery, null);
+                if (cursor.moveToFirst()) {
+                    do {
+
+                        resMap.add(cursor.getInt(0));
+                    } while (cursor.moveToNext());
+                }
+            }
+
+            return resMap;
+
+        } catch (Exception exception) {
+
+        } finally {
+            if (cursor != null && !cursor.isClosed()) cursor.close();
+        }
+
+
+        return resMap;
 
     }
 

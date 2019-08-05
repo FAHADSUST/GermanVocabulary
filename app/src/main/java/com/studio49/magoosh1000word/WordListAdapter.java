@@ -129,7 +129,7 @@ public class WordListAdapter extends BaseAdapter {
 				convertView.setBackgroundColor(Color.CYAN);
 			}else if(type == 3)
 			{
-				convertView.setBackgroundColor(Color.LTGRAY);
+				convertView.setBackgroundColor(Color.GREEN);
 			}
 			else if(type==2) {
 				convertView.setBackgroundColor(Color.YELLOW);
@@ -146,7 +146,7 @@ public class WordListAdapter extends BaseAdapter {
 
 	}
 
-    public static class PakHolder {
+	public static class PakHolder {
 		TextView title;
 		TextView meaning;
 		TextView banglaMeaning;
@@ -289,6 +289,38 @@ public class WordListAdapter extends BaseAdapter {
 	}
 
 
+	public void searchByMeaning(String charText) {
+		SuggestionListAfterFilter.clear();
+
+		charText = charText.toLowerCase(Locale.getDefault());
+		wordModel.clear();
+		if (charText.length() == 0) {
+			wordModel.addAll(wordModel2);
+		} else {
+			for (WordModel wp : wordModel2) {
+
+				String data = wp.getMeaning().toLowerCase(Locale.getDefault());
+
+				if (data.contains(charText)) {
+
+					wordModel.add(wp);
+
+				}
+
+			}
+
+			Collections.sort(wordModel, new Comparator<WordModel>() {
+				@Override
+				public int compare(WordModel o, WordModel t1) {
+					return (int) (o.getTitle().compareTo(t1.getTitle()));
+				}
+			});
+
+		}
+
+		notifyDataSetChanged();
+	}
+
 	public void filterByMagooshAdvanceAndBasic() {
 
 
@@ -326,6 +358,163 @@ public class WordListAdapter extends BaseAdapter {
 				{
 					WordListFragment.wordModelHashMap.get(word).setLevel(2);
 					wordModel.add(WordListFragment.wordModelHashMap.get(word));
+					dupDel.add(word);
+				}
+			}
+		}
+
+		Collections.sort(wordModel, new Comparator<WordModel>() {
+			@Override
+			public int compare(WordModel o, WordModel t1) {
+				return (int) (o.getTitle().compareTo(t1.getTitle()));
+			}
+		});
+
+		notifyDataSetChanged();
+	}
+
+
+	public void filterByHardAnd(String a) {
+
+
+		if(a.length()<2 && Utils.checkInt(a) == -1) return;
+
+		int type = Utils.checkInt(a)/10;
+		int level = Utils.checkInt(a)%10;
+
+		String whereCond = "";
+		if(level == 1 || level ==2 || level==3)
+		{
+			whereCond = " type = " + level;;
+		}
+
+		Set<Integer>  idSets = NavigationActivity.sqliteDb.allByTable(DbConfig.TABLE_HARD, whereCond);
+
+		Set<String> dupDel  = new HashSet<>();
+
+		wordModel.clear();
+		//Enter Type(1=ALL, 2=Basic, 3=Advance, 4=common)
+
+		if(type == 1 || type == 2) {
+
+
+			ArrayList<String> basicLineList = Utils.readRawTextFileInString(context, R.raw.basic_mag);
+
+			for (int i = 0; i < basicLineList.size(); i++) {
+
+				if (basicLineList.get(i).length() > 0 && basicLineList.get(i).contains(":")) {
+					String word = basicLineList.get(i).split(":")[0].trim();
+					word = word.split(" ")[0].trim();
+
+					if (WordListFragment.wordModelHashMap.containsKey(word) && !dupDel.contains(word) && idSets.contains(WordListFragment.wordModelHashMap.get(word).getWordID())) {
+						WordListFragment.wordModelHashMap.get(word).setLevel(1);
+						wordModel.add(WordListFragment.wordModelHashMap.get(word));
+						dupDel.add(word);
+					}
+				}
+			}
+		}
+
+		if(type == 1 || type == 3) {
+
+			ArrayList<String> advanceLineList = Utils.readRawTextFileInString(context, R.raw.advance_mag);
+
+			for (int i = 0; i < advanceLineList.size(); i++) {
+				if (advanceLineList.get(i).length() > 0 && advanceLineList.get(i).contains(":")) {
+					String word = advanceLineList.get(i).split(":")[0].trim();
+					word = word.split(" ")[0].trim();
+
+					if (WordListFragment.wordModelHashMap.containsKey(word) && !dupDel.contains(word) && idSets.contains(WordListFragment.wordModelHashMap.get(word).getWordID())) {
+						WordListFragment.wordModelHashMap.get(word).setLevel(2);
+						wordModel.add(WordListFragment.wordModelHashMap.get(word));
+						dupDel.add(word);
+					}
+				}
+			}
+		}
+
+		if(type == 4) {
+			ArrayList<String> basicLineList = Utils.readRawTextFileInString(context, R.raw.basic_mag);
+			ArrayList<String> advanceLineList = Utils.readRawTextFileInString(context, R.raw.advance_mag);
+
+			wordModel.addAll(wordModel2);
+
+			for (int i = 0; i < basicLineList.size(); i++) {
+
+				if (basicLineList.get(i).length() > 0 && basicLineList.get(i).contains(":")) {
+					String word = basicLineList.get(i).split(":")[0].trim();
+					word = word.split(" ")[0].trim();
+
+					if ((WordListFragment.wordModelHashMap.containsKey(word) && !dupDel.contains(word)) || idSets.contains(WordListFragment.wordModelHashMap.get(word).getWordID())) {
+						WordListFragment.wordModelHashMap.get(word).setLevel(1);
+						wordModel.remove(WordListFragment.wordModelHashMap.get(word));
+						dupDel.add(word);
+					}
+				}
+			}
+
+			for (int i = 0; i < advanceLineList.size(); i++) {
+				if (advanceLineList.get(i).length() > 0 && advanceLineList.get(i).contains(":")) {
+					String word = advanceLineList.get(i).split(":")[0].trim();
+					word = word.split(" ")[0].trim();
+
+					if ((WordListFragment.wordModelHashMap.containsKey(word) && !dupDel.contains(word)) || !idSets.contains(WordListFragment.wordModelHashMap.get(word).getWordID())) {
+						WordListFragment.wordModelHashMap.get(word).setLevel(2);
+						wordModel.remove(WordListFragment.wordModelHashMap.get(word));
+						dupDel.add(word);
+					}
+				}
+			}
+		}
+
+		Collections.sort(wordModel, new Comparator<WordModel>() {
+			@Override
+			public int compare(WordModel o, WordModel t1) {
+				return (int) (o.getTitle().compareTo(t1.getTitle()));
+			}
+		});
+
+		notifyDataSetChanged();
+	}
+
+	public void filterByMagooshCommon() {
+
+		wordModel.clear();
+		wordModel.addAll(wordModel2);
+
+		ArrayList<String> basicLineList = Utils.readRawTextFileInString(context, R.raw.basic_mag);
+
+		Set<String> dupDel  = new HashSet<>();
+
+		for(int i=0;i<basicLineList.size();i++)
+		{
+			if(basicLineList.get(i).length()>0 && basicLineList.get(i).contains(":"))
+			{
+				String word = basicLineList.get(i).split(":")[0].trim();
+				word = word.split(" ")[0].trim();
+
+				if(WordListFragment.wordModelHashMap.containsKey(word))
+				{
+					WordListFragment.wordModelHashMap.get(word).setLevel(1);
+					wordModel.remove(WordListFragment.wordModelHashMap.get(word));
+					dupDel.add(word);
+				}
+			}
+		}
+
+		ArrayList<String> advanceLineList = Utils.readRawTextFileInString(context, R.raw.advance_mag);
+
+		for(int i=0;i<advanceLineList.size();i++)
+		{
+			if(advanceLineList.get(i).length()>0 && advanceLineList.get(i).contains(":"))
+			{
+				String word = advanceLineList.get(i).split(":")[0].trim();
+				word = word.split(" ")[0].trim();
+
+				if(WordListFragment.wordModelHashMap.containsKey(word) )
+				{
+					WordListFragment.wordModelHashMap.get(word).setLevel(2);
+					wordModel.remove(WordListFragment.wordModelHashMap.get(word));
 					dupDel.add(word);
 				}
 			}

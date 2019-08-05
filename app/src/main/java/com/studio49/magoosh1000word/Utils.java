@@ -84,4 +84,16 @@ public class Utils {
 
         return "";
     }
+
+    public static int checkInt(String a) {
+        try {
+            int res = Integer.parseInt(a);
+            return res;
+        }catch (Exception e)
+        {
+
+        }
+
+        return -1;
+    }
 }

@@ -154,6 +154,73 @@ public class NavigationActivity extends AppCompatActivity
             fragment = wordListFragment;
             wordListFragment.listAdapter.filterByMagooshAdvanceAndBasicAndBarrons();
             toolbar.setTitle("Magoosh Adv + Basic + Barrons");
+        }else if (id == R.id.nav_magoosh_common) {
+            fragment = wordListFragment;
+            wordListFragment.listAdapter.filterByMagooshCommon();
+            toolbar.setTitle("Magoosh Common");
+        }else if (id == R.id.nav_magoosh_hard) {
+            AlertDialog.Builder alertDialog = new AlertDialog.Builder(NavigationActivity.this);
+            alertDialog.setTitle("Type");
+            alertDialog.setMessage("Enter Type(1=ALL, 2=Basic, 3=Advance, 4=common), Level(2=Hard, 3= Rev, 4= )");
+
+            final EditText input = new EditText(NavigationActivity.this);
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    LinearLayout.LayoutParams.MATCH_PARENT);
+            input.setLayoutParams(lp);
+            //input.setInputType(Number);
+            alertDialog.setView(input);
+
+
+            alertDialog.setPositiveButton("YES",
+                    new DialogInterface.OnClickListener() {
+                        public void onClick(DialogInterface dialog,int which) {
+                            String a = input.getText().toString();
+                            fragment = wordListFragment;
+                            wordListFragment.listAdapter.filterByHardAnd(a);
+                            toolbar.setTitle(a.toUpperCase());
+                        }
+                    });
+            alertDialog.setNegativeButton("NO",
+                    new DialogInterface.OnClickListener() {
+                        public void onClick(DialogInterface dialog, int which) {
+
+                        }
+                    });
+
+            alertDialog.show();
+
+        }else if (id == R.id.nav_magoosh_sear) {
+            AlertDialog.Builder alertDialog = new AlertDialog.Builder(NavigationActivity.this);
+            alertDialog.setTitle("Meaning");
+            alertDialog.setMessage("Meaning search");
+
+            final EditText input = new EditText(NavigationActivity.this);
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    LinearLayout.LayoutParams.MATCH_PARENT);
+            input.setLayoutParams(lp);
+            alertDialog.setView(input);
+
+
+            alertDialog.setPositiveButton("YES",
+                    new DialogInterface.OnClickListener() {
+                        public void onClick(DialogInterface dialog,int which) {
+                            String a = input.getText().toString();
+                            fragment = wordListFragment;
+                            wordListFragment.listAdapter.searchByMeaning(a);
+                            toolbar.setTitle(a.toUpperCase());
+                        }
+                    });
+            alertDialog.setNegativeButton("NO",
+                    new DialogInterface.OnClickListener() {
+                        public void onClick(DialogInterface dialog, int which) {
+
+                        }
+                    });
+
+            alertDialog.show();
+
         }
 
         if(fragment!=null)getSupportFragmentManager().beginTransaction().replace(R.id.fragment_container, fragment).commit();

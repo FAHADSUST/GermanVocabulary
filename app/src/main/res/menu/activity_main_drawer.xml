@@ -43,6 +43,18 @@
         <item
             android:id="@+id/nav_magoosh_advance_basic_barrons"
             android:title="Magoosh ADV + Basc + Barrons" />
+
+        <item
+            android:id="@+id/nav_magoosh_common"
+            android:title="Magoosh Common" />
+
+        <item
+            android:id="@+id/nav_magoosh_hard"
+            android:title="Magoosh Hard" />
+
+        <item
+            android:id="@+id/nav_magoosh_sear"
+            android:title="Magoosh search By Meaning" />
     </group>
 
     <item android:title="Communicate">
