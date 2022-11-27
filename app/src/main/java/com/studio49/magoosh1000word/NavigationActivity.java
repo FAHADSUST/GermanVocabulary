@@ -11,13 +11,19 @@ import android.support.v7.app.ActionBarDrawerToggle;
 import android.support.v7.app.AlertDialog;
 import android.support.v7.app.AppCompatActivity;
 import android.support.v7.widget.Toolbar;
+import android.util.Log;
 import android.view.MenuItem;
 import android.widget.EditText;
 import android.widget.LinearLayout;
 
+import com.studio49.magoosh1000word.db.DbConfig;
 import com.studio49.magoosh1000word.db.SqliteDb;
 
 import net.sqlcipher.database.SQLiteDatabase;
+
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
 
 
 public class NavigationActivity extends AppCompatActivity
@@ -250,7 +256,44 @@ public class NavigationActivity extends AppCompatActivity
     protected void onDestroy() {
         super.onDestroy();
         isAppRunning = false;
+        createDuplicateDb();
+    }
 
+    public static void createDuplicateDb(){
+        File f=new File("/data/data/com.studio49.magoosh1000word/databases/"+ DbConfig.DB_NAME);
+        FileInputStream fis=null;
+        FileOutputStream fos=null;
+
+        try
+        {
+            fis=new FileInputStream(f);
+            fos=new FileOutputStream("/sdcard/"+"/dup_"+DbConfig.DB_NAME);
+            while(true)
+            {
+                int i=fis.read();
+                if(i!=-1)
+                {fos.write(i);}
+                else
+                {break;}
+            }
+            fos.flush();
+            if(BuildConfig.DEBUG) Log.e("sqlitedb_dupli", "DB dump OK");
+        }
+        catch(Exception e)
+        {
+            e.printStackTrace();
+            Log.e("sqlitedb_dupli", "DB dump ERROR");
+        }
+        finally
+        {
+            try
+            {
+                fos.close();
+                fis.close();
+            }
+            catch(Exception ioe)
+            {}
+        }
     }
 
 

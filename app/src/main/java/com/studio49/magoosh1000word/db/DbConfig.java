@@ -3,7 +3,7 @@ package com.studio49.magoosh1000word.db;
 
 public class DbConfig {
 
-    public static final String DB_NAME = "gre_word.db";
+    public static final String DB_NAME = "german_word.db";
     public static final int DB_VERSION = 100;
     public static final String DB_PASSWORD = "suduitumi";
     public static final int MAX_DATA_INSERT = 400;
