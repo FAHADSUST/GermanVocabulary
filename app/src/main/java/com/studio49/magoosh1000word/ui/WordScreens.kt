@@ -15,6 +15,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material.icons.filled.VolumeUp
 import androidx.compose.material3.Card
 import androidx.compose.material3.Divider
 import androidx.compose.material3.ElevatedCard
@@ -31,6 +32,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import java.util.Locale
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -183,6 +185,8 @@ private fun WordCard(word: Word, onClick: () -> Unit) {
 
 @Composable
 fun WordDetailScreen(word: Word, onBackClick: () -> Unit) {
+    val ttsManager = rememberTtsManager()
+    
     Scaffold(
         topBar = {
             Row(
@@ -210,13 +214,29 @@ fun WordDetailScreen(word: Word, onBackClick: () -> Unit) {
                 .verticalScroll(rememberScrollState())
                 .padding(16.dp)
         ) {
-            // Word Title
-            Text(
-                text = word.title,
-                style = MaterialTheme.typography.displaySmall,
-                fontWeight = FontWeight.Bold,
-                modifier = Modifier.padding(bottom = 8.dp)
-            )
+            // Word Title with TTS button
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    text = word.title,
+                    style = MaterialTheme.typography.displaySmall,
+                    fontWeight = FontWeight.Bold,
+                    modifier = Modifier.weight(1f)
+                )
+                IconButton(
+                    onClick = {
+                        ttsManager.speak(word.title, Locale.GERMAN)
+                    }
+                ) {
+                    Icon(
+                        Icons.Default.VolumeUp,
+                        contentDescription = "Pronounce word",
+                        tint = MaterialTheme.colorScheme.primary
+                    )
+                }
+            }
 
             // Level Badge
             if (word.level > 0) {
@@ -242,8 +262,24 @@ fun WordDetailScreen(word: Word, onBackClick: () -> Unit) {
 
             Divider(modifier = Modifier.padding(vertical = 16.dp))
 
-            // Meaning
-            SectionTitle("Meaning")
+            // Meaning with TTS button
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                SectionTitle("Meaning", modifier = Modifier.weight(1f))
+                IconButton(
+                    onClick = {
+                        ttsManager.speak(word.meaning, Locale.ENGLISH)
+                    }
+                ) {
+                    Icon(
+                        Icons.Default.VolumeUp,
+                        contentDescription = "Read meaning",
+                        tint = MaterialTheme.colorScheme.primary
+                    )
+                }
+            }
             Text(
                 text = word.meaning,
                 style = MaterialTheme.typography.bodyLarge,
@@ -269,11 +305,29 @@ fun WordDetailScreen(word: Word, onBackClick: () -> Unit) {
                             .fillMaxWidth()
                             .padding(bottom = 8.dp)
                     ) {
-                        Text(
-                            text = sentence,
-                            style = MaterialTheme.typography.bodyMedium,
-                            modifier = Modifier.padding(12.dp)
-                        )
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text(
+                                text = sentence,
+                                style = MaterialTheme.typography.bodyMedium,
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .padding(12.dp)
+                            )
+                            IconButton(
+                                onClick = {
+                                    ttsManager.speak(sentence, Locale.GERMAN)
+                                }
+                            ) {
+                                Icon(
+                                    Icons.Default.VolumeUp,
+                                    contentDescription = "Read sentence",
+                                    tint = MaterialTheme.colorScheme.primary
+                                )
+                            }
+                        }
                     }
                 }
             }
@@ -344,13 +398,13 @@ fun WordDetailScreen(word: Word, onBackClick: () -> Unit) {
 }
 
 @Composable
-private fun SectionTitle(text: String) {
+private fun SectionTitle(text: String, modifier: Modifier = Modifier) {
     Text(
         text = text,
         style = MaterialTheme.typography.titleMedium,
         fontWeight = FontWeight.Bold,
         color = MaterialTheme.colorScheme.primary,
-        modifier = Modifier.padding(bottom = 8.dp, top = 8.dp)
+        modifier = modifier.padding(bottom = 8.dp, top = 8.dp)
     )
 }
 
