@@ -262,24 +262,8 @@ fun WordDetailScreen(word: Word, onBackClick: () -> Unit) {
 
             Divider(modifier = Modifier.padding(vertical = 16.dp))
 
-            // Meaning with TTS button
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                SectionTitle("Meaning", modifier = Modifier.weight(1f))
-                IconButton(
-                    onClick = {
-                        ttsManager.speak(word.meaning, Locale.ENGLISH)
-                    }
-                ) {
-                    Icon(
-                        Icons.Default.VolumeUp,
-                        contentDescription = "Read meaning",
-                        tint = MaterialTheme.colorScheme.primary
-                    )
-                }
-            }
+            // Meaning
+            SectionTitle("Meaning")
             Text(
                 text = word.meaning,
                 style = MaterialTheme.typography.bodyLarge,
